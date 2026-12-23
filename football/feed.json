@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:16:49Z",
+ "updated": "2026-12-23T22:25:00Z",
  "matches": [
   {
    "id": 558482,
@@ -23,15 +23,22 @@
      "form": "LLWDW",
      "points": 7,
      "gf": 11,
-     "ga": 12
+     "ga": 12,
+     "n": 5,
+     "over": 4,
+     "btts": 3
     },
     {
      "form": "DWWDW",
      "points": 11,
      "gf": 10,
-     "ga": 5
+     "ga": 5,
+     "n": 5,
+     "over": 4,
+     "btts": 4
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 565894,
@@ -55,15 +62,22 @@
      "form": "WDDWL",
      "points": 8,
      "gf": 5,
-     "ga": 5
+     "ga": 5,
+     "n": 5,
+     "over": 2,
+     "btts": 3
     },
     {
      "form": "LWDLL",
      "points": 4,
      "gf": 8,
-     "ga": 9
+     "ga": 9,
+     "n": 5,
+     "over": 4,
+     "btts": 2
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 558486,
@@ -87,15 +101,22 @@
      "form": "DLLWL",
      "points": 4,
      "gf": 3,
-     "ga": 7
+     "ga": 7,
+     "n": 5,
+     "over": 2,
+     "btts": 2
     },
     {
      "form": "WDWDD",
      "points": 9,
      "gf": 17,
-     "ga": 11
+     "ga": 11,
+     "n": 5,
+     "over": 4,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560695,
@@ -119,15 +140,22 @@
      "form": "WWDDW",
      "points": 11,
      "gf": 12,
-     "ga": 2
+     "ga": 2,
+     "n": 5,
+     "over": 2,
+     "btts": 2
     },
     {
      "form": "DWWLW",
      "points": 10,
      "gf": 8,
-     "ga": 4
+     "ga": 4,
+     "n": 5,
+     "over": 3,
+     "btts": 2
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 564797,
@@ -151,15 +179,22 @@
      "form": "DDWWD",
      "points": 9,
      "gf": 11,
-     "ga": 4
+     "ga": 4,
+     "n": 5,
+     "over": 2,
+     "btts": 3
     },
     {
      "form": "WWWLD",
      "points": 10,
      "gf": 10,
-     "ga": 7
+     "ga": 7,
+     "n": 5,
+     "over": 4,
+     "btts": 5
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 558480,
@@ -183,15 +218,22 @@
      "form": "LLDLW",
      "points": 4,
      "gf": 2,
-     "ga": 7
+     "ga": 7,
+     "n": 5,
+     "over": 2,
+     "btts": 1
     },
     {
      "form": "LLLLW",
      "points": 3,
      "gf": 3,
-     "ga": 11
+     "ga": 11,
+     "n": 5,
+     "over": 3,
+     "btts": 2
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 565895,
@@ -215,15 +257,22 @@
      "form": "LLLWW",
      "points": 6,
      "gf": 10,
-     "ga": 11
+     "ga": 11,
+     "n": 5,
+     "over": 4,
+     "btts": 3
     },
     {
      "form": "WLDWL",
      "points": 7,
      "gf": 6,
-     "ga": 9
+     "ga": 9,
+     "n": 5,
+     "over": 4,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 565896,
@@ -247,15 +296,22 @@
      "form": "WWWWW",
      "points": 15,
      "gf": 14,
-     "ga": 3
+     "ga": 3,
+     "n": 5,
+     "over": 5,
+     "btts": 3
     },
     {
      "form": "DWDWD",
      "points": 9,
      "gf": 9,
-     "ga": 7
+     "ga": 7,
+     "n": 5,
+     "over": 4,
+     "btts": 4
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 565899,
@@ -279,15 +335,22 @@
      "form": "LLWWL",
      "points": 6,
      "gf": 8,
-     "ga": 11
+     "ga": 11,
+     "n": 5,
+     "over": 5,
+     "btts": 5
     },
     {
      "form": "LDWLW",
      "points": 7,
      "gf": 11,
-     "ga": 6
+     "ga": 6,
+     "n": 5,
+     "over": 3,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 565901,
@@ -311,15 +374,22 @@
      "form": "LWWWL",
      "points": 9,
      "gf": 13,
-     "ga": 10
+     "ga": 10,
+     "n": 5,
+     "over": 4,
+     "btts": 3
     },
     {
      "form": "DLWLL",
      "points": 4,
      "gf": 11,
-     "ga": 12
+     "ga": 12,
+     "n": 5,
+     "over": 4,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560692,
@@ -343,15 +413,22 @@
      "form": "WWLWD",
      "points": 10,
      "gf": 9,
-     "ga": 4
+     "ga": 4,
+     "n": 5,
+     "over": 3,
+     "btts": 2
     },
     {
      "form": "DLDDL",
      "points": 3,
      "gf": 5,
-     "ga": 8
+     "ga": 8,
+     "n": 5,
+     "over": 2,
+     "btts": 4
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560696,
@@ -375,15 +452,22 @@
      "form": "DDWDD",
      "points": 7,
      "gf": 9,
-     "ga": 7
+     "ga": 7,
+     "n": 5,
+     "over": 2,
+     "btts": 4
     },
     {
      "form": "WWDWW",
      "points": 13,
      "gf": 10,
-     "ga": 3
+     "ga": 3,
+     "n": 5,
+     "over": 1,
+     "btts": 2
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560698,
@@ -407,15 +491,22 @@
      "form": "WWDLL",
      "points": 7,
      "gf": 5,
-     "ga": 7
+     "ga": 7,
+     "n": 5,
+     "over": 2,
+     "btts": 2
     },
     {
      "form": "WLWLL",
      "points": 6,
      "gf": 6,
-     "ga": 14
+     "ga": 14,
+     "n": 5,
+     "over": 4,
+     "btts": 2
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 564791,
@@ -439,15 +530,22 @@
      "form": "LWDWD",
      "points": 8,
      "gf": 7,
-     "ga": 6
+     "ga": 6,
+     "n": 5,
+     "over": 3,
+     "btts": 2
     },
     {
      "form": "DWDDD",
      "points": 7,
      "gf": 4,
-     "ga": 3
+     "ga": 3,
+     "n": 5,
+     "over": 1,
+     "btts": 2
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 558479,
@@ -471,15 +569,22 @@
      "form": "WWWWD",
      "points": 13,
      "gf": 10,
-     "ga": 3
+     "ga": 3,
+     "n": 5,
+     "over": 2,
+     "btts": 3
     },
     {
      "form": "LWWLW",
      "points": 9,
      "gf": 7,
-     "ga": 5
+     "ga": 5,
+     "n": 5,
+     "over": 2,
+     "btts": 1
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560700,
@@ -503,15 +608,22 @@
      "form": "WDWLD",
      "points": 8,
      "gf": 7,
-     "ga": 5
+     "ga": 5,
+     "n": 5,
+     "over": 3,
+     "btts": 2
     },
     {
      "form": "WWDDL",
      "points": 8,
      "gf": 6,
-     "ga": 4
+     "ga": 4,
+     "n": 5,
+     "over": 0,
+     "btts": 2
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 564792,
@@ -535,15 +647,22 @@
      "form": "DWDWL",
      "points": 8,
      "gf": 5,
-     "ga": 7
+     "ga": 7,
+     "n": 5,
+     "over": 1,
+     "btts": 2
     },
     {
      "form": "WLWWW",
      "points": 12,
      "gf": 11,
-     "ga": 5
+     "ga": 5,
+     "n": 5,
+     "over": 3,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 565898,
@@ -567,15 +686,22 @@
      "form": "WWDLL",
      "points": 7,
      "gf": 14,
-     "ga": 12
+     "ga": 12,
+     "n": 5,
+     "over": 5,
+     "btts": 5
     },
     {
      "form": "WWLWW",
      "points": 12,
      "gf": 9,
-     "ga": 5
+     "ga": 5,
+     "n": 5,
+     "over": 3,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 558481,
@@ -599,15 +725,22 @@
      "form": "WWWLL",
      "points": 9,
      "gf": 13,
-     "ga": 4
+     "ga": 4,
+     "n": 5,
+     "over": 4,
+     "btts": 2
     },
     {
      "form": "DWLWL",
      "points": 7,
      "gf": 11,
-     "ga": 7
+     "ga": 7,
+     "n": 5,
+     "over": 5,
+     "btts": 2
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 564793,
@@ -631,15 +764,22 @@
      "form": "WWWWW",
      "points": 15,
      "gf": 20,
-     "ga": 5
+     "ga": 5,
+     "n": 5,
+     "over": 5,
+     "btts": 4
     },
     {
      "form": "LLLLW",
      "points": 3,
      "gf": 7,
-     "ga": 14
+     "ga": 14,
+     "n": 5,
+     "over": 4,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 558484,
@@ -663,15 +803,22 @@
      "form": "DLLWL",
      "points": 4,
      "gf": 5,
-     "ga": 8
+     "ga": 8,
+     "n": 5,
+     "over": 3,
+     "btts": 2
     },
     {
      "form": "WDDWL",
      "points": 8,
      "gf": 5,
-     "ga": 4
+     "ga": 4,
+     "n": 5,
+     "over": 2,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 564795,
@@ -695,15 +842,22 @@
      "form": "LWWLL",
      "points": 6,
      "gf": 3,
-     "ga": 9
+     "ga": 9,
+     "n": 5,
+     "over": 2,
+     "btts": 1
     },
     {
      "form": "LLLLL",
      "points": 0,
      "gf": 5,
-     "ga": 19
+     "ga": 19,
+     "n": 5,
+     "over": 4,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560693,
@@ -727,15 +881,22 @@
      "form": "LLDDW",
      "points": 5,
      "gf": 2,
-     "ga": 4
+     "ga": 4,
+     "n": 5,
+     "over": 1,
+     "btts": 1
     },
     {
      "form": "LDLLL",
      "points": 1,
      "gf": 3,
-     "ga": 11
+     "ga": 11,
+     "n": 5,
+     "over": 3,
+     "btts": 2
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560694,
@@ -759,15 +920,22 @@
      "form": "LWDDD",
      "points": 6,
      "gf": 6,
-     "ga": 7
+     "ga": 7,
+     "n": 5,
+     "over": 2,
+     "btts": 3
     },
     {
      "form": "LDLDL",
      "points": 2,
      "gf": 5,
-     "ga": 11
+     "ga": 11,
+     "n": 5,
+     "over": 4,
+     "btts": 4
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560697,
@@ -791,15 +959,22 @@
      "form": "DLLWD",
      "points": 5,
      "gf": 4,
-     "ga": 6
+     "ga": 6,
+     "n": 5,
+     "over": 2,
+     "btts": 2
     },
     {
      "form": "LLLDW",
      "points": 4,
      "gf": 10,
-     "ga": 12
+     "ga": 12,
+     "n": 5,
+     "over": 5,
+     "btts": 5
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 558487,
@@ -823,15 +998,22 @@
      "form": "DLLDD",
      "points": 3,
      "gf": 7,
-     "ga": 9
+     "ga": 9,
+     "n": 5,
+     "over": 3,
+     "btts": 4
     },
     {
      "form": "WLLLD",
      "points": 4,
      "gf": 2,
-     "ga": 6
+     "ga": 6,
+     "n": 5,
+     "over": 1,
+     "btts": 1
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 558488,
@@ -855,15 +1037,22 @@
      "form": "WLDWD",
      "points": 8,
      "gf": 4,
-     "ga": 6
+     "ga": 6,
+     "n": 5,
+     "over": 3,
+     "btts": 2
     },
     {
      "form": "LWLWW",
      "points": 9,
      "gf": 7,
-     "ga": 6
+     "ga": 6,
+     "n": 5,
+     "over": 3,
+     "btts": 1
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 565897,
@@ -887,15 +1076,22 @@
      "form": "WWDDW",
      "points": 11,
      "gf": 10,
-     "ga": 4
+     "ga": 4,
+     "n": 5,
+     "over": 2,
+     "btts": 3
     },
     {
      "form": "WDDLW",
      "points": 8,
      "gf": 7,
-     "ga": 8
+     "ga": 8,
+     "n": 5,
+     "over": 3,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 564794,
@@ -919,15 +1115,22 @@
      "form": "DLLLD",
      "points": 2,
      "gf": 4,
-     "ga": 9
+     "ga": 9,
+     "n": 5,
+     "over": 3,
+     "btts": 4
     },
     {
      "form": "WWLLD",
      "points": 7,
      "gf": 14,
-     "ga": 12
+     "ga": 12,
+     "n": 5,
+     "over": 5,
+     "btts": 4
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560699,
@@ -951,15 +1154,22 @@
      "form": "DDDDW",
      "points": 7,
      "gf": 10,
-     "ga": 7
+     "ga": 7,
+     "n": 5,
+     "over": 3,
+     "btts": 5
     },
     {
      "form": "LLLWL",
      "points": 3,
      "gf": 5,
-     "ga": 13
+     "ga": 13,
+     "n": 5,
+     "over": 5,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 565900,
@@ -983,15 +1193,22 @@
      "form": "LLLLL",
      "points": 0,
      "gf": 4,
-     "ga": 13
+     "ga": 13,
+     "n": 5,
+     "over": 4,
+     "btts": 4
     },
     {
      "form": "WLLDW",
      "points": 7,
      "gf": 6,
-     "ga": 8
+     "ga": 8,
+     "n": 5,
+     "over": 3,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 558485,
@@ -1015,15 +1232,22 @@
      "form": "LWLDL",
      "points": 4,
      "gf": 5,
-     "ga": 11
+     "ga": 11,
+     "n": 5,
+     "over": 4,
+     "btts": 2
     },
     {
      "form": "LDWLL",
      "points": 4,
      "gf": 5,
-     "ga": 10
+     "ga": 10,
+     "n": 5,
+     "over": 3,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 564789,
@@ -1047,15 +1271,22 @@
      "form": "LLDLL",
      "points": 1,
      "gf": 0,
-     "ga": 10
+     "ga": 10,
+     "n": 5,
+     "over": 2,
+     "btts": 0
     },
     {
      "form": "DDLLD",
      "points": 3,
      "gf": 6,
-     "ga": 9
+     "ga": 9,
+     "n": 5,
+     "over": 3,
+     "btts": 4
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 564790,
@@ -1079,15 +1310,22 @@
      "form": "DWWDD",
      "points": 9,
      "gf": 10,
-     "ga": 7
+     "ga": 7,
+     "n": 5,
+     "over": 4,
+     "btts": 4
     },
     {
      "form": "LDLLD",
      "points": 2,
      "gf": 3,
-     "ga": 8
+     "ga": 8,
+     "n": 5,
+     "over": 1,
+     "btts": 2
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 565893,
@@ -1111,15 +1349,22 @@
      "form": "LDLLW",
      "points": 4,
      "gf": 5,
-     "ga": 12
+     "ga": 12,
+     "n": 5,
+     "over": 3,
+     "btts": 3
     },
     {
      "form": "LLDLD",
      "points": 2,
      "gf": 7,
-     "ga": 12
+     "ga": 12,
+     "n": 5,
+     "over": 4,
+     "btts": 4
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 558483,
@@ -1143,15 +1388,22 @@
      "form": "WDWDW",
      "points": 11,
      "gf": 12,
-     "ga": 7
+     "ga": 7,
+     "n": 5,
+     "over": 4,
+     "btts": 3
     },
     {
      "form": "DWDLD",
      "points": 6,
      "gf": 3,
-     "ga": 3
+     "ga": 3,
+     "n": 5,
+     "over": 0,
+     "btts": 2
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 564796,
@@ -1175,15 +1427,22 @@
      "form": "DLLWD",
      "points": 5,
      "gf": 5,
-     "ga": 10
+     "ga": 10,
+     "n": 5,
+     "over": 3,
+     "btts": 4
     },
     {
      "form": "WLWDW",
      "points": 10,
      "gf": 13,
-     "ga": 4
+     "ga": 4,
+     "n": 5,
+     "over": 4,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560701,
@@ -1207,15 +1466,22 @@
      "form": "LLWWD",
      "points": 7,
      "gf": 11,
-     "ga": 11
+     "ga": 11,
+     "n": 5,
+     "over": 5,
+     "btts": 4
     },
     {
      "form": "DDWDW",
      "points": 9,
      "gf": 13,
-     "ga": 6
+     "ga": 6,
+     "n": 5,
+     "over": 4,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 564788,
@@ -1239,15 +1505,22 @@
      "form": "LWDWD",
      "points": 8,
      "gf": 11,
-     "ga": 6
+     "ga": 6,
+     "n": 5,
+     "over": 2,
+     "btts": 3
     },
     {
      "form": "WDLWD",
      "points": 8,
      "gf": 10,
-     "ga": 8
+     "ga": 8,
+     "n": 5,
+     "over": 1,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560702,
@@ -1268,15 +1541,22 @@
      "form": "DWDWW",
      "points": 11,
      "gf": 15,
-     "ga": 6
+     "ga": 6,
+     "n": 5,
+     "over": 4,
+     "btts": 3
     },
     {
      "form": "WLWDW",
      "points": 10,
      "gf": 8,
-     "ga": 3
+     "ga": 3,
+     "n": 5,
+     "over": 3,
+     "btts": 1
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560705,
@@ -1297,15 +1577,22 @@
      "form": "DLDLL",
      "points": 2,
      "gf": 6,
-     "ga": 9
+     "ga": 9,
+     "n": 5,
+     "over": 4,
+     "btts": 5
     },
     {
      "form": "LLWDD",
      "points": 5,
      "gf": 6,
-     "ga": 8
+     "ga": 8,
+     "n": 5,
+     "over": 3,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560708,
@@ -1326,15 +1613,22 @@
      "form": "LDDLL",
      "points": 2,
      "gf": 4,
-     "ga": 10
+     "ga": 10,
+     "n": 5,
+     "over": 3,
+     "btts": 3
     },
     {
      "form": "LDDWW",
      "points": 8,
      "gf": 6,
-     "ga": 2
+     "ga": 2,
+     "n": 5,
+     "over": 2,
+     "btts": 1
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560709,
@@ -1355,15 +1649,22 @@
      "form": "WDDLL",
      "points": 5,
      "gf": 5,
-     "ga": 6
+     "ga": 6,
+     "n": 5,
+     "over": 1,
+     "btts": 3
     },
     {
      "form": "WDLLD",
      "points": 5,
      "gf": 4,
-     "ga": 8
+     "ga": 8,
+     "n": 5,
+     "over": 2,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560711,
@@ -1384,15 +1685,22 @@
      "form": "DLLLL",
      "points": 1,
      "gf": 3,
-     "ga": 13
+     "ga": 13,
+     "n": 5,
+     "over": 4,
+     "btts": 2
     },
     {
      "form": "WDDWL",
      "points": 8,
      "gf": 9,
-     "ga": 6
+     "ga": 6,
+     "n": 5,
+     "over": 2,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560710,
@@ -1413,15 +1721,22 @@
      "form": "WDWWL",
      "points": 10,
      "gf": 9,
-     "ga": 5
+     "ga": 5,
+     "n": 5,
+     "over": 2,
+     "btts": 3
     },
     {
      "form": "DWLDW",
      "points": 8,
      "gf": 5,
-     "ga": 6
+     "ga": 6,
+     "n": 5,
+     "over": 3,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560707,
@@ -1442,15 +1757,22 @@
      "form": "WWLWW",
      "points": 12,
      "gf": 10,
-     "ga": 3
+     "ga": 3,
+     "n": 5,
+     "over": 3,
+     "btts": 2
     },
     {
      "form": "DWDDW",
      "points": 9,
      "gf": 10,
-     "ga": 7
+     "ga": 7,
+     "n": 5,
+     "over": 3,
+     "btts": 4
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560706,
@@ -1471,15 +1793,22 @@
      "form": "LWLLD",
      "points": 4,
      "gf": 4,
-     "ga": 13
+     "ga": 13,
+     "n": 5,
+     "over": 3,
+     "btts": 2
     },
     {
      "form": "LWWDL",
      "points": 7,
      "gf": 10,
-     "ga": 9
+     "ga": 9,
+     "n": 5,
+     "over": 4,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560703,
@@ -1500,15 +1829,22 @@
      "form": "LLWLL",
      "points": 3,
      "gf": 7,
-     "ga": 12
+     "ga": 12,
+     "n": 5,
+     "over": 5,
+     "btts": 4
     },
     {
      "form": "WDDDW",
      "points": 9,
      "gf": 8,
-     "ga": 6
+     "ga": 6,
+     "n": 5,
+     "over": 3,
+     "btts": 4
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560704,
@@ -1529,15 +1865,22 @@
      "form": "LLDWD",
      "points": 5,
      "gf": 10,
-     "ga": 11
+     "ga": 11,
+     "n": 5,
+     "over": 5,
+     "btts": 5
     },
     {
      "form": "DDDWW",
      "points": 9,
      "gf": 11,
-     "ga": 7
+     "ga": 7,
+     "n": 5,
+     "over": 3,
+     "btts": 5
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560716,
@@ -1558,15 +1901,22 @@
      "form": "WDWWL",
      "points": 10,
      "gf": 9,
-     "ga": 5
+     "ga": 5,
+     "n": 5,
+     "over": 2,
+     "btts": 3
     },
     {
      "form": "WLWDW",
      "points": 10,
      "gf": 8,
-     "ga": 3
+     "ga": 3,
+     "n": 5,
+     "over": 3,
+     "btts": 1
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560719,
@@ -1587,15 +1937,22 @@
      "form": "WDDLL",
      "points": 5,
      "gf": 5,
-     "ga": 6
+     "ga": 6,
+     "n": 5,
+     "over": 1,
+     "btts": 3
     },
     {
      "form": "LDDWW",
      "points": 8,
      "gf": 6,
-     "ga": 2
+     "ga": 2,
+     "n": 5,
+     "over": 2,
+     "btts": 1
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560720,
@@ -1616,15 +1973,22 @@
      "form": "DLDLL",
      "points": 2,
      "gf": 6,
-     "ga": 9
+     "ga": 9,
+     "n": 5,
+     "over": 4,
+     "btts": 5
     },
     {
      "form": "DWDDW",
      "points": 9,
      "gf": 10,
-     "ga": 7
+     "ga": 7,
+     "n": 5,
+     "over": 3,
+     "btts": 4
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560712,
@@ -1645,15 +2009,22 @@
      "form": "LDDLL",
      "points": 2,
      "gf": 4,
-     "ga": 10
+     "ga": 10,
+     "n": 5,
+     "over": 3,
+     "btts": 3
     },
     {
      "form": "DDDWW",
      "points": 9,
      "gf": 11,
-     "ga": 7
+     "ga": 7,
+     "n": 5,
+     "over": 3,
+     "btts": 5
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560713,
@@ -1674,15 +2045,22 @@
      "form": "LWLLD",
      "points": 4,
      "gf": 4,
-     "ga": 13
+     "ga": 13,
+     "n": 5,
+     "over": 3,
+     "btts": 2
     },
     {
      "form": "WDDWL",
      "points": 8,
      "gf": 9,
-     "ga": 6
+     "ga": 6,
+     "n": 5,
+     "over": 2,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560715,
@@ -1703,15 +2081,22 @@
      "form": "WWLWW",
      "points": 12,
      "gf": 10,
-     "ga": 3
+     "ga": 3,
+     "n": 5,
+     "over": 3,
+     "btts": 2
     },
     {
      "form": "WDDDW",
      "points": 9,
      "gf": 8,
-     "ga": 6
+     "ga": 6,
+     "n": 5,
+     "over": 3,
+     "btts": 4
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560717,
@@ -1732,15 +2117,22 @@
      "form": "LLWLL",
      "points": 3,
      "gf": 7,
-     "ga": 12
+     "ga": 12,
+     "n": 5,
+     "over": 5,
+     "btts": 4
     },
     {
      "form": "LLWDD",
      "points": 5,
      "gf": 6,
-     "ga": 8
+     "ga": 8,
+     "n": 5,
+     "over": 3,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560721,
@@ -1761,15 +2153,22 @@
      "form": "LLDWD",
      "points": 5,
      "gf": 10,
-     "ga": 11
+     "ga": 11,
+     "n": 5,
+     "over": 5,
+     "btts": 5
     },
     {
      "form": "WDLLD",
      "points": 5,
      "gf": 4,
-     "ga": 8
+     "ga": 8,
+     "n": 5,
+     "over": 2,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560714,
@@ -1790,15 +2189,22 @@
      "form": "DWDWW",
      "points": 11,
      "gf": 15,
-     "ga": 6
+     "ga": 6,
+     "n": 5,
+     "over": 4,
+     "btts": 3
     },
     {
      "form": "DWLDW",
      "points": 8,
      "gf": 5,
-     "ga": 6
+     "ga": 6,
+     "n": 5,
+     "over": 3,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   },
   {
    "id": 560718,
@@ -1819,15 +2225,22 @@
      "form": "DLLLL",
      "points": 1,
      "gf": 3,
-     "ga": 13
+     "ga": 13,
+     "n": 5,
+     "over": 4,
+     "btts": 2
     },
     {
      "form": "LWWDL",
      "points": 7,
      "gf": 10,
-     "ga": 9
+     "ga": 9,
+     "n": 5,
+     "over": 4,
+     "btts": 3
     }
-   ]
+   ],
+   "h2h": []
   }
  ],
  "history": []
