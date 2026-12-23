@@ -131,7 +131,7 @@ document.addEventListener('DOMContentLoaded', function() {
         e.preventDefault();
         const target = document.getElementById(targetId.slice(1));
         if (target) {
-          const headerOffset = 100;
+          const headerOffset = document.querySelector(".jb-shortcuts") ? 125 : 100;
           const elementPosition = target.getBoundingClientRect().top;
           const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
           
@@ -228,3 +228,43 @@ if (menuButton) {
   });
   new MutationObserver(() => menuButton.setAttribute('aria-expanded',menuButton.classList.contains('active'))).observe(menuButton,{attributes:true,attributeFilter:['class']});
 }
+
+// Compact navigation. Direct visits always have a local return destination.
+(() => {
+  const header = document.querySelector('.navbar');
+  const path = location.pathname.replace(/(index)?\.html$/, '');
+  if (!header || path === '/') return;
+  const school = path.startsWith('/learn/');
+  const fallback = school ? '/betting-school' : path === '/kenya' ? '/predictions' : path === '/galozzo' ? '/sportsbooks' : '/';
+  const previous = document.referrer && new URL(document.referrer);
+  const local = previous && previous.origin === location.origin && previous.pathname !== location.pathname;
+  const nav = document.createElement('nav');
+  nav.className = 'jb-shortcuts';
+  nav.setAttribute('aria-label','Quick navigation');
+  const row = document.createElement('div');
+  nav.append(row);
+  const items = [[local ? previous.pathname + previous.search + previous.hash : fallback, 'Back'],
+                 ['/','Home'], ['/predictions','Predictions'], ['/football/','Football'], ['/betting-school','School']];
+  items.forEach(([url,label],i) => {
+    const link = document.createElement('a');
+    link.href = url;
+    link.textContent = label;
+    if (i === 0) {
+      link.setAttribute('aria-label',local ? 'Back to previous page' : 'Back to '+(fallback === '/' ? 'Home' : fallback.slice(1).replace('-', ' ')));
+      link.addEventListener('click', e => {
+        if (!local || e.button || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+        const api = window.navigation;
+        const index = api?.currentEntry?.index;
+        const prior = index > 0 && api.entries()[index-1]?.url;
+        if (prior && new URL(prior).pathname === previous.pathname) {
+          e.preventDefault();
+          history.back();
+        }
+      });
+    } else if (url === path || (school && url === '/betting-school')) {
+      link.setAttribute('aria-current',school ? 'location' : 'page');
+    }
+    row.append(link);
+  });
+  header.after(nav);
+})();

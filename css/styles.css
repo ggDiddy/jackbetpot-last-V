@@ -3665,3 +3665,30 @@ h1,h2,h3,h4,.sportsbook-name,.sportsbook-bonus-amount,.nav-links a,.btn{font-fam
 .page-hero .breadcrumb a{color:#bcdeff}
 .page-hero p{max-width:740px;text-align:center}
 @media(max-width:768px){.page-hero{padding:105px 20px 34px}}
+
+/* V8.3 – shared masthead and shortcuts */
+@media screen {
+body .page-hero,body .author-hero,body header.guide,body.j8 main header.cover{
+ background:radial-gradient(ellipse at 86% 100%,#114e83,transparent 58%),linear-gradient(112deg,#0e203a,#093562)!important;
+ color:#fff
+}
+body .author-hero :is(.author-tagline,.author-role),body .page-hero .author-byline,body .page-hero .author-byline a{color:#ddecff}
+html:has(.jb-shortcuts){scroll-padding-top:125px}
+.jb-shortcuts{position:fixed;inset:69px 0 auto;z-index:990;background:#f3f8ff;border-bottom:1px solid #d5e4f6;box-shadow:0 3px 9px #1027460d}
+.jb-shortcuts>div{display:flex;align-items:center;margin:auto;width:min(100%,1080px);padding:0 12px;gap:6px}
+.jb-shortcuts a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 13px;color:#154674;font:700 14px/1.2 Manrope,Arial,sans-serif;text-decoration:none}
+.jb-shortcuts a:first-child{gap:7px;margin-right:5px;color:#084c92}
+.jb-shortcuts a:first-child:before{content:'';width:8px;height:8px;border:solid currentColor;border-width:0 0 2px 2px;transform:rotate(45deg)}
+.jb-shortcuts a:is(:hover,[aria-current]){background:#e0edff;color:#074a96;box-shadow:inset 0 -3px #1766ba}
+.jb-shortcuts a:focus-visible{outline:2px solid #ba5b00;outline-offset:-3px}
+body.j8:has(.jb-shortcuts){padding-top:114px}
+body:has(.jb-shortcuts) :is(.page-hero,.author-hero,header.guide){padding-top:150px}
+body:has(.jb-shortcuts) .page-hero .breadcrumb:not(:has(a:nth-of-type(2))),body:has(.jb-shortcuts) .author-hero .breadcrumb{display:none}
+@media(max-width:600px){
+ .jb-shortcuts>div{justify-content:space-evenly;gap:0;padding:0 3px}
+ .jb-shortcuts a{font-size:clamp(11px,3.35vw,14px);padding:0 3px;flex:auto}
+ .jb-shortcuts a:first-child{margin:0;gap:4px}
+ body:has(.jb-shortcuts) :is(.page-hero,.author-hero,header.guide){padding-top:140px}
+}
+}
+@media print{.jb-shortcuts{display:none}}
