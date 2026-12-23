@@ -24,10 +24,12 @@ def summary(games):
     last = games[-5:]
     return dict(form=''.join('W' if a>b else 'D' if a==b else 'L' for a,b in last),
                 points=sum(3 if a>b else int(a==b) for a,b in last),
-                gf=sum(a for a,b in last), ga=sum(b for a,b in last))
+                gf=sum(a for a,b in last), ga=sum(b for a,b in last),
+                n=len(last), over=sum(a+b>=3 for a,b in last),
+                btts=sum(a>0 and b>0 for a,b in last))
 
 def build(code,matches,now,old,extended=False):
-    form, rows = {}, []
+    form, rows, meetings = {}, [], {}
     for m in sorted(matches,key=lambda x:x['utcDate']):
         t = dt(m['utcDate'])
         teams = [m[k] for k in ('homeTeam','awayTeam')]
@@ -35,6 +37,8 @@ def build(code,matches,now,old,extended=False):
             continue
         season = (m.get('season') or {}).get('id')
         a,b = [form.setdefault((season,x['id']),[]) for x in teams]
+        key=(season,tuple(sorted(x['id'] for x in teams)))
+        previous=meetings.setdefault(key,[])
         goals = score(m) if t < now else None
         prev = old.get(m['id'],{})
         in_window = now-timedelta(days=7)<=t<now+timedelta(days=7)
@@ -42,6 +46,7 @@ def build(code,matches,now,old,extended=False):
             row = dict(id=m['id'],league=LEAGUES[code],start=m['utcDate'],
                        teams=[x['name'] for x in teams],status=m['status'],score=goals,
                        crests=[x.get('crest') for x in teams],stats=[summary(a),summary(b)])
+            row['h2h']=previous[-5:][::-1]
             tip = prev.get('tip')
             if (tip and prev['start']==row['start'] and prev['teams']==row['teams']
                     and dt(tip['at'])<t and m['status'] in ('TIMED','IN_PLAY','PAUSED','FINISHED')):
@@ -54,6 +59,7 @@ def build(code,matches,now,old,extended=False):
             if extended or in_window or row.get('tip'):
                 rows.append(row)
         if goals:
+            previous.append(dict(start=m['utcDate'], teams=[x['name'] for x in teams],score=goals))
             a.append(goals)
             b.append(goals[::-1])
     return rows

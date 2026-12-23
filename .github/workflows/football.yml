@@ -26,9 +26,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- football/feed.json football/premier-league/index.html football/champions-league/index.html kenya-jackpot-predictions/index.html
+          git add -- football/feed.json football/premier-league/index.html football/champions-league/index.html kenya-jackpot-predictions/index.html kenya-football-today/index.html
           git diff --cached --quiet && exit 0
-          git commit -m "Update football fixtures and results" -- football/feed.json football/premier-league/index.html football/champions-league/index.html kenya-jackpot-predictions/index.html
+          git commit -m "Update football fixtures and results" -- football/feed.json football/premier-league/index.html football/champions-league/index.html kenya-jackpot-predictions/index.html kenya-football-today/index.html
           git push
       - name: Request Pages build for branch publishing
         env:

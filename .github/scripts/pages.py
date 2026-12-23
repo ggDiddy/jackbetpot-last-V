@@ -7,14 +7,16 @@ import json
 BASE='https://jackbetpot.com'
 EAT=timezone(timedelta(hours=3))
 PAGES={
+ 'DAY':('kenya-football-today','Today in Kenya','Football predictions today in Kenya','See today’s football fixtures in East Africa Time, compare recent scoring records and check the latest completed matches from six European competitions.'),
  'PL':('football/premier-league','Premier League','Premier League fixtures, form & results','Find Premier League kick-off times in Nairobi, see each team’s recent form and compare published picks with final scores.'),
  'CL':('football/champions-league','Champions League','Champions League fixtures & results','Check Champions League kick-off times in EAT. Understand how regular-time results differ from extra time, penalties and aggregate scores.'),
- 'KE':('kenya-jackpot-predictions','Kenya jackpot','Kenya jackpot predictions & fixture checklist','Check football fixtures in Kenya time, compare published 1X2 picks and mark your own 13 or 17 match sheet for printing.')}
+ 'KE':('kenya-jackpot-predictions','Kenya jackpot','Kenya jackpot predictions & fixture checklist','Check football fixtures in Kenya time, compare published 1X2 picks and mark your own 13, 15 or 17 match sheet for printing.')}
 def date(s):
     return datetime.fromisoformat(s.replace('Z','+00:00')).astimezone(EAT)
 
 def links(skip=''):
     items=''.join(f'<a href="/{slug}/">{label}</a>' for k,(slug,label,*_) in PAGES.items() if k!=skip)
+    items+='<a href="/sportpesa-jackpot-guide/">SportPesa guide</a><a href="/betika-jackpot-guide/">Betika guide</a>'
     return '<nav class="jb-links" aria-label="Football guides">'+items+'</nav>'
 
 def match(m,kenya=False):
@@ -47,7 +49,7 @@ def sheet():
     lines=''.join(f'<tr><td>{i}</td><td></td><td></td><td></td><td></td></tr>' for i in range(1,18))
     return f'''<section id="sheet"><h2>Printable jackpot checklist</h2>
 <p>Round __________ &nbsp; Closing time (EAT) __________</p>
-<p>Use rows 1–13 for a 13-match card or all 17 for a longer round. Copy your own fixtures in the published order. Leave postponed results blank until the round is settled.</p>
+<p>Use the first 13, 15 or 17 rows to match your round. Copy your own fixtures in the published order. Leave postponed results blank until the round is settled.</p>
 <button type="button" onclick="window.print()" hidden id="print">Print blank sheet</button>
 <script>document.getElementById('print').hidden=false</script>
 <table><thead><tr><th>#</th><th>Home</th><th>Away</th><th>Pick</th><th>Result</th></tr></thead><tbody>{lines}</tbody></table>
@@ -57,9 +59,12 @@ def content(k,rows,now):
     ke=k=='KE'
     future=[m for m in rows if date(m['start'])>now and m['status'] in ('TIMED','SCHEDULED')]
     past=[m for m in rows if date(m['start'])<=now and m['score']][::-1]
+    if k=='DAY':
+        from daily import daily
+        return daily(rows,now,match,date)
     if ke:
         body='''<p class="intro">Check your round against the fixture list below. These are European matches in Kenya time. No operator’s jackpot card is supplied here.</p>
-<div class="quick"><a href="#sheet">Printable 13 / 17 match sheet ↓</a><a href="/predictions#checker">Check 1X2 results →</a></div>'''
+<div class="quick"><a href="#sheet">Printable 13 / 15 / 17 match sheet ↓</a><a href="/predictions#checker">Check 1X2 results →</a></div>'''
         picks=[m for m in future if m.get('tip')]
         body+=section('Published form picks',picks,'No qualifying picks at this update. Picks can appear from 36 hours before kick-off. A listed fixture by itself is not a prediction.',True)
         body+=section('Upcoming fixtures in Kenya time',future[:10],'No confirmed fixtures in the next seven days.',True)
@@ -80,10 +85,10 @@ def render(feed,extended=None):
     now=date(feed['updated'])
     for k,(slug,label,title,description) in PAGES.items():
         rows=feed['matches']
-        if k!='KE':
+        if k not in ('KE','DAY'):
             rows=(extended or {}).get(k,[m for m in rows if m['league']==label])
         rows=sorted(rows,key=lambda m:m['start'])
-        parent=('Kenya','/kenya') if k=='KE' else ('Football','/football/')
+        parent=('Kenya','/kenya') if k in ('KE','DAY') else ('Football','/football/')
         trail=[('Home','/'),parent,(label,'/'+slug+'/')]
         schema={'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i,'name':name,'item':BASE+p} for i,(name,p) in enumerate(trail,1)]}
         html=f'''<!doctype html>

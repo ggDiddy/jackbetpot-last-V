@@ -29,3 +29,11 @@
 #football-board a{color:#14549e;text-decoration:underline;font-size:13px}
 #football-board .fb-more{width:100%}
 @media(max-width:600px){#football-board .fb-controls{grid-template-columns:100%}#football-board article{padding:10px}#football-board .fb-team{gap:7px}#football-board .fb-meta{font-size:12px}#football-board .fb-dates button{font-size:12px}}
+
+#football-board .fb-extra{font-size:14px;border-top:1px solid #e1ebf5;margin:12px 0 0}
+#football-board .fb-extra summary{margin:10px 0 2px;color:#114e92}
+#football-board .fb-extra table{width:100%;border-collapse:collapse;font-size:13px;table-layout:fixed;margin:12px 0}
+#football-board .fb-extra :is(th,td){text-align:center;overflow-wrap:anywhere;padding:7px 2px;border-bottom:1px solid #dfe9f3}
+#football-board .fb-extra th:first-child{text-align:left;width:36%}
+#football-board .fb-extra thead{background:#edf5ff}
+#football-board .fb-extra p{font-size:13px}

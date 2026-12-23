@@ -12,7 +12,7 @@
   }
   const css=add(document.head,'link');
   css.rel='stylesheet';
-  css.href=new URL('board.css?v=4',script.src);
+  css.href=new URL('board.css?v=6',script.src);
   const repo=script.dataset.repo;
   const url=repo ? 'https://raw.githubusercontent.com/'+repo+'/'+(script.dataset.branch||'main')+'/football/feed.json' : new URL('feed.json',script.src);
   const fmt=new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Nairobi',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
@@ -78,11 +78,28 @@
     if(m.score)add(row,'b',String(m.score[i]));
   }
   function card(m,stale){
-    const box=add(list,'article');
+    const box=add(list,'article');box.dataset.matchId=String(m.id);
     const meta=add(box,'div','','fb-meta');
     add(meta,'strong',m.league);
     add(meta,'span',m.status==='SCHEDULED'?date(m.start).split(',')[0]+' · Time TBC':date(m.start)+' EAT');
     team(box,m,0);team(box,m,1);
+    if(m.stats?.length===2 && m.stats.every(s=>Number.isInteger(s.n))){
+      const panel=add(box,'details','','fb-extra');
+      add(panel,'summary','Goals, BTTS & head-to-head');
+      const table=add(panel,'table');
+      const head=add(add(table,'thead'),'tr');
+      for(const name of ['Last games','Over 2.5','Under 2.5','BTTS'])add(head,'th',name).scope='col';
+      const body=add(table,'tbody');
+      m.stats.forEach((s,i)=>{
+        const tr=add(body,'tr');
+        add(tr,'th',m.teams[i]).scope='row';
+        for(const v of [s.over,s.n-s.over,s.btts])add(tr,'td',s.n?v+'/'+s.n:'—');
+      });
+      add(panel,'p','Up to five earlier games in this competition this season. Over 2.5 means at least three goals in total. BTTS means both teams scored.');
+      add(panel,'strong','Earlier meetings this season');
+      if(!m.h2h?.length)add(panel,'p','No earlier meeting recorded in this competition.');
+      for(const game of m.h2h||[])add(panel,'p',date(game.start).split(',')[0]+' · '+game.teams[0]+' '+game.score.join('–')+' '+game.teams[1]);
+    }
     if(m.tip && (m.score||!stale)){
       const result=m.score?(hit(m)?'Correct':'Missed'):'Form pick';
       add(box,'p',result+' · '+m.tip.pick+' · '+m.teams[Number(m.tip.pick)-1],'fb-pick '+(m.score?(hit(m)?'ok':'miss'):''));
@@ -116,8 +133,10 @@
       note.textContent=rows.length?rows.length+(rows.length===1?' match':' matches')+(tab===2?' · Last 7 days':' · Nairobi time'):
         ['No upcoming matches for this selection. Try All or another competition.',stale?'Waiting for fresh data.':'No qualifying picks here. Picks can appear from 36 hours before kick-off.','No final scores for this selection.'][tab];
     }
+    const opened=new Set(Array.from(list.querySelectorAll('details[open]'),node=>node.parentElement.dataset.matchId));
     list.replaceChildren();
     rows.slice(0,limit).forEach(m=>card(m,stale));
+    for(const node of list.querySelectorAll('details'))node.open=opened.has(node.parentElement.dataset.matchId);
     more.hidden=rows.length<=6;
     more.dataset.end=limit>=rows.length?'yes':'no';
     more.textContent=limit>=rows.length?'Show fewer matches':'Show more matches ('+limit+' of '+rows.length+')';
