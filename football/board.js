@@ -3,56 +3,124 @@
   const root = document.createElement('section');
   root.id = 'football-board';
   script.before(root);
-  const el = (parent, tag, content, cls) => {
-    const n = document.createElement(tag);
-    if (cls) n.className = cls;
-    n.textContent = content;
-    parent.append(n);
-    return n;
+  function add(parent,tag,text='',cls=''){
+    const node=document.createElement(tag);
+    node.className=cls;
+    node.textContent=text;
+    parent.append(node);
+    return node;
+  }
+  const css=add(document.head,'link');
+  css.rel='stylesheet';
+  css.href=new URL('board.css?v=4',script.src);
+  const repo=script.dataset.repo;
+  const url=repo ? 'https://raw.githubusercontent.com/'+repo+'/'+(script.dataset.branch||'main')+'/football/feed.json' : new URL('feed.json',script.src);
+  const fmt=new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Nairobi',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+  const date=t=>fmt.format(new Date(t));
+  const day=86400000;
+  const localDay=t=>Math.floor((t+10800000)/day);
+  const outcome=m=>m.score[0]===m.score[1]?'X':m.score[0]>m.score[1]?'1':'2';
+  const hit=m=>m.tip.pick===outcome(m);
+  let tab=0, period=0, league='', data, limit=6;
+  add(root,'small','MATCH CENTRE   /   EAT','fb-tag');
+  add(root,'h2','Fixtures & results');
+  const status=add(root,'p','Loading fixtures…');
+  const controls=add(root,'div','','fb-controls');
+  const tabs=add(controls,'div','','fb-tabs');
+  const filters=add(controls,'div','','fb-dates');
+  const select=add(controls,'select');
+  select.setAttribute('aria-label','Competition');
+  select.onchange=()=>{league=select.value;reset()};
+  function buttons(parent,labels,choose){
+    labels.forEach((text,i)=>{
+      const b=add(parent,'button',text);
+      b.type='button';
+      b.onclick=()=>{choose(i);reset()};
+    });
+  }
+  buttons(tabs,['Fixtures','Picks','Results','History'],i=>{tab=i;period=0});
+  buttons(filters,['All','Today','Tomorrow','Weekend'],i=>period=i);
+  const note=add(root,'p','','fb-note');
+  note.setAttribute('aria-live','polite');
+  const list=add(root,'div');
+  const more=add(root,'button','','fb-more');
+  more.type='button';
+  more.onclick=()=>{
+    if(more.dataset.end==='yes'){reset();root.scrollIntoView()}
+    else {limit+=6;show()}
   };
-  const sheet = el(root,'link','');
-  sheet.rel = 'stylesheet';
-  sheet.href = new URL('board.css',script.src || document.baseURI);
-  el(root,'small','FOOTBALL   /   1X2','fb-tag');
-  el(root,'h2','Fixtures & results');
-  const status = el(root,'p','Loading match data…');
-  const controls = el(root,'div','','fb-controls');
-  const list = el(root,'div','');
-  list.setAttribute('aria-live','polite');
-  const info = el(root,'details','');
-  el(info,'summary','How the form pick works');
-  el(info,'p','We count the last five completed games in the same league this season. A win earns 3 points, a draw 1 and a loss 0. A gap of 5 or more gives a lean towards the stronger team. 1 means home, 2 means away. This rule does not predict draws.');
-  el(info,'p','We save the first qualifying pick 30 minutes to 36 hours before a confirmed kick-off. A change of kick-off resets the pick. Injuries, line-ups, home advantage and odds are not considered. This is an unvalidated form comparison, not a probability or a guarantee. Adults only. Gambling involves risk.');
-  el(root,'a','Data provided by football-data.org').href='https://www.football-data.org/';
-  const repo = script.dataset.repo;
-  const branch = script.dataset.branch || 'main';
-  const url = repo ? 'https://raw.githubusercontent.com/'+repo+'/'+branch+'/football/feed.json' : new URL('feed.json',script.src || document.baseURI);
-  const fmt = new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Nairobi',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
-  const date = t => fmt.format(new Date(t));
-  let tab=0, league='', data;
-  function show(){
-    const now=Date.now();
-    const stale=now-Date.parse(data.updated)>8*3600000;
-    status.textContent='Updated '+date(data.updated)+' EAT · Nairobi time · Delayed scores.'+(stale?' Feed overdue. New picks are hidden.':'');
-    const upcoming=m=>Date.parse(m.start)>now && ['TIMED','SCHEDULED'].includes(m.status);
-    const match=m=>tab===0?upcoming(m):tab===1?upcoming(m)&&m.tip&&!stale:!!m.score;
-    const rows=data.matches.filter(m=>match(m)&&(!league||league===m.league));
-    if(tab===2) rows.reverse();
-    list.replaceChildren();
-    controls.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(tab===i)));
-    if(!rows.length)el(list,'p',['No upcoming fixtures in this selection.','No qualifying picks right now.','No final scores in this selection.'][tab]);
-    for(const m of rows){
-      const card=el(list,'article','');
-      el(card,'small',m.league+' · '+(m.status==='SCHEDULED'?date(m.start).split(',')[0]+' · Time TBC':date(m.start)+' EAT'));
-      const line=el(card,'div','','fb-line');
-      el(line,'strong',m.teams[0]);el(line,'b',m.score?m.score.join(' – '):'v');el(line,'strong',m.teams[1]);
-      if(m.tip && (!stale||m.score)){
-        const t=m.tip;
-        const actual=m.score?(m.score[0]===m.score[1]?'X':m.score[0]>m.score[1]?'1':'2'):null;
-        el(card,'p','Form pick '+t.pick+' · '+m.teams[Number(t.pick)-1]+(actual?(actual===t.pick?' · Correct':' · Missed'):'') ,'fb-tip');
-        el(card,'small','Last five · '+t.points.join(' vs ')+' points out of 15 · Saved '+date(t.at)+' EAT');
-      }else if(!m.score) el(card,'small','No published pick');
+  const details=add(root,'details');
+  add(details,'summary','Form, picks & accuracy');
+  add(details,'p','W = win, D = draw, L = loss. Read from oldest to newest. GF and GA are goals scored and conceded in up to five prior games in this competition and season.');
+  add(details,'p','A win earns 3 points and a draw earns 1. Both teams need five games. A lead of at least five points gives a home (1) or away (2) pick. The first qualifying pick is saved between 36 hours and 30 minutes before kick-off. A rescheduled match resets the pick.');
+  add(details,'p','History counts settled picks from the past 90 days. A draw counts as a miss. Extra time and penalties are excluded. Results without a confirmed regulation score are excluded. Accuracy is not profitability. This simple rule ignores injuries, venue and odds. No win is guaranteed. Adults only.');
+  add(root,'a','Data provided by football-data.org').href='https://www.football-data.org/';
+  function reset(){limit=6;show()}
+  function team(parent,m,i){
+    const row=add(parent,'div','','fb-team');
+    const crest=add(row,'span',m.teams[i].slice(0,2).toUpperCase(),'fb-crest');
+    crest.setAttribute('aria-hidden','true');
+    const src=m.crests?.[i];
+    if(/^https:\/\/crests\.football-data\.org\/[\w./-]+$/i.test(src||'')){
+      const img=new Image();
+      img.alt=''; img.loading='lazy'; img.referrerPolicy='no-referrer';
+      img.onerror=()=>img.remove();
+      img.src=src;crest.append(img);
     }
+    const group=add(row,'div');
+    add(group,'strong',m.teams[i]);
+    const s=m.stats?.[i];
+    if(s?.form){
+      const form=add(group,'div','','fb-form');
+      for(const ch of s.form)add(form,'span',ch,'fb-'+ch);
+      add(form,'small',s.points+' pts · GF '+s.gf+' · GA '+s.ga);
+    }
+    if(m.score)add(row,'b',String(m.score[i]));
+  }
+  function card(m,stale){
+    const box=add(list,'article');
+    const meta=add(box,'div','','fb-meta');
+    add(meta,'strong',m.league);
+    add(meta,'span',m.status==='SCHEDULED'?date(m.start).split(',')[0]+' · Time TBC':date(m.start)+' EAT');
+    team(box,m,0);team(box,m,1);
+    if(m.tip && (m.score||!stale)){
+      const result=m.score?(hit(m)?'Correct':'Missed'):'Form pick';
+      add(box,'p',result+' · '+m.tip.pick+' · '+m.teams[Number(m.tip.pick)-1],'fb-pick '+(m.score?(hit(m)?'ok':'miss'):''));
+      add(box,'small','Saved '+date(m.tip.at)+' EAT · '+m.tip.points.join(' vs ')+' pts');
+    }
+  }
+  function show(){
+    controls.hidden=more.hidden=!data;
+    if(!data)return;
+    const now=Date.now(),today=localDay(now),weekday=(today+4)%7;
+    const sat=today+(weekday===0?-1:6-weekday);
+    const stale=now-Date.parse(data.updated)>8*3600000;
+    status.textContent='Updated '+date(data.updated)+' EAT · Scores delayed'+(stale?' · Feed overdue, upcoming picks hidden.':'');
+    [tabs,filters].forEach((group,n)=>Array.from(group.children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===(n?period:tab)))));
+    filters.hidden=tab>=2;
+    const source=tab===3?(data.history||data.matches):data.matches;
+    const rows=source.filter(m=>{
+      if(league&&league!==m.league)return false;
+      const t=Date.parse(m.start),d=localDay(t);
+      if(tab===3)return m.tip&&m.score&&Date.parse(m.tip.at)<t&&t>=now-90*day&&t<now;
+      if(tab===2)return !!m.score;
+      if(t<=now||!['TIMED','SCHEDULED'].includes(m.status))return false;
+      if(tab===1&&(!m.tip||stale))return false;
+      return [true,d===today,d===today+1,d===sat||d===sat+1][period];
+    });
+    if(tab>=2)rows.sort((a,b)=>Date.parse(b.start)-Date.parse(a.start));
+    if(tab===3){
+      const n=rows.filter(hit).length;
+      note.textContent=rows.length?'Last 90 days · '+n+' correct / '+rows.length+' settled · '+(100*n/rows.length).toFixed(1)+'% accuracy':'No settled picks yet for this selection. Only picks saved before kick-off count.';
+    }else{
+      note.textContent=rows.length?rows.length+(rows.length===1?' match':' matches')+(tab===2?' · Last 7 days':' · Nairobi time'):
+        ['No upcoming matches for this selection. Try All or another competition.',stale?'Waiting for fresh data.':'No qualifying picks here. Picks can appear from 36 hours before kick-off.','No final scores for this selection.'][tab];
+    }
+    list.replaceChildren();
+    rows.slice(0,limit).forEach(m=>card(m,stale));
+    more.hidden=rows.length<=6;
+    more.dataset.end=limit>=rows.length?'yes':'no';
+    more.textContent=limit>=rows.length?'Show fewer matches':'Show more matches ('+limit+' of '+rows.length+')';
   }
   async function load(){
     try{
@@ -61,18 +129,18 @@
       const f=await res.json();
       if(!Array.isArray(f.matches)||!Number.isFinite(Date.parse(f.updated)))throw Error();
       data=f;
-      controls.replaceChildren();
-      ['Fixtures','Picks','Results'].forEach((name,i)=>{const b=el(controls,'button',name);b.type='button';b.onclick=()=>{tab=i;show()};});
-      const filter=el(controls,'select','');
-      filter.setAttribute('aria-label','League');
-      filter.add(new Option('All leagues',''));
-      for(const name of new Set(data.matches.map(m=>m.league))) filter.add(new Option(name,name));
-      filter.value=league; if(filter.selectedIndex<0){league='';filter.value=''}
-      filter.onchange=()=>{league=filter.value;show()};
+      const names=new Set([...f.matches,...(f.history||[])].map(m=>m.league));
+      select.replaceChildren(new Option('All competitions',''));
+      for(const name of Array.from(names).sort())select.add(new Option(name,name));
+      if(!names.has(league))league='';
+      select.value=league;
       show();
-    }catch{controls.replaceChildren();list.replaceChildren();data=null;status.textContent='Fixtures are temporarily unavailable. Please check back later.'}
+    }catch{
+      data=null;list.replaceChildren();note.textContent='';show();
+      status.textContent='Fixtures temporarily unavailable. Please check back later.';
+    }
   }
-  load();
+  show();load();
   setInterval(load,900000);
   setInterval(()=>{if(data)show()},60000);
 })();

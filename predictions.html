@@ -4,18 +4,6 @@
 .guide{padding:98px 18px 30px}
 .guide h1{font-size:clamp(30px,4vw,46px)}
 .guide p{margin:12px auto;font-size:16px}
-#football-board{margin:24px auto 0}
-#football-board .fb-controls select{max-width:100%}
-#football-board .more-games{width:100%;margin:4px 0}
-#football-board [hidden]{display:none}
-#football-board .fb-line strong{min-width:0}
-#football-board .fb-line{font-size:clamp(14px,2.4vw,17px)}
-#football-board article>small{display:block;margin:0}
-#football-board article>small:last-child{font-size:13px}
-#football-board .fb-controls{position:sticky;top:69px;background:#f3f7fc;padding:7px 0;z-index:2;margin:8px 0}
-@media(max-width:560px){#football-board .fb-controls select{width:100%}
-#football-board .fb-controls button{padding:8px 4px}
-#football-board article{padding:12px}}
 </style></head>
 <body><nav class="navbar">
       <div class="container">
@@ -37,45 +25,13 @@
     </nav><main><header class="guide"><p class="kicker">European leagues &nbsp; / &nbsp; 1X2</p><h1>Football jackpot predictions</h1>
 <p>Compare upcoming matches, form picks and final scores. Kick-off times are shown in Nairobi time (EAT).</p>
 <a href="#checker">Check my results</a> &nbsp; · &nbsp; <a href="/kenya">Kenya guide</a></header>
-<script src="/football/board.js" data-repo="ggDiddy/jackbetpot-last-V" data-branch="main"></script>
+<script src="/football/board.js?v=4" data-repo="ggDiddy/jackbetpot-last-V" data-branch="main"></script>
 <noscript><p class="reading">Turn on JavaScript to see the match list and check results.</p></noscript>
-<script>
-(() => {
-  const board = document.getElementById('football-board');
-  const list = board?.querySelector('[aria-live="polite"]');
-  if (!list) return;
-  const more = document.createElement('button');
-  more.type = 'button';
-  more.className = 'more-games';
-  list.after(more);
-  const step = 6;
-  let limit = step;
-  function refresh() {
-    const cards = list.querySelectorAll('article');
-    cards.forEach((card, i) => {card.hidden = i >= limit});
-    more.hidden = cards.length <= step;
-    more.textContent = limit >= cards.length ? 'Show fewer matches' :
-      'Show more matches (' + limit + ' of ' + cards.length + ')';
-  }
-  more.onclick = () => {
-    if (limit >= list.querySelectorAll('article').length) {
-      limit = step;
-      board.scrollIntoView();
-    } else limit += step;
-    refresh();
-  };
-  board.addEventListener('click', e => {
-    if (e.target.closest('.fb-controls button')) limit = step;
-  },true);
-  board.addEventListener('change', () => {limit = step},true);
-  new MutationObserver(refresh).observe(list,{childList:true});
-  refresh();
-})();
-</script>
+
 <article class="reading">
 <h2>When do form picks appear?</h2>
-<p>Check the Picks tab from 36 hours before kick-off. Each team needs five completed league games this season. We compare points from those games and publish a pick only when the gap is at least five points. We stop adding new picks 30 minutes before kick-off.</p>
-<p>The schedule refreshes about every three hours. Scores may be delayed. An empty Picks tab means there are no qualifying picks to show. The rule only compares home and away wins and can miss draws.</p>
+<p>Check the Picks tab from 36 hours before kick-off. Each team needs five completed games in the same competition this season. We compare points from those games and publish a pick only when the gap is at least five points. We stop adding new picks 30 minutes before kick-off.</p>
+<p>Form runs from oldest to newest. GF and GA show goals scored and conceded in those matches. For Champions League games we use results after 90 minutes plus stoppage time. The schedule refreshes about every three hours. Scores may be delayed. An empty Picks tab means there are no qualifying picks to show. The rule only compares home and away wins and can miss draws.</p>
 <h2>How to read a 1X2 prediction</h2>
 <p>Read the home team first. A <b>1</b> means a home win, <b>X</b> means a draw and <b>2</b> means an away win. Check which period the competition uses before comparing a result.</p>
 <table><caption>Worked example · fictional results</caption><thead><tr><th>Fixture</th><th>Pick</th><th>Score</th><th>Result</th></tr></thead><tbody>
