@@ -101,7 +101,7 @@ def render(feed,extended=None):
 <div class="mast"><div><a href="{parent[1]}">{parent[0]}</a> &nbsp; / &nbsp; {label}<h1>{esc(title)}</h1>
 <p>Updated <time datetime="{now.isoformat()}">{now.strftime('%d %b %Y · %H:%M EAT')}</time> · Scores may be delayed</p></div></div></header>
 <main>{content(k,rows,now)}<p class="credit">Data provided by <a href="https://www.football-data.org/">football-data.org</a>. <a href="/predictions">Check the latest fixtures and prediction history →</a></p>
-{links(k)}</main><footer>JackBetPot · Adults only · Gambling involves risk. No result is guaranteed.</footer></body></html>'''
+{links(k)}</main><footer>JackBetPot · Adults only · Gambling involves risk. No result is guaranteed.<div class="jb7-links" role="navigation" aria-label="Site information" style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;padding:18px 12px;font:14px/1.6 Arial,sans-serif"><a style="color:inherit;text-decoration:underline;text-underline-offset:3px" href="/about/">About</a><a style="color:inherit;text-decoration:underline;text-underline-offset:3px" href="/editorial-policy/">Editorial policy</a><a style="color:inherit;text-decoration:underline;text-underline-offset:3px" href="/responsible-gambling/">Gambling support</a><a style="color:inherit;text-decoration:underline;text-underline-offset:3px" href="/privacy/">Privacy</a><a style="color:inherit;text-decoration:underline;text-underline-offset:3px" href="/terms/">Terms</a><a style="color:inherit;text-decoration:underline;text-underline-offset:3px" href="/football/form-calculator/">Form calculator</a></div></footer></body></html>'''
         path=Path(slug)/'index.html'
         path.parent.mkdir(parents=True,exist_ok=True)
         path.write_text(html,encoding='utf-8')

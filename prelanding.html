@@ -490,12 +490,6 @@
     </div>
   </div>
 
-  <!-- Live indicator -->
-  <div class="live-ticker">
-    <div class="live-dot"></div>
-    <span><strong id="visitor-count">2,847</strong> users online right now</span>
-  </div>
-
   <!-- Hero Card -->
   <div class="hero-card">
 
@@ -524,7 +518,7 @@
       <div class="bonus-badge-inner">
         <div class="bonus-title">🎰 Top Exclusive Offer Today</div>
         <div class="bonus-amount">Up to $20,000 Welcome Bonus</div>
-        <div class="bonus-sub">Available at our #1 rated platform · BCgame · Verified by JackBetPot</div>
+        <div class="bonus-sub">Available at our #1 rated platform · BCgame</div>
       </div>
     </div>
 
@@ -554,7 +548,7 @@
       </div>
       <div class="age-gate-text">
         <strong>I confirm I am 18+ years old</strong><br />
-        I agree to the <a href="https://jackbetpot.com/faq" style="color:#148bec" onclick="event.stopPropagation()">Terms of Service</a>.
+        I agree to the <a href="/terms/" style="color:#148bec" onclick="event.stopPropagation()">Terms of Service</a>.
         I understand this site contains information about gambling services.
       </div>
     </div>
@@ -578,11 +572,10 @@
   <p class="footer-note">
     Gambling involves risk. Please bet responsibly.
     Only for users aged 18+.
-    <a href="https://jackbetpot.com/faq">Responsible Gambling</a> ·
-    <a href="https://jackbetpot.com/faq">Terms &amp; Conditions</a>
+    <a href="/responsible-gambling/">Responsible Gambling</a> ·
+    <a href="/terms/">Terms &amp; Conditions</a>
   </p>
-
-</div><!-- /page-wrapper -->
+<div class="jb7-links" role="navigation" aria-label="Site information" style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;padding:18px 12px;font:14px/1.6 Arial,sans-serif"><a style="color:inherit;text-decoration:underline;text-underline-offset:3px" href="/about/">About</a><a style="color:inherit;text-decoration:underline;text-underline-offset:3px" href="/editorial-policy/">Editorial policy</a><a style="color:inherit;text-decoration:underline;text-underline-offset:3px" href="/responsible-gambling/">Gambling support</a><a style="color:inherit;text-decoration:underline;text-underline-offset:3px" href="/privacy/">Privacy</a><a style="color:inherit;text-decoration:underline;text-underline-offset:3px" href="/terms/">Terms</a><a style="color:inherit;text-decoration:underline;text-underline-offset:3px" href="/football/form-calculator/">Form calculator</a></div></div><!-- /page-wrapper -->
 
 <!-- =================== SCRIPTS =================== -->
 <script>
@@ -715,7 +708,7 @@ function enterSite(e) {
   enterBtn.classList.remove('pulse');
   setTimeout(() => {
     particleSystem.stop();
-    clearInterval(visitorInterval);
+    
     document.body.style.transition = 'opacity 0.5s ease';
     document.body.style.opacity = '0';
     setTimeout(() => { window.location.href = 'index.html'; }, 500);
@@ -767,18 +760,6 @@ const observer = new IntersectionObserver(entries => {
 }, { threshold: 0.3 });
 observer.observe(document.querySelector('.stats-row'));
 
-/* ====== LIVE VISITOR COUNT FLICKER ====== */
-const visitorInterval = (function () {
-  const el = document.getElementById('visitor-count');
-  let base = 2847;
-  const id = setInterval(() => {
-    const next = base + Math.floor(Math.random() * 5) - 2;
-    base = Math.min(2950, Math.max(2800, next));
-    const txt = base.toLocaleString();
-    if (el.textContent !== txt) el.textContent = txt;
-  }, 4000);
-  return id;
-})();
 </script>
 
 </body>
