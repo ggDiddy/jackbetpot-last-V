@@ -1,0 +1,41 @@
+@font-face{font-family:JBInter;src:url(/fonts/inter.woff);font-display:swap}
+@font-face{font-family:JBManrope;src:url(/fonts/manrope.woff);font-weight:700;font-display:swap}
+nav.jb-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:7px;max-width:820px;margin:18px auto;padding:0 10px}
+nav.jb-links a,.jb-guide .quick a{display:inline-block;background:#e9f3ff;color:#104781;font:700 14px/1.45 JBManrope,Arial,sans-serif;text-decoration:none;padding:11px 15px;border-radius:10px}
+nav.jb-links a:hover,.jb-guide .quick a:hover{color:white;background:#114b8a}
+.jb-guide{margin:0;color:#142e4e;background:#f6f9fd;font:16px/1.65 JBInter,Arial,sans-serif}
+.jb-guide a{color:#0a509b;text-underline-offset:3px}
+.jb-guide header{background:white}
+.jb-guide header nav,.jb-guide .mast>div,.jb-guide main,.jb-guide footer{width:min(92%,760px);margin:auto}
+.jb-guide header nav{display:flex;align-items:center;justify-content:space-between;font:700 15px JBManrope,Arial,sans-serif;padding:7px 0}
+.jb-guide header img{display:block;width:145px}
+.jb-guide .mast{padding:36px 0;background:linear-gradient(112deg,#10213b,#09437b);color:#c8e2ff;font-size:14px}
+.jb-guide .mast a{color:white}
+.jb-guide .mast p{margin:0}
+.jb-guide h1,.jb-guide h2{font-family:JBManrope,Arial,sans-serif;line-height:1.16;letter-spacing:-.03em;text-wrap:balance}
+.jb-guide h1{font-size:clamp(31px,5vw,47px);color:white;margin:14px 0}
+.jb-guide h2{margin:34px 0 15px;font-size:clamp(23px,3vw,30px)}
+.jb-guide .intro{font-size:17px;color:#395471;margin:24px 0}
+.jb-guide .fixture{background:white;border:1px solid #d5e2f1;padding:15px 18px;margin:12px 0;border-radius:15px;box-shadow:0 3px 10px #12346106}
+.jb-guide .fixture time{display:block;text-align:center;color:#47617d;font-size:13px}
+.jb-guide .pair{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;margin-top:8px;font:700 clamp(15px,2.4vw,18px)/1.35 JBManrope,Arial,sans-serif;overflow-wrap:anywhere}
+.jb-guide .pair b:last-child{text-align:right}
+.jb-guide .pair strong{color:#185396;background:#edf5ff;border-radius:9px;padding:4px 10px}
+.jb-guide .forms,.jb-guide .quick{display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;margin-top:7px}
+.jb-guide .forms{color:#486280;font-size:13px}
+.jb-guide .pick{background:#e8f6f1;color:#125541;border-radius:6px;margin:14px 0 0;padding:7px 10px;font-size:14px}
+.jb-guide .credit,.jb-guide footer{color:#47617d;font-size:14px;padding:18px 0;border-top:1px solid #dae5ef}
+.jb-guide main .jb-links{padding:0;justify-content:flex-start}
+.jb-guide table{width:100%;border-collapse:collapse;background:white;font-size:14px}
+.jb-guide th,.jb-guide td{border:1px solid #b1c2d6;padding:6px;text-align:center}
+.jb-guide th:nth-child(2),.jb-guide th:nth-child(3){width:29%}
+.jb-guide button{background:#0e5198;color:white;border:0;padding:12px 18px;font:700 15px JBManrope,Arial;cursor:pointer;border-radius:9px;margin-bottom:16px}
+@media(max-width:500px){nav.jb-links a{font-size:13px;padding:10px}.jb-guide .forms{font-size:12px}.jb-guide .fixture{padding:13px 10px}.jb-guide header nav{font-size:14px}.jb-guide .mast{padding:25px 0}}
+@media print{
+.jb-guide:has(#sheet) :is(header,footer),.jb-guide main:has(#sheet)>:not(#sheet),.jb-guide #print{display:none}
+.jb-guide{background:white;color:black;font-size:11pt}
+.jb-guide main{width:100%}
+.jb-guide #sheet h2{margin-top:0}
+.jb-guide #sheet td{height:8mm;padding:0}
+.jb-guide #sheet table{break-inside:avoid}
+}

@@ -26,7 +26,7 @@ def summary(games):
                 points=sum(3 if a>b else int(a==b) for a,b in last),
                 gf=sum(a for a,b in last), ga=sum(b for a,b in last))
 
-def build(code,matches,now,old):
+def build(code,matches,now,old,extended=False):
     form, rows = {}, []
     for m in sorted(matches,key=lambda x:x['utcDate']):
         t = dt(m['utcDate'])
@@ -38,7 +38,7 @@ def build(code,matches,now,old):
         goals = score(m) if t < now else None
         prev = old.get(m['id'],{})
         in_window = now-timedelta(days=7)<=t<now+timedelta(days=7)
-        if in_window or (prev.get('tip') and now-timedelta(days=90)<=t<now):
+        if extended or in_window or (prev.get('tip') and now-timedelta(days=90)<=t<now):
             row = dict(id=m['id'],league=LEAGUES[code],start=m['utcDate'],
                        teams=[x['name'] for x in teams],status=m['status'],score=goals,
                        crests=[x.get('crest') for x in teams],stats=[summary(a),summary(b)])
@@ -51,7 +51,7 @@ def build(code,matches,now,old):
                 x,y=[s['points'] for s in row['stats']]
                 if abs(x-y)>=5:
                     row['tip']=dict(at=iso(now),points=[x,y],pick='1' if x>y else '2')
-            if in_window or row.get('tip'):
+            if extended or in_window or row.get('tip'):
                 rows.append(row)
         if goals:
             a.append(goals)
@@ -91,6 +91,11 @@ def run():
         source[code]=data['matches']
         time.sleep(2)
     feed=generate(old,source,datetime.now(timezone.utc))
+    from pages import render
+    snapshot=dt(feed['updated'])
+    known={m['id']:m for m in feed['matches']+feed['history']}
+    extended={code:build(code,source[code],snapshot,known,extended=True) for code in ('PL','CL')}
+    render(feed,extended)
     path.write_text(json.dumps(feed,ensure_ascii=False,indent=1)+'\n')
 
 if __name__=='__main__':
