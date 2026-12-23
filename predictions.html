@@ -1,6 +1,22 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Football Jackpot Predictions | JackBetPot</title><meta name="description" content="Learn how to read 1X2 football predictions, compare sample picks with final scores and check your own results with a free calculator."><link rel="canonical" href="https://jackbetpot.com/predictions"><link rel="icon" href="/images/icon.png"><link rel="stylesheet" href="/css/styles.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jackbetpot.com/"}, {"@type": "ListItem", "position": 2, "name": "Predictions", "item": "https://jackbetpot.com/predictions"}]}</script></head>
+<title>Football Jackpot Predictions | JackBetPot</title><meta name="description" content="See football fixtures, form picks and recent scores in Nairobi time. Learn how 1X2 works and check your jackpot predictions against final scores."><link rel="canonical" href="https://jackbetpot.com/predictions"><link rel="icon" href="/images/icon.png"><link rel="stylesheet" href="/css/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jackbetpot.com/"}, {"@type": "ListItem", "position": 2, "name": "Predictions", "item": "https://jackbetpot.com/predictions"}]}</script><style>
+.guide{padding:98px 18px 30px}
+.guide h1{font-size:clamp(30px,4vw,46px)}
+.guide p{margin:12px auto;font-size:16px}
+#football-board{margin:24px auto 0}
+#football-board .fb-controls select{max-width:100%}
+#football-board .more-games{width:100%;margin:4px 0}
+#football-board [hidden]{display:none}
+#football-board .fb-line strong{min-width:0}
+#football-board .fb-line{font-size:clamp(14px,2.4vw,17px)}
+#football-board article>small{display:block;margin:0}
+#football-board article>small:last-child{font-size:13px}
+#football-board .fb-controls{position:sticky;top:69px;background:#f3f7fc;padding:7px 0;z-index:2;margin:8px 0}
+@media(max-width:560px){#football-board .fb-controls select{width:100%}
+#football-board .fb-controls button{padding:8px 4px}
+#football-board article{padding:12px}}
+</style></head>
 <body><nav class="navbar">
       <div class="container">
         <a href="/" class="nav-logo">
@@ -18,10 +34,48 @@
           <span></span><span></span><span></span>
         </div>
       </div>
-    </nav><main><header class="guide"><p class="kicker">Free guide &nbsp; / &nbsp; 1X2</p><h1>Football jackpot predictions</h1>
-<p>Check your picks against final scores. The examples below use fictional teams. There are no live tips or verified picks for today.</p>
-<a href="/kenya">Kenya guide · Nairobi kick-off times ↗</a></header>
+    </nav><main><header class="guide"><p class="kicker">European leagues &nbsp; / &nbsp; 1X2</p><h1>Football jackpot predictions</h1>
+<p>Compare upcoming matches, form picks and final scores. Kick-off times are shown in Nairobi time (EAT).</p>
+<a href="#checker">Check my results</a> &nbsp; · &nbsp; <a href="/kenya">Kenya guide</a></header>
+<script src="/football/board.js" data-repo="ggDiddy/jackbetpot-last-V" data-branch="main"></script>
+<noscript><p class="reading">Turn on JavaScript to see the match list and check results.</p></noscript>
+<script>
+(() => {
+  const board = document.getElementById('football-board');
+  const list = board?.querySelector('[aria-live="polite"]');
+  if (!list) return;
+  const more = document.createElement('button');
+  more.type = 'button';
+  more.className = 'more-games';
+  list.after(more);
+  const step = 6;
+  let limit = step;
+  function refresh() {
+    const cards = list.querySelectorAll('article');
+    cards.forEach((card, i) => {card.hidden = i >= limit});
+    more.hidden = cards.length <= step;
+    more.textContent = limit >= cards.length ? 'Show fewer matches' :
+      'Show more matches (' + limit + ' of ' + cards.length + ')';
+  }
+  more.onclick = () => {
+    if (limit >= list.querySelectorAll('article').length) {
+      limit = step;
+      board.scrollIntoView();
+    } else limit += step;
+    refresh();
+  };
+  board.addEventListener('click', e => {
+    if (e.target.closest('.fb-controls button')) limit = step;
+  },true);
+  board.addEventListener('change', () => {limit = step},true);
+  new MutationObserver(refresh).observe(list,{childList:true});
+  refresh();
+})();
+</script>
 <article class="reading">
+<h2>When do form picks appear?</h2>
+<p>Check the Picks tab from 36 hours before kick-off. Each team needs five completed league games this season. We compare points from those games and publish a pick only when the gap is at least five points. We stop adding new picks 30 minutes before kick-off.</p>
+<p>The schedule refreshes about every three hours. Scores may be delayed. An empty Picks tab means there are no qualifying picks to show. The rule only compares home and away wins and can miss draws.</p>
 <h2>How to read a 1X2 prediction</h2>
 <p>Read the home team first. A <b>1</b> means a home win, <b>X</b> means a draw and <b>2</b> means an away win. Check which period the competition uses before comparing a result.</p>
 <table><caption>Worked example · fictional results</caption><thead><tr><th>Fixture</th><th>Pick</th><th>Score</th><th>Result</th></tr></thead><tbody>
@@ -29,7 +83,7 @@
 <tr><td>Vale v Park</td><td>X</td><td>1–2</td><td>Miss</td></tr>
 <tr><td>Lake v Hill</td><td>2</td><td>0–1</td><td>Hit</td></tr></tbody></table>
 <p>Vale lost at home, so the second result is 2. Two of the three picks were correct. The full card missed.</p>
-<section class="tool"><h2>Check your results</h2><p>Enter one symbol per match in fixture order. Use 1, X or 2. Spaces are optional. Leave unfinished rounds until the results are final.</p>
+<section class="tool" id="checker"><h2>Check your results</h2><p>Enter one symbol per match in fixture order. Use 1, X or 2. Spaces are optional. Leave unfinished rounds until the results are final.</p>
 <form id="check"><label>Your predictions<input name="picks" maxlength="100" required placeholder="1 X 2"></label><label>Final outcomes<input name="scores" maxlength="100" required placeholder="1 2 2"></label><button>Compare results</button><output aria-live="polite"></output></form></section>
 <h2>How reliable are jackpot tips?</h2><p>A high percentage of correct match predictions can hide a low number of correct cards. For example, ten rounds with 12 correct picks out of 13 each give a 92.3% match hit rate and zero perfect rounds.</p>
 <p>Look for timestamps before kick-off, a full record including losses and clear rules for postponed matches. A record showing only winners cannot establish accuracy or profit.</p>
