@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:53:22Z",
+ "updated": "2026-12-23T22:05:10Z",
  "matches": [
   {
    "id": 558482,
@@ -13,6 +13,24 @@
    "score": [
     2,
     6
+   ],
+   "crests": [
+    "https://crests.football-data.org/470.png",
+    "https://crests.football-data.org/110.png"
+   ],
+   "stats": [
+    {
+     "form": "LLWDW",
+     "points": 7,
+     "gf": 11,
+     "ga": 12
+    },
+    {
+     "form": "DWWDW",
+     "points": 11,
+     "gf": 10,
+     "ga": 5
+    }
    ]
   },
   {
@@ -27,6 +45,24 @@
    "score": [
     2,
     0
+   ],
+   "crests": [
+    "https://crests.football-data.org/5.png",
+    "https://crests.football-data.org/12.png"
+   ],
+   "stats": [
+    {
+     "form": "WDDWL",
+     "points": 8,
+     "gf": 5,
+     "ga": 5
+    },
+    {
+     "form": "LWDLL",
+     "points": 4,
+     "gf": 8,
+     "ga": 9
+    }
    ]
   },
   {
@@ -41,6 +77,24 @@
    "score": [
     1,
     5
+   ],
+   "crests": [
+    "https://crests.football-data.org/5890.png",
+    "https://crests.football-data.org/108.png"
+   ],
+   "stats": [
+    {
+     "form": "DLLWL",
+     "points": 4,
+     "gf": 3,
+     "ga": 7
+    },
+    {
+     "form": "WDWDD",
+     "points": 9,
+     "gf": 17,
+     "ga": 11
+    }
    ]
   },
   {
@@ -55,6 +109,24 @@
    "score": [
     1,
     4
+   ],
+   "crests": [
+    "https://crests.football-data.org/402.png",
+    "https://crests.football-data.org/67.png"
+   ],
+   "stats": [
+    {
+     "form": "WWDDW",
+     "points": 11,
+     "gf": 12,
+     "ga": 2
+    },
+    {
+     "form": "DWWLW",
+     "points": 10,
+     "gf": 8,
+     "ga": 4
+    }
    ]
   },
   {
@@ -69,6 +141,24 @@
    "score": [
     4,
     0
+   ],
+   "crests": [
+    "https://crests.football-data.org/559.png",
+    "https://crests.football-data.org/5335.png"
+   ],
+   "stats": [
+    {
+     "form": "DDWWD",
+     "points": 9,
+     "gf": 11,
+     "ga": 4
+    },
+    {
+     "form": "WWWLD",
+     "points": 10,
+     "gf": 10,
+     "ga": 7
+    }
    ]
   },
   {
@@ -83,6 +173,24 @@
    "score": [
     4,
     1
+   ],
+   "crests": [
+    "https://crests.football-data.org/471.png",
+    "https://crests.football-data.org/112.png"
+   ],
+   "stats": [
+    {
+     "form": "LLDLW",
+     "points": 4,
+     "gf": 2,
+     "ga": 7
+    },
+    {
+     "form": "LLLLW",
+     "points": 3,
+     "gf": 3,
+     "ga": 11
+    }
    ]
   },
   {
@@ -97,6 +205,24 @@
    "score": [
     1,
     1
+   ],
+   "crests": [
+    "https://crests.football-data.org/719.png",
+    "https://crests.football-data.org/7.png"
+   ],
+   "stats": [
+    {
+     "form": "LLLWW",
+     "points": 6,
+     "gf": 10,
+     "ga": 11
+    },
+    {
+     "form": "WLDWL",
+     "points": 7,
+     "gf": 6,
+     "ga": 9
+    }
    ]
   },
   {
@@ -111,6 +237,24 @@
    "score": [
     4,
     1
+   ],
+   "crests": [
+    "https://crests.football-data.org/3.png",
+    "https://crests.football-data.org/19.png"
+   ],
+   "stats": [
+    {
+     "form": "WWWWW",
+     "points": 15,
+     "gf": 14,
+     "ga": 3
+    },
+    {
+     "form": "DWDWD",
+     "points": 9,
+     "gf": 9,
+     "ga": 7
+    }
    ]
   },
   {
@@ -125,6 +269,24 @@
    "score": [
     2,
     2
+   ],
+   "crests": [
+    "https://crests.football-data.org/15.png",
+    "https://crests.football-data.org/1.png"
+   ],
+   "stats": [
+    {
+     "form": "LLWWL",
+     "points": 6,
+     "gf": 8,
+     "ga": 11
+    },
+    {
+     "form": "LDWLW",
+     "points": 7,
+     "gf": 11,
+     "ga": 6
+    }
    ]
   },
   {
@@ -139,6 +301,24 @@
    "score": [
     3,
     2
+   ],
+   "crests": [
+    "https://crests.football-data.org/16.png",
+    "https://crests.football-data.org/29.png"
+   ],
+   "stats": [
+    {
+     "form": "LWWWL",
+     "points": 9,
+     "gf": 13,
+     "ga": 10
+    },
+    {
+     "form": "DLWLL",
+     "points": 4,
+     "gf": 11,
+     "ga": 12
+    }
    ]
   },
   {
@@ -153,6 +333,24 @@
    "score": [
     3,
     0
+   ],
+   "crests": [
+    "https://crests.football-data.org/341.png",
+    "https://crests.football-data.org/63.png"
+   ],
+   "stats": [
+    {
+     "form": "WWLWD",
+     "points": 10,
+     "gf": 9,
+     "ga": 4
+    },
+    {
+     "form": "DLDDL",
+     "points": 3,
+     "gf": 5,
+     "ga": 8
+    }
    ]
   },
   {
@@ -167,6 +365,24 @@
    "score": [
     2,
     1
+   ],
+   "crests": [
+    "https://crests.football-data.org/65.png",
+    "https://crests.football-data.org/322.png"
+   ],
+   "stats": [
+    {
+     "form": "DDWDD",
+     "points": 7,
+     "gf": 9,
+     "ga": 7
+    },
+    {
+     "form": "WWDWW",
+     "points": 13,
+     "gf": 10,
+     "ga": 3
+    }
    ]
   },
   {
@@ -181,6 +397,24 @@
    "score": [
     1,
     1
+   ],
+   "crests": [
+    "https://crests.football-data.org/bournemouth.png",
+    "https://crests.football-data.org/1076.png"
+   ],
+   "stats": [
+    {
+     "form": "WWDLL",
+     "points": 7,
+     "gf": 5,
+     "ga": 7
+    },
+    {
+     "form": "WLWLL",
+     "points": 6,
+     "gf": 6,
+     "ga": 14
+    }
    ]
   },
   {
@@ -195,6 +429,24 @@
    "score": [
     0,
     2
+   ],
+   "crests": [
+    "https://crests.football-data.org/95.png",
+    "https://crests.football-data.org/80.png"
+   ],
+   "stats": [
+    {
+     "form": "LWDWD",
+     "points": 8,
+     "gf": 7,
+     "ga": 6
+    },
+    {
+     "form": "DWDDD",
+     "points": 7,
+     "gf": 4,
+     "ga": 3
+    }
    ]
   },
   {
@@ -209,6 +461,24 @@
    "score": [
     1,
     1
+   ],
+   "crests": [
+    "https://crests.football-data.org/98.png",
+    "https://crests.football-data.org/7397.png"
+   ],
+   "stats": [
+    {
+     "form": "WWWWD",
+     "points": 13,
+     "gf": 10,
+     "ga": 3
+    },
+    {
+     "form": "LWWLW",
+     "points": 9,
+     "gf": 7,
+     "ga": 5
+    }
    ]
   },
   {
@@ -223,6 +493,24 @@
    "score": [
     2,
     1
+   ],
+   "crests": [
+    "https://crests.football-data.org/64.png",
+    "https://crests.football-data.org/73.png"
+   ],
+   "stats": [
+    {
+     "form": "WDWLD",
+     "points": 8,
+     "gf": 7,
+     "ga": 5
+    },
+    {
+     "form": "WWDDL",
+     "points": 8,
+     "gf": 6,
+     "ga": 4
+    }
    ]
   },
   {
@@ -237,6 +525,24 @@
    "score": [
     1,
     3
+   ],
+   "crests": [
+    "https://crests.football-data.org/79.png",
+    "https://crests.football-data.org/94.png"
+   ],
+   "stats": [
+    {
+     "form": "DWDWL",
+     "points": 8,
+     "gf": 5,
+     "ga": 7
+    },
+    {
+     "form": "WLWWW",
+     "points": 12,
+     "gf": 11,
+     "ga": 5
+    }
    ]
   },
   {
@@ -251,6 +557,24 @@
    "score": [
     2,
     0
+   ],
+   "crests": [
+    "https://crests.football-data.org/721.png",
+    "https://crests.football-data.org/4.png"
+   ],
+   "stats": [
+    {
+     "form": "WWDLL",
+     "points": 7,
+     "gf": 14,
+     "ga": 12
+    },
+    {
+     "form": "WWLWW",
+     "points": 12,
+     "gf": 9,
+     "ga": 5
+    }
    ]
   },
   {
@@ -265,6 +589,24 @@
    "score": [
     0,
     3
+   ],
+   "crests": [
+    "https://crests.football-data.org/100.png",
+    "https://crests.football-data.org/109.png"
+   ],
+   "stats": [
+    {
+     "form": "WWWLL",
+     "points": 9,
+     "gf": 13,
+     "ga": 4
+    },
+    {
+     "form": "DWLWL",
+     "points": 7,
+     "gf": 11,
+     "ga": 7
+    }
    ]
   },
   {
@@ -279,6 +621,24 @@
    "score": [
     3,
     0
+   ],
+   "crests": [
+    "https://crests.football-data.org/81.png",
+    "https://crests.football-data.org/92.png"
+   ],
+   "stats": [
+    {
+     "form": "WWWWW",
+     "points": 15,
+     "gf": 20,
+     "ga": 5
+    },
+    {
+     "form": "LLLLW",
+     "points": 3,
+     "gf": 7,
+     "ga": 14
+    }
    ]
   },
   {
@@ -293,6 +653,24 @@
    "score": [
     1,
     3
+   ],
+   "crests": [
+    "https://crests.football-data.org/99.png",
+    "https://crests.football-data.org/103.png"
+   ],
+   "stats": [
+    {
+     "form": "DLLWL",
+     "points": 4,
+     "gf": 5,
+     "ga": 8
+    },
+    {
+     "form": "WDDWL",
+     "points": 8,
+     "gf": 5,
+     "ga": 4
+    }
    ]
   },
   {
@@ -307,6 +685,24 @@
    "score": [
     3,
     2
+   ],
+   "crests": [
+    "https://crests.football-data.org/87.png",
+    "https://crests.football-data.org/84.png"
+   ],
+   "stats": [
+    {
+     "form": "LWWLL",
+     "points": 6,
+     "gf": 3,
+     "ga": 9
+    },
+    {
+     "form": "LLLLL",
+     "points": 0,
+     "gf": 5,
+     "ga": 19
+    }
    ]
   },
   {
@@ -321,6 +717,24 @@
    "score": [
     4,
     0
+   ],
+   "crests": [
+    "https://crests.football-data.org/397.png",
+    "https://crests.football-data.org/349.png"
+   ],
+   "stats": [
+    {
+     "form": "LLDDW",
+     "points": 5,
+     "gf": 2,
+     "ga": 4
+    },
+    {
+     "form": "LDLLL",
+     "points": 1,
+     "gf": 3,
+     "ga": 11
+    }
    ]
   },
   {
@@ -335,6 +749,24 @@
    "score": [
     2,
     1
+   ],
+   "crests": [
+    "https://crests.football-data.org/351.png",
+    "https://crests.football-data.org/62.png"
+   ],
+   "stats": [
+    {
+     "form": "LWDDD",
+     "points": 6,
+     "gf": 6,
+     "ga": 7
+    },
+    {
+     "form": "LDLDL",
+     "points": 2,
+     "gf": 5,
+     "ga": 11
+    }
    ]
   },
   {
@@ -349,6 +781,24 @@
    "score": [
     2,
     2
+   ],
+   "crests": [
+    "https://crests.football-data.org/71.png",
+    "https://crests.football-data.org/354.png"
+   ],
+   "stats": [
+    {
+     "form": "DLLWD",
+     "points": 5,
+     "gf": 4,
+     "ga": 6
+    },
+    {
+     "form": "LLLDW",
+     "points": 4,
+     "gf": 10,
+     "ga": 12
+    }
    ]
   },
   {
@@ -363,6 +813,24 @@
    "score": [
     1,
     0
+   ],
+   "crests": [
+    "https://crests.football-data.org/586.png",
+    "https://crests.football-data.org/104.png"
+   ],
+   "stats": [
+    {
+     "form": "DLLDD",
+     "points": 3,
+     "gf": 7,
+     "ga": 9
+    },
+    {
+     "form": "WLLLD",
+     "points": 4,
+     "gf": 2,
+     "ga": 6
+    }
    ]
   },
   {
@@ -377,6 +845,24 @@
    "score": [
     1,
     2
+   ],
+   "crests": [
+    "https://crests.football-data.org/454.png",
+    "https://crests.football-data.org/5911.png"
+   ],
+   "stats": [
+    {
+     "form": "WLDWD",
+     "points": 8,
+     "gf": 4,
+     "ga": 6
+    },
+    {
+     "form": "LWLWW",
+     "points": 9,
+     "gf": 7,
+     "ga": 6
+    }
    ]
   },
   {
@@ -391,6 +877,24 @@
    "score": [
     2,
     1
+   ],
+   "crests": [
+    "https://crests.football-data.org/17.png",
+    "https://crests.football-data.org/10.png"
+   ],
+   "stats": [
+    {
+     "form": "WWDDW",
+     "points": 11,
+     "gf": 10,
+     "ga": 4
+    },
+    {
+     "form": "WDDLW",
+     "points": 8,
+     "gf": 7,
+     "ga": 8
+    }
    ]
   },
   {
@@ -405,6 +909,24 @@
    "score": [
     0,
     2
+   ],
+   "crests": [
+    "https://crests.football-data.org/558.png",
+    "https://crests.football-data.org/78.png"
+   ],
+   "stats": [
+    {
+     "form": "DLLLD",
+     "points": 2,
+     "gf": 4,
+     "ga": 9
+    },
+    {
+     "form": "WWLLD",
+     "points": 7,
+     "gf": 14,
+     "ga": 12
+    }
    ]
   },
   {
@@ -419,6 +941,24 @@
    "score": [
     3,
     2
+   ],
+   "crests": [
+    "https://crests.football-data.org/57.png",
+    "https://crests.football-data.org/66.png"
+   ],
+   "stats": [
+    {
+     "form": "DDDDW",
+     "points": 7,
+     "gf": 10,
+     "ga": 7
+    },
+    {
+     "form": "LLLWL",
+     "points": 3,
+     "gf": 5,
+     "ga": 13
+    }
    ]
   },
   {
@@ -433,6 +973,24 @@
    "score": [
     1,
     5
+   ],
+   "crests": [
+    "https://crests.football-data.org/28.png",
+    "https://crests.football-data.org/2.png"
+   ],
+   "stats": [
+    {
+     "form": "LLLLL",
+     "points": 0,
+     "gf": 4,
+     "ga": 13
+    },
+    {
+     "form": "WLLDW",
+     "points": 7,
+     "gf": 6,
+     "ga": 8
+    }
    ]
   },
   {
@@ -447,6 +1005,24 @@
    "score": [
     0,
     2
+   ],
+   "crests": [
+    "https://crests.football-data.org/107.png",
+    "https://crests.football-data.org/115.png"
+   ],
+   "stats": [
+    {
+     "form": "LWLDL",
+     "points": 4,
+     "gf": 5,
+     "ga": 11
+    },
+    {
+     "form": "LDWLL",
+     "points": 4,
+     "gf": 5,
+     "ga": 10
+    }
    ]
   },
   {
@@ -461,6 +1037,24 @@
    "score": [
     1,
     0
+   ],
+   "crests": [
+    "https://crests.football-data.org/82.png",
+    "https://crests.football-data.org/88.png"
+   ],
+   "stats": [
+    {
+     "form": "LLDLL",
+     "points": 1,
+     "gf": 0,
+     "ga": 10
+    },
+    {
+     "form": "DDLLD",
+     "points": 3,
+     "gf": 6,
+     "ga": 9
+    }
    ]
   },
   {
@@ -475,6 +1069,24 @@
    "score": [
     2,
     0
+   ],
+   "crests": [
+    "https://crests.football-data.org/263.png",
+    "https://crests.football-data.org/285.png"
+   ],
+   "stats": [
+    {
+     "form": "DWWDD",
+     "points": 9,
+     "gf": 10,
+     "ga": 7
+    },
+    {
+     "form": "LDLLD",
+     "points": 2,
+     "gf": 3,
+     "ga": 8
+    }
    ]
   },
   {
@@ -489,6 +1101,24 @@
    "score": [
     2,
     1
+   ],
+   "crests": [
+    "https://crests.football-data.org/6.png",
+    "https://crests.football-data.org/18.png"
+   ],
+   "stats": [
+    {
+     "form": "LDLLW",
+     "points": 4,
+     "gf": 5,
+     "ga": 12
+    },
+    {
+     "form": "LLDLD",
+     "points": 2,
+     "gf": 7,
+     "ga": 12
+    }
    ]
   },
   {
@@ -503,6 +1133,24 @@
    "score": [
     2,
     2
+   ],
+   "crests": [
+    "https://crests.football-data.org/102.png",
+    "https://crests.football-data.org/113.png"
+   ],
+   "stats": [
+    {
+     "form": "WDWDW",
+     "points": 11,
+     "gf": 12,
+     "ga": 7
+    },
+    {
+     "form": "DWDLD",
+     "points": 6,
+     "gf": 3,
+     "ga": 3
+    }
    ]
   },
   {
@@ -517,6 +1165,24 @@
    "score": [
     0,
     3
+   ],
+   "crests": [
+    "https://crests.football-data.org/560.png",
+    "https://crests.football-data.org/86.png"
+   ],
+   "stats": [
+    {
+     "form": "DLLWD",
+     "points": 5,
+     "gf": 5,
+     "ga": 10
+    },
+    {
+     "form": "WLWDW",
+     "points": 10,
+     "gf": 13,
+     "ga": 4
+    }
    ]
   },
   {
@@ -531,6 +1197,24 @@
    "score": [
     0,
     2
+   ],
+   "crests": [
+    "https://crests.football-data.org/61.png",
+    "https://crests.football-data.org/58.png"
+   ],
+   "stats": [
+    {
+     "form": "LLWWD",
+     "points": 7,
+     "gf": 11,
+     "ga": 11
+    },
+    {
+     "form": "DDWDW",
+     "points": 9,
+     "gf": 13,
+     "ga": 6
+    }
    ]
   },
   {
@@ -545,6 +1229,24 @@
    "score": [
     2,
     1
+   ],
+   "crests": [
+    "https://crests.football-data.org/77.png",
+    "https://crests.football-data.org/90.png"
+   ],
+   "stats": [
+    {
+     "form": "LWDWD",
+     "points": 8,
+     "gf": 11,
+     "ga": 6
+    },
+    {
+     "form": "WDLWD",
+     "points": 8,
+     "gf": 10,
+     "ga": 8
+    }
    ]
   },
   {
@@ -556,7 +1258,25 @@
     "Leeds United FC"
    ],
    "status": "TIMED",
-   "score": null
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/58.png",
+    "https://crests.football-data.org/341.png"
+   ],
+   "stats": [
+    {
+     "form": "DWDWW",
+     "points": 11,
+     "gf": 15,
+     "ga": 6
+    },
+    {
+     "form": "WLWDW",
+     "points": 10,
+     "gf": 8,
+     "ga": 3
+    }
+   ]
   },
   {
    "id": 560705,
@@ -567,7 +1287,25 @@
     "Sunderland AFC"
    ],
    "status": "TIMED",
-   "score": null
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/62.png",
+    "https://crests.football-data.org/71.png"
+   ],
+   "stats": [
+    {
+     "form": "DLDLL",
+     "points": 2,
+     "gf": 6,
+     "ga": 9
+    },
+    {
+     "form": "LLWDD",
+     "points": 5,
+     "gf": 6,
+     "ga": 8
+    }
+   ]
   },
   {
    "id": 560708,
@@ -578,7 +1316,25 @@
     "Brighton & Hove Albion FC"
    ],
    "status": "TIMED",
-   "score": null
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/63.png",
+    "https://crests.football-data.org/397.png"
+   ],
+   "stats": [
+    {
+     "form": "LDDLL",
+     "points": 2,
+     "gf": 4,
+     "ga": 10
+    },
+    {
+     "form": "LDDWW",
+     "points": 8,
+     "gf": 6,
+     "ga": 2
+    }
+   ]
   },
   {
    "id": 560709,
@@ -589,7 +1345,25 @@
     "AFC Bournemouth"
    ],
    "status": "TIMED",
-   "score": null
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/73.png",
+    "https://crests.football-data.org/bournemouth.png"
+   ],
+   "stats": [
+    {
+     "form": "WDDLL",
+     "points": 5,
+     "gf": 5,
+     "ga": 6
+    },
+    {
+     "form": "WDLLD",
+     "points": 5,
+     "gf": 4,
+     "ga": 8
+    }
+   ]
   },
   {
    "id": 560711,
@@ -600,7 +1374,25 @@
     "Brentford FC"
    ],
    "status": "TIMED",
-   "score": null
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/349.png",
+    "https://crests.football-data.org/402.png"
+   ],
+   "stats": [
+    {
+     "form": "DLLLL",
+     "points": 1,
+     "gf": 3,
+     "ga": 13
+    },
+    {
+     "form": "WDDWL",
+     "points": 8,
+     "gf": 9,
+     "ga": 6
+    }
+   ]
   },
   {
    "id": 560710,
@@ -611,7 +1403,25 @@
     "Liverpool FC"
    ],
    "status": "TIMED",
-   "score": null
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/322.png",
+    "https://crests.football-data.org/64.png"
+   ],
+   "stats": [
+    {
+     "form": "WDWWL",
+     "points": 10,
+     "gf": 9,
+     "ga": 5
+    },
+    {
+     "form": "DWLDW",
+     "points": 8,
+     "gf": 5,
+     "ga": 6
+    }
+   ]
   },
   {
    "id": 560707,
@@ -622,7 +1432,25 @@
     "Manchester City FC"
    ],
    "status": "TIMED",
-   "score": null
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/67.png",
+    "https://crests.football-data.org/65.png"
+   ],
+   "stats": [
+    {
+     "form": "WWLWW",
+     "points": 12,
+     "gf": 10,
+     "ga": 3
+    },
+    {
+     "form": "DWDDW",
+     "points": 9,
+     "gf": 10,
+     "ga": 7
+    }
+   ]
   },
   {
    "id": 560706,
@@ -633,7 +1461,25 @@
     "Chelsea FC"
    ],
    "status": "TIMED",
-   "score": null
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/1076.png",
+    "https://crests.football-data.org/61.png"
+   ],
+   "stats": [
+    {
+     "form": "LWLLD",
+     "points": 4,
+     "gf": 4,
+     "ga": 13
+    },
+    {
+     "form": "LWWDL",
+     "points": 7,
+     "gf": 10,
+     "ga": 9
+    }
+   ]
   },
   {
    "id": 560703,
@@ -644,7 +1490,25 @@
     "Nottingham Forest FC"
    ],
    "status": "TIMED",
-   "score": null
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/66.png",
+    "https://crests.football-data.org/351.png"
+   ],
+   "stats": [
+    {
+     "form": "LLWLL",
+     "points": 3,
+     "gf": 7,
+     "ga": 12
+    },
+    {
+     "form": "WDDDW",
+     "points": 9,
+     "gf": 8,
+     "ga": 6
+    }
+   ]
   },
   {
    "id": 560704,
@@ -655,7 +1519,25 @@
     "Arsenal FC"
    ],
    "status": "TIMED",
-   "score": null
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/354.png",
+    "https://crests.football-data.org/57.png"
+   ],
+   "stats": [
+    {
+     "form": "LLDWD",
+     "points": 5,
+     "gf": 10,
+     "ga": 11
+    },
+    {
+     "form": "DDDWW",
+     "points": 9,
+     "gf": 11,
+     "ga": 7
+    }
+   ]
   },
   {
    "id": 560716,
@@ -666,7 +1548,25 @@
     "Leeds United FC"
    ],
    "status": "TIMED",
-   "score": null
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/322.png",
+    "https://crests.football-data.org/341.png"
+   ],
+   "stats": [
+    {
+     "form": "WDWWL",
+     "points": 10,
+     "gf": 9,
+     "ga": 5
+    },
+    {
+     "form": "WLWDW",
+     "points": 10,
+     "gf": 8,
+     "ga": 3
+    }
+   ]
   },
   {
    "id": 560719,
@@ -677,7 +1577,25 @@
     "Brighton & Hove Albion FC"
    ],
    "status": "TIMED",
-   "score": null
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/73.png",
+    "https://crests.football-data.org/397.png"
+   ],
+   "stats": [
+    {
+     "form": "WDDLL",
+     "points": 5,
+     "gf": 5,
+     "ga": 6
+    },
+    {
+     "form": "LDDWW",
+     "points": 8,
+     "gf": 6,
+     "ga": 2
+    }
+   ]
   },
   {
    "id": 560720,
@@ -688,7 +1606,25 @@
     "Manchester City FC"
    ],
    "status": "TIMED",
-   "score": null
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/62.png",
+    "https://crests.football-data.org/65.png"
+   ],
+   "stats": [
+    {
+     "form": "DLDLL",
+     "points": 2,
+     "gf": 6,
+     "ga": 9
+    },
+    {
+     "form": "DWDDW",
+     "points": 9,
+     "gf": 10,
+     "ga": 7
+    }
+   ]
   },
   {
    "id": 560712,
@@ -699,7 +1635,25 @@
     "Arsenal FC"
    ],
    "status": "TIMED",
-   "score": null
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/63.png",
+    "https://crests.football-data.org/57.png"
+   ],
+   "stats": [
+    {
+     "form": "LDDLL",
+     "points": 2,
+     "gf": 4,
+     "ga": 10
+    },
+    {
+     "form": "DDDWW",
+     "points": 9,
+     "gf": 11,
+     "ga": 7
+    }
+   ]
   },
   {
    "id": 560713,
@@ -710,7 +1664,25 @@
     "Brentford FC"
    ],
    "status": "TIMED",
-   "score": null
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/1076.png",
+    "https://crests.football-data.org/402.png"
+   ],
+   "stats": [
+    {
+     "form": "LWLLD",
+     "points": 4,
+     "gf": 4,
+     "ga": 13
+    },
+    {
+     "form": "WDDWL",
+     "points": 8,
+     "gf": 9,
+     "ga": 6
+    }
+   ]
   },
   {
    "id": 560715,
@@ -721,7 +1693,25 @@
     "Nottingham Forest FC"
    ],
    "status": "TIMED",
-   "score": null
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/67.png",
+    "https://crests.football-data.org/351.png"
+   ],
+   "stats": [
+    {
+     "form": "WWLWW",
+     "points": 12,
+     "gf": 10,
+     "ga": 3
+    },
+    {
+     "form": "WDDDW",
+     "points": 9,
+     "gf": 8,
+     "ga": 6
+    }
+   ]
   },
   {
    "id": 560717,
@@ -732,7 +1722,25 @@
     "Sunderland AFC"
    ],
    "status": "TIMED",
-   "score": null
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/66.png",
+    "https://crests.football-data.org/71.png"
+   ],
+   "stats": [
+    {
+     "form": "LLWLL",
+     "points": 3,
+     "gf": 7,
+     "ga": 12
+    },
+    {
+     "form": "LLWDD",
+     "points": 5,
+     "gf": 6,
+     "ga": 8
+    }
+   ]
   },
   {
    "id": 560721,
@@ -743,7 +1751,25 @@
     "AFC Bournemouth"
    ],
    "status": "TIMED",
-   "score": null
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/354.png",
+    "https://crests.football-data.org/bournemouth.png"
+   ],
+   "stats": [
+    {
+     "form": "LLDWD",
+     "points": 5,
+     "gf": 10,
+     "ga": 11
+    },
+    {
+     "form": "WDLLD",
+     "points": 5,
+     "gf": 4,
+     "ga": 8
+    }
+   ]
   },
   {
    "id": 560714,
@@ -754,7 +1780,25 @@
     "Liverpool FC"
    ],
    "status": "TIMED",
-   "score": null
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/58.png",
+    "https://crests.football-data.org/64.png"
+   ],
+   "stats": [
+    {
+     "form": "DWDWW",
+     "points": 11,
+     "gf": 15,
+     "ga": 6
+    },
+    {
+     "form": "DWLDW",
+     "points": 8,
+     "gf": 5,
+     "ga": 6
+    }
+   ]
   },
   {
    "id": 560718,
@@ -765,7 +1809,26 @@
     "Chelsea FC"
    ],
    "status": "TIMED",
-   "score": null
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/349.png",
+    "https://crests.football-data.org/61.png"
+   ],
+   "stats": [
+    {
+     "form": "DLLLL",
+     "points": 1,
+     "gf": 3,
+     "ga": 13
+    },
+    {
+     "form": "LWWDL",
+     "points": 7,
+     "gf": 10,
+     "ga": 9
+    }
+   ]
   }
- ]
+ ],
+ "history": []
 }
