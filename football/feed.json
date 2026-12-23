@@ -1,0 +1,771 @@
+{
+ "updated": "2026-12-23T21:53:22Z",
+ "matches": [
+  {
+   "id": 558482,
+   "league": "Serie A",
+   "start": "2026-12-18T17:30:00Z",
+   "teams": [
+    "Frosinone Calcio",
+    "SS Lazio"
+   ],
+   "status": "FINISHED",
+   "score": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": 565894,
+   "league": "Bundesliga",
+   "start": "2026-12-18T19:30:00Z",
+   "teams": [
+    "FC Bayern München",
+    "SV Werder Bremen"
+   ],
+   "status": "FINISHED",
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "id": 558486,
+   "league": "Serie A",
+   "start": "2026-12-18T19:45:00Z",
+   "teams": [
+    "US Lecce",
+    "FC Internazionale Milano"
+   ],
+   "status": "FINISHED",
+   "score": [
+    1,
+    5
+   ]
+  },
+  {
+   "id": 560695,
+   "league": "Premier League",
+   "start": "2026-12-19T12:30:00Z",
+   "teams": [
+    "Brentford FC",
+    "Newcastle United FC"
+   ],
+   "status": "FINISHED",
+   "score": [
+    1,
+    4
+   ]
+  },
+  {
+   "id": 564797,
+   "league": "La Liga",
+   "start": "2026-12-19T13:00:00Z",
+   "teams": [
+    "Sevilla FC",
+    "Real Racing Club de Santander"
+   ],
+   "status": "FINISHED",
+   "score": [
+    4,
+    0
+   ]
+  },
+  {
+   "id": 558480,
+   "league": "Serie A",
+   "start": "2026-12-19T14:00:00Z",
+   "teams": [
+    "US Sassuolo Calcio",
+    "Parma Calcio 1913"
+   ],
+   "status": "FINISHED",
+   "score": [
+    4,
+    1
+   ]
+  },
+  {
+   "id": 565895,
+   "league": "Bundesliga",
+   "start": "2026-12-19T14:30:00Z",
+   "teams": [
+    "SV 07 Elversberg",
+    "Hamburger SV"
+   ],
+   "status": "FINISHED",
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": 565896,
+   "league": "Bundesliga",
+   "start": "2026-12-19T14:30:00Z",
+   "teams": [
+    "Bayer 04 Leverkusen",
+    "Eintracht Frankfurt"
+   ],
+   "status": "FINISHED",
+   "score": [
+    4,
+    1
+   ]
+  },
+  {
+   "id": 565899,
+   "league": "Bundesliga",
+   "start": "2026-12-19T14:30:00Z",
+   "teams": [
+    "1. FSV Mainz 05",
+    "1. FC Köln"
+   ],
+   "status": "FINISHED",
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": 565901,
+   "league": "Bundesliga",
+   "start": "2026-12-19T14:30:00Z",
+   "teams": [
+    "FC Augsburg",
+    "SC Paderborn 07"
+   ],
+   "status": "FINISHED",
+   "score": [
+    3,
+    2
+   ]
+  },
+  {
+   "id": 560692,
+   "league": "Premier League",
+   "start": "2026-12-19T15:00:00Z",
+   "teams": [
+    "Leeds United FC",
+    "Fulham FC"
+   ],
+   "status": "FINISHED",
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "id": 560696,
+   "league": "Premier League",
+   "start": "2026-12-19T15:00:00Z",
+   "teams": [
+    "Manchester City FC",
+    "Hull City AFC"
+   ],
+   "status": "FINISHED",
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": 560698,
+   "league": "Premier League",
+   "start": "2026-12-19T15:00:00Z",
+   "teams": [
+    "AFC Bournemouth",
+    "Coventry City FC"
+   ],
+   "status": "FINISHED",
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": 564791,
+   "league": "La Liga",
+   "start": "2026-12-19T15:15:00Z",
+   "teams": [
+    "Valencia CF",
+    "RCD Espanyol de Barcelona"
+   ],
+   "status": "FINISHED",
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": 558479,
+   "league": "Serie A",
+   "start": "2026-12-19T17:00:00Z",
+   "teams": [
+    "AC Milan",
+    "Como 1907"
+   ],
+   "status": "FINISHED",
+   "score": [
+    1,
+    1
+   ]
+  },
+  {
+   "id": 560700,
+   "league": "Premier League",
+   "start": "2026-12-19T17:30:00Z",
+   "teams": [
+    "Liverpool FC",
+    "Tottenham Hotspur FC"
+   ],
+   "status": "FINISHED",
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": 564792,
+   "league": "La Liga",
+   "start": "2026-12-19T17:30:00Z",
+   "teams": [
+    "CA Osasuna",
+    "Villarreal CF"
+   ],
+   "status": "FINISHED",
+   "score": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": 565898,
+   "league": "Bundesliga",
+   "start": "2026-12-19T17:30:00Z",
+   "teams": [
+    "RB Leipzig",
+    "Borussia Dortmund"
+   ],
+   "status": "FINISHED",
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "id": 558481,
+   "league": "Serie A",
+   "start": "2026-12-19T19:45:00Z",
+   "teams": [
+    "AS Roma",
+    "Juventus FC"
+   ],
+   "status": "FINISHED",
+   "score": [
+    0,
+    3
+   ]
+  },
+  {
+   "id": 564793,
+   "league": "La Liga",
+   "start": "2026-12-19T20:00:00Z",
+   "teams": [
+    "FC Barcelona",
+    "Real Sociedad de Fútbol"
+   ],
+   "status": "FINISHED",
+   "score": [
+    3,
+    0
+   ]
+  },
+  {
+   "id": 558484,
+   "league": "Serie A",
+   "start": "2026-12-20T11:30:00Z",
+   "teams": [
+    "ACF Fiorentina",
+    "Bologna FC 1909"
+   ],
+   "status": "FINISHED",
+   "score": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": 564795,
+   "league": "La Liga",
+   "start": "2026-12-20T13:00:00Z",
+   "teams": [
+    "Rayo Vallecano de Madrid",
+    "Málaga CF"
+   ],
+   "status": "FINISHED",
+   "score": [
+    3,
+    2
+   ]
+  },
+  {
+   "id": 560693,
+   "league": "Premier League",
+   "start": "2026-12-20T14:00:00Z",
+   "teams": [
+    "Brighton & Hove Albion FC",
+    "Ipswich Town FC"
+   ],
+   "status": "FINISHED",
+   "score": [
+    4,
+    0
+   ]
+  },
+  {
+   "id": 560694,
+   "league": "Premier League",
+   "start": "2026-12-20T14:00:00Z",
+   "teams": [
+    "Nottingham Forest FC",
+    "Everton FC"
+   ],
+   "status": "FINISHED",
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": 560697,
+   "league": "Premier League",
+   "start": "2026-12-20T14:00:00Z",
+   "teams": [
+    "Sunderland AFC",
+    "Crystal Palace FC"
+   ],
+   "status": "FINISHED",
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": 558487,
+   "league": "Serie A",
+   "start": "2026-12-20T14:00:00Z",
+   "teams": [
+    "Torino FC",
+    "Cagliari Calcio"
+   ],
+   "status": "FINISHED",
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "id": 558488,
+   "league": "Serie A",
+   "start": "2026-12-20T14:00:00Z",
+   "teams": [
+    "Venezia FC",
+    "AC Monza"
+   ],
+   "status": "FINISHED",
+   "score": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": 565897,
+   "league": "Bundesliga",
+   "start": "2026-12-20T14:30:00Z",
+   "teams": [
+    "SC Freiburg",
+    "VfB Stuttgart"
+   ],
+   "status": "FINISHED",
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": 564794,
+   "league": "La Liga",
+   "start": "2026-12-20T15:15:00Z",
+   "teams": [
+    "RC Celta de Vigo",
+    "Club Atlético de Madrid"
+   ],
+   "status": "FINISHED",
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": 560699,
+   "league": "Premier League",
+   "start": "2026-12-20T16:30:00Z",
+   "teams": [
+    "Arsenal FC",
+    "Manchester United FC"
+   ],
+   "status": "FINISHED",
+   "score": [
+    3,
+    2
+   ]
+  },
+  {
+   "id": 565900,
+   "league": "Bundesliga",
+   "start": "2026-12-20T16:30:00Z",
+   "teams": [
+    "1. FC Union Berlin",
+    "TSG 1899 Hoffenheim"
+   ],
+   "status": "FINISHED",
+   "score": [
+    1,
+    5
+   ]
+  },
+  {
+   "id": 558485,
+   "league": "Serie A",
+   "start": "2026-12-20T17:00:00Z",
+   "teams": [
+    "Genoa CFC",
+    "Udinese Calcio"
+   ],
+   "status": "FINISHED",
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": 564789,
+   "league": "La Liga",
+   "start": "2026-12-20T17:30:00Z",
+   "teams": [
+    "Getafe CF",
+    "Levante UD"
+   ],
+   "status": "FINISHED",
+   "score": [
+    1,
+    0
+   ]
+  },
+  {
+   "id": 564790,
+   "league": "La Liga",
+   "start": "2026-12-20T17:30:00Z",
+   "teams": [
+    "Deportivo Alavés",
+    "Elche CF"
+   ],
+   "status": "FINISHED",
+   "score": [
+    2,
+    0
+   ]
+  },
+  {
+   "id": 565893,
+   "league": "Bundesliga",
+   "start": "2026-12-20T18:30:00Z",
+   "teams": [
+    "FC Schalke 04",
+    "Borussia Mönchengladbach"
+   ],
+   "status": "FINISHED",
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": 558483,
+   "league": "Serie A",
+   "start": "2026-12-20T19:45:00Z",
+   "teams": [
+    "Atalanta BC",
+    "SSC Napoli"
+   ],
+   "status": "FINISHED",
+   "score": [
+    2,
+    2
+   ]
+  },
+  {
+   "id": 564796,
+   "league": "La Liga",
+   "start": "2026-12-20T20:00:00Z",
+   "teams": [
+    "RC Deportivo La Coruña",
+    "Real Madrid CF"
+   ],
+   "status": "FINISHED",
+   "score": [
+    0,
+    3
+   ]
+  },
+  {
+   "id": 560701,
+   "league": "Premier League",
+   "start": "2026-12-21T20:00:00Z",
+   "teams": [
+    "Chelsea FC",
+    "Aston Villa FC"
+   ],
+   "status": "FINISHED",
+   "score": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": 564788,
+   "league": "La Liga",
+   "start": "2026-12-21T20:00:00Z",
+   "teams": [
+    "Athletic Club",
+    "Real Betis Balompié"
+   ],
+   "status": "FINISHED",
+   "score": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": 560702,
+   "league": "Premier League",
+   "start": "2026-12-26T12:30:00Z",
+   "teams": [
+    "Aston Villa FC",
+    "Leeds United FC"
+   ],
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": 560705,
+   "league": "Premier League",
+   "start": "2026-12-26T15:00:00Z",
+   "teams": [
+    "Everton FC",
+    "Sunderland AFC"
+   ],
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": 560708,
+   "league": "Premier League",
+   "start": "2026-12-26T15:00:00Z",
+   "teams": [
+    "Fulham FC",
+    "Brighton & Hove Albion FC"
+   ],
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": 560709,
+   "league": "Premier League",
+   "start": "2026-12-26T15:00:00Z",
+   "teams": [
+    "Tottenham Hotspur FC",
+    "AFC Bournemouth"
+   ],
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": 560711,
+   "league": "Premier League",
+   "start": "2026-12-26T15:00:00Z",
+   "teams": [
+    "Ipswich Town FC",
+    "Brentford FC"
+   ],
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": 560710,
+   "league": "Premier League",
+   "start": "2026-12-26T17:30:00Z",
+   "teams": [
+    "Hull City AFC",
+    "Liverpool FC"
+   ],
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": 560707,
+   "league": "Premier League",
+   "start": "2026-12-26T20:00:00Z",
+   "teams": [
+    "Newcastle United FC",
+    "Manchester City FC"
+   ],
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": 560706,
+   "league": "Premier League",
+   "start": "2026-12-27T14:00:00Z",
+   "teams": [
+    "Coventry City FC",
+    "Chelsea FC"
+   ],
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": 560703,
+   "league": "Premier League",
+   "start": "2026-12-27T16:30:00Z",
+   "teams": [
+    "Manchester United FC",
+    "Nottingham Forest FC"
+   ],
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": 560704,
+   "league": "Premier League",
+   "start": "2026-12-27T19:00:00Z",
+   "teams": [
+    "Crystal Palace FC",
+    "Arsenal FC"
+   ],
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": 560716,
+   "league": "Premier League",
+   "start": "2026-12-29T19:30:00Z",
+   "teams": [
+    "Hull City AFC",
+    "Leeds United FC"
+   ],
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": 560719,
+   "league": "Premier League",
+   "start": "2026-12-29T19:30:00Z",
+   "teams": [
+    "Tottenham Hotspur FC",
+    "Brighton & Hove Albion FC"
+   ],
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": 560720,
+   "league": "Premier League",
+   "start": "2026-12-29T20:15:00Z",
+   "teams": [
+    "Everton FC",
+    "Manchester City FC"
+   ],
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": 560712,
+   "league": "Premier League",
+   "start": "2026-12-30T19:30:00Z",
+   "teams": [
+    "Fulham FC",
+    "Arsenal FC"
+   ],
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": 560713,
+   "league": "Premier League",
+   "start": "2026-12-30T19:30:00Z",
+   "teams": [
+    "Coventry City FC",
+    "Brentford FC"
+   ],
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": 560715,
+   "league": "Premier League",
+   "start": "2026-12-30T19:30:00Z",
+   "teams": [
+    "Newcastle United FC",
+    "Nottingham Forest FC"
+   ],
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": 560717,
+   "league": "Premier League",
+   "start": "2026-12-30T19:30:00Z",
+   "teams": [
+    "Manchester United FC",
+    "Sunderland AFC"
+   ],
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": 560721,
+   "league": "Premier League",
+   "start": "2026-12-30T19:30:00Z",
+   "teams": [
+    "Crystal Palace FC",
+    "AFC Bournemouth"
+   ],
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": 560714,
+   "league": "Premier League",
+   "start": "2026-12-30T20:15:00Z",
+   "teams": [
+    "Aston Villa FC",
+    "Liverpool FC"
+   ],
+   "status": "TIMED",
+   "score": null
+  },
+  {
+   "id": 560718,
+   "league": "Premier League",
+   "start": "2026-12-30T20:15:00Z",
+   "teams": [
+    "Ipswich Town FC",
+    "Chelsea FC"
+   ],
+   "status": "TIMED",
+   "score": null
+  }
+ ]
+}
