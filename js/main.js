@@ -129,7 +129,7 @@ document.addEventListener('DOMContentLoaded', function() {
       const targetId = this.getAttribute('href');
       if (targetId !== '#') {
         e.preventDefault();
-        const target = document.querySelector(targetId);
+        const target = document.getElementById(targetId.slice(1));
         if (target) {
           const headerOffset = 100;
           const elementPosition = target.getBoundingClientRect().top;
@@ -218,4 +218,13 @@ document.addEventListener('DOMContentLoaded', function() {
 function trackClick(operator) {
   console.log('Affiliate click:', operator);
   // Add your tracking code here
+}
+
+const menuButton = document.querySelector('.hamburger');
+if (menuButton) {
+  menuButton.setAttribute('aria-expanded','false');
+  menuButton.addEventListener('keydown', e => {
+    if (['Enter',' '].includes(e.key)) { e.preventDefault(); menuButton.click(); }
+  });
+  new MutationObserver(() => menuButton.setAttribute('aria-expanded',menuButton.classList.contains('active'))).observe(menuButton,{attributes:true,attributeFilter:['class']});
 }

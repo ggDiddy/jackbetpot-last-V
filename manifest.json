@@ -1,7 +1,7 @@
 {
   "name": "JackBetPot Predictions",
   "short_name": "JackBetPot",
-  "start_url": "/predictions.html",
+  "start_url": "/predictions",
   "display": "standalone",
   "background_color": "#1a2332",
   "theme_color": "#148bec",

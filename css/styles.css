@@ -3615,3 +3615,53 @@ a:hover {
     transform: translateY(0);
   }
 }
+@font-face{font-family:Inter;src:url(../fonts/inter.woff) format("woff");font-display:swap}
+@font-face{font-family:Manrope;src:url(../fonts/manrope.woff) format("woff");font-weight:700;font-display:swap}
+body{font-family:Inter,Arial,sans-serif}
+html{scroll-padding-top:90px}
+h1,h2,h3,h4,.sportsbook-name,.sportsbook-bonus-amount,.nav-links a,.btn{font-family:Manrope,Arial,sans-serif;font-weight:700;letter-spacing:-.025em}
+.navbar{background:#fff;padding:6px 0;box-shadow:0 2px 12px #112c5012!important;border-bottom:1px solid #dfe7ef}
+.navbar .nav-logo{display:flex;margin:0;padding:0;transform:none}
+.navbar .nav-logo img{height:56px;position:static;transform:none}
+.nav-links{gap:4px}
+.nav-links a{color:#183858;padding:10px clamp(6px,1vw,15px);font-size:clamp(13px,1.3vw,16px)}
+.nav-links a:hover,.nav-links a.active{background:#e8f3ff;color:#074993}
+.hamburger span{background:#123d68}
+.hero{padding:130px 0 64px}
+.hero-container{max-width:1220px}
+.hero-content{gap:18px}
+.hero-tagline{font-size:clamp(34px,4vw,55px);-webkit-text-fill-color:white;letter-spacing:-.04em}
+.hero-subtitle{font-size:18px;line-height:1.55}
+.hero-logo{width:205px;animation:none}
+.hero-buttons .btn{font-size:15px;padding:13px 18px;white-space:nowrap}
+.hero-buttons .btn-primary,.tool button{background:#1164bd;color:white}
+.hero-buttons .btn-secondary{color:white;border-color:#a6cfff;background:transparent}
+.hero-buttons .btn:hover,.tool button:hover{background:#084584}
+.page-hero p.notice,.hero .notice{font-size:14px;color:#cadbee;line-height:1.6;margin:0 auto}
+.sportsbook-card{border-radius:16px;box-shadow:0 3px 14px #15385910}
+.guide{background:linear-gradient(120deg,#10213b,#09437b);padding:118px 20px 46px;text-align:center}
+.guide h1{font-size:clamp(32px,5vw,52px);color:white;letter-spacing:-.04em;text-wrap:balance}
+.guide p{max-width:610px;margin:16px auto;color:#e3efff;font-size:17px}
+.guide a,.footer a{color:#a7dbff}
+.guide .kicker{font:bold 12px Inter;letter-spacing:.16em;text-transform:uppercase;color:#92d2ff;margin:0 auto 15px}
+.reading{max-width:750px;margin:auto;padding:6px 20px 72px;line-height:1.72}
+.reading h2{font-size:clamp(22px,3vw,29px);margin:34px 0 12px}
+.reading p{margin:12px 0;color:#344a63}
+.reading a,.guide a{text-decoration:underline;text-underline-offset:4px}
+.reading a{color:#074993}
+.reading table{width:100%;border-collapse:collapse;text-align:left;font-size:clamp(13px,2vw,16px)}
+.reading caption{text-align:left;font-size:14px;color:#486582;padding:10px 0}
+.reading td,.reading th{padding:10px 5px;border-bottom:1px solid #d6e0ed}
+.reading th{background:#eef5fe}
+.tool{background:#f1f7ff;border:1px solid #d2e5fc;padding:clamp(16px,3vw,28px);border-radius:18px;margin:30px 0}
+.tool h2{margin-top:0}
+.tool label,.tool output{display:block;color:#093e78;font-weight:bold;overflow-wrap:anywhere}
+.tool input,.tool button{font:inherit;border:1px solid #b7cce3;border-radius:9px;padding:10px 14px;width:100%;display:block;margin:4px 0 14px;cursor:pointer;min-width:0}
+.tool button{font-weight:bold}
+@media(max-width:968px){.hero-image{display:none}.hero{padding:108px 0 38px}.hero-container{padding:0 20px}.hero-content{max-width:640px;margin:auto}}
+@media(max-width:768px){.nav-links{background:white;top:68px;gap:7px}.nav-links a{display:block;font-size:16px}.section{padding:36px 0}.section-title h2{font-size:26px}.hero-buttons{width:100%;gap:10px}.hero-buttons .btn{justify-content:center}.hero-subtitle{font-size:16px}.guide{padding:102px 20px 32px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.animate-on-scroll{opacity:1!important;transform:none!important}}
+.unavailable{display:block;color:#465873;background:#eef2f8;padding:10px 14px;border-radius:8px;font-size:14px;text-align:center}
+.page-hero .breadcrumb a{color:#bcdeff}
+.page-hero p{max-width:740px;text-align:center}
+@media(max-width:768px){.page-hero{padding:105px 20px 34px}}

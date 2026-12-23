@@ -1,0 +1,31 @@
+name: Football updates
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */3 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: football-feed
+  cancel-in-progress: false
+jobs:
+  update:
+    if: github.ref_name == github.event.repository.default_branch && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch results and calculate form
+        env:
+          FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
+        run: |
+          test -n "$FOOTBALL_DATA_TOKEN" || { echo "Missing FOOTBALL_DATA_TOKEN"; exit 1; }
+          python3 .github/scripts/update.py
+      - name: Update only the football feed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- football/feed.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update football fixtures and results" -- football/feed.json
+          git push
