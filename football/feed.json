@@ -1,45 +1,6 @@
 {
- "updated": "2026-12-25T10:34:28Z",
+ "updated": "2026-12-25T18:44:41Z",
  "matches": [
-  {
-   "id": 558482,
-   "league": "Serie A",
-   "start": "2026-12-18T17:30:00Z",
-   "teams": [
-    "Frosinone Calcio",
-    "SS Lazio"
-   ],
-   "status": "FINISHED",
-   "score": [
-    2,
-    6
-   ],
-   "crests": [
-    "https://crests.football-data.org/470.png",
-    "https://crests.football-data.org/110.png"
-   ],
-   "stats": [
-    {
-     "form": "LLWDW",
-     "points": 7,
-     "gf": 11,
-     "ga": 12,
-     "n": 5,
-     "over": 4,
-     "btts": 3
-    },
-    {
-     "form": "DWWDW",
-     "points": 11,
-     "gf": 10,
-     "ga": 5,
-     "n": 5,
-     "over": 4,
-     "btts": 4
-    }
-   ],
-   "h2h": []
-  },
   {
    "id": 565894,
    "league": "Bundesliga",
