@@ -1,0 +1,26 @@
+.k95 [hidden]{display:none!important}
+.k95 nav,.k95 .ksizes,.k95 .kbuttons,.k95 #clock{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:18px 0}
+.j8 .k95 nav a,.k95 button{background:#eaf3fc;color:#124e86;border:none;border-radius:9px;padding:12px 15px;font:700 14px/1.4 Manrope,Arial,sans-serif;cursor:pointer;text-decoration:none}
+.j8 .k95 nav a:hover,.k95 button:hover{background:#d6e8fa}
+.k95 section{border:1px solid #d5e2ef;background:#f4f8fd;border-radius:20px;padding:clamp(14px,3vw,26px);scroll-margin-top:135px;margin:20px 0}
+.j8 .k95 section h2{margin:8px 0;font-size:26px}
+.j8 .k95 p{margin:8px 0;line-height:1.55}
+.k95 .ksizes button{flex:1;background:white;border:1px solid #cadbeb;padding-inline:2px}
+.k95 button[aria-pressed=true],.k95 .kbuttons button:first-child,.k95 #clock button{background:#125492;color:white}
+.k95 label{display:block;font:700 15px/1.5 Manrope,Arial,sans-serif;margin:12px 0 5px}
+.k95 input{display:block;width:100%;min-width:0;padding:12px;border:1px solid #b6cadd;background:white;border-radius:9px;color:#102e4c;font:18px/1.3 monospace;box-sizing:border-box}
+.k95 #clock label{margin:0;flex:1;min-width:145px}
+.k95 #clock{align-items:flex-end}
+.k95 output{width:100%;font-weight:700}
+.j8 .k95 form p,.j8 .k95 .knote{font-size:14px;color:#425b72}
+.j8 .k95 .knote{border-top:1px solid #d2e0ec;padding-top:12px;margin-bottom:0}
+.k95 #kerror{color:#97293c;font-weight:700}
+.k95 #kcounts{font-weight:800;margin:12px 0}
+.k95 #krows{display:grid;grid-template-columns:repeat(auto-fit,minmax(75px,1fr));gap:5px;list-style:none;padding:0;margin:0}
+.k95 #krows li{margin:0;border-radius:9px;text-align:center;padding:6px 0;font:bold 16px/1.4 monospace}
+.k95 small{display:block;font-size:13px}
+.k95 .hit{color:#125836;background:#d6f3e7}
+.k95 .miss{color:#8e2440;background:#ffe5e9}
+.k95 .wait{color:#354e6e;background:#e1eaf4}
+.k95 article{margin:28px 0 46px}
+@media(max-width:500px){.j8 .k95 nav a,.k95 button{font-size:12px;padding:13px 8px}.k95 nav,.k95 .kbuttons{gap:5px}.k95 .ksizes{gap:4px}.k95 input{font-size:16px}.k95 #kcounts{font-size:14px}}
