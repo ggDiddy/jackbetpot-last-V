@@ -1,0 +1,54 @@
+.j8 .stamp94{margin:18px 0 8px}
+#age94{background:#ffefd1;color:#744709;padding:12px;border-radius:10px}
+#filter94{display:grid;grid-template-columns:1.55fr 1fr;gap:12px;margin:12px 0}
+#filter94 .switch{margin:0}
+#filter94 select{width:100%;min-width:0;background:white;color:#153458;border:1px solid #c6d9ed;border-radius:12px;font:16px Inter,Arial;padding:0 12px;min-height:46px}
+.score94,.match94{padding:21px;border-radius:17px;border:1px solid #d5e3f3;background:white;margin:14px 0;overflow-wrap:anywhere}
+.fig94,.line94,.pair94,.stats94,#leagues94 button{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.fig94{justify-content:flex-start;color:#455f7b;margin:10px 0;font-size:15px}
+.fig94 strong{font:700 38px/1.1 Manrope,Arial;color:#104f98}
+.meter94{background:#e8eef6;height:9px;border-radius:8px;overflow:hidden}
+.meter94.filled{background:linear-gradient(to right,#118566 var(--share),#d67359 var(--share))}
+.stats94{text-align:center;margin:15px 0;font-size:14px;color:#425b79}
+.stats94 div{flex:1}
+.stats94 div+div{border-left:1px solid #dce5ef}
+.stats94 b{display:block;color:#112b4d;font:700 24px/1.4 Manrope,Arial}
+.j8 #report94 .paper{padding:20px;margin:14px 0}
+#report94 h2{font-size:21px}
+#report94 h2 span,.line94 b{border-radius:8px;font:700 13px Manrope,Arial;padding:5px 9px;background:#e6f1ff;color:#104f98}
+#report94 h2 span{vertical-align:middle}
+.line94 b.hit{color:#05664d;background:#dcf7ed}
+.line94 b.miss{color:#873118;background:#ffebe5}
+#report94 .periods94 table{margin:10px 0}
+.periods94 tr.current94{color:#104f98;background:#edf5ff;font-weight:700}
+.j8 #report94 tr>:not(:first-child){text-align:right}
+#waiting94,#settled94{margin:28px 0}
+#report94 .match94 h3{margin:10px 0 5px}
+.line94,.when94,.pair94 small{font-size:13px;color:#4a6382}
+.pair94{font:700 15px Manrope,Arial;padding:14px 0;align-items:start}
+.pair94 small{display:block;margin-bottom:4px;font-weight:400}
+.pair94 div:last-child{text-align:right}
+.match94 details{border-top:1px solid #dfebfb}
+.match94 summary{display:flex;align-items:center;justify-content:space-between;min-height:44px;color:#104f98;list-style:none}
+.match94 summary:after{content:'+'}.match94 details[open] summary:after{content:'−'}
+.match94{padding-bottom:8px}
+.j8 .match94 details p,#bucket94{font-size:14px}
+#trend94{display:flex;gap:4px}
+#trend94 button,#leagues94 button{background:#edf4fc;color:#163f70;border:1px solid transparent;border-radius:9px;padding:8px 4px;position:relative}
+#trend94 button{flex:1;min-width:0}
+#trend94 button[aria-pressed=true],#leagues94 button[aria-pressed=true]{border-color:#1556a3;background:#dfedff}
+#trend94 i{height:92px;display:flex;align-items:end;background:#d9e7f7;border-radius:5px}
+#trend94 i span{width:100%;background:#1262b2;border-radius:5px;min-height:2px}
+#leagues94 button{width:100%;margin:8px 0;padding:13px 10px;overflow:hidden;text-align:left;font-size:14px}
+#leagues94 b{white-space:nowrap}
+#leagues94 i{position:absolute;height:4px;bottom:0;left:0;background:#1262b2}
+@media(max-width:620px){
+ #filter94{grid-template-columns:1fr;gap:9px}
+ .score94,.match94,.j8 #report94 .paper{padding:15px}
+ .match94{padding-bottom:5px}
+ .j8 #report94 table{font-size:12px}
+ #trend94 button{padding:5px 0;font-size:11px}
+ #trend94 small{font-size:10px}
+ #leagues94 button{font-size:12px}
+ .j8 .cover h1{font-size:clamp(25px,7vw,32px)}
+}
