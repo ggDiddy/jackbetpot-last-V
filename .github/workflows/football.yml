@@ -24,13 +24,14 @@ jobs:
           python3 .github/scripts/update.py
           python3 .github/scripts/predictions.py
           python3 .github/scripts/today.py
+          python3 .github/scripts/weekly.py
       - name: Update feed and static football pages
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- jackpot-predictions-today/index.html predictions.html football/feed.json football/premier-league/index.html football/champions-league/index.html kenya-jackpot-predictions/index.html kenya-football-today/index.html
+          git add -- weekly-jackpot-predictions/index.html jackpot-predictions-today/index.html predictions.html football/feed.json football/premier-league/index.html football/champions-league/index.html kenya-jackpot-predictions/index.html kenya-football-today/index.html
           git diff --cached --quiet && exit 0
-          git commit -m "Update football fixtures and results" -- jackpot-predictions-today/index.html predictions.html football/feed.json football/premier-league/index.html football/champions-league/index.html kenya-jackpot-predictions/index.html kenya-football-today/index.html
+          git commit -m "Update football fixtures and results" -- weekly-jackpot-predictions/index.html jackpot-predictions-today/index.html predictions.html football/feed.json football/premier-league/index.html football/champions-league/index.html kenya-jackpot-predictions/index.html kenya-football-today/index.html
           git push
       - name: Request Pages build for branch publishing
         env:
