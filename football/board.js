@@ -2,7 +2,12 @@
   const script = document.currentScript;
   const root = document.createElement('section');
   root.id = 'football-board';
-  script.before(root);
+  const snapshot=document.getElementById('snapshot91');
+  let firstLoad=true;
+  if(snapshot){
+    root.hidden=true;
+    snapshot.before(root);
+  }else script.before(root);
   function add(parent,tag,text='',cls=''){
     const node=document.createElement(tag);
     node.className=cls;
@@ -154,7 +159,13 @@
       if(!names.has(league))league='';
       select.value=league;
       show();
+      if(snapshot){
+        if(firstLoad && !location.hash.includes('snapshot91'))snapshot.open=false;
+        root.hidden=false;
+        firstLoad=false;
+      }
     }catch{
+      if(snapshot){root.hidden=true;snapshot.open=true;firstLoad=true}
       data=null;list.replaceChildren();note.textContent='';show();
       status.textContent='Fixtures temporarily unavailable. Please check back later.';
     }
