@@ -1,0 +1,17 @@
+#tracker{overflow-wrap:anywhere}
+#tfbar,#tfbuttons,#tflist li{display:flex;align-items:center;gap:8px;justify-content:space-between}
+#tfbar{border-block:1px solid #d5e2ef;margin:14px 0;padding:7px 0;color:#315374;font:600 13px/1.5 Manrope,Arial,sans-serif}
+#tfbar button,#tflist button{background:white;border:1px solid #ccdcef;padding:10px;font-size:13px}
+#tfmatch{width:100%;padding:12px 8px;border-radius:9px;border:1px solid #b6cadd;font:16px/1.4 Arial,sans-serif;background:white;color:#113456;text-overflow:ellipsis}
+#tfteams{font-weight:700;margin:12px 0;font-size:15px}
+#tfbuttons button{background:#115392;color:white;flex:1;padding:13px 2px}
+#tfbuttons button:hover{background:#0b3966}
+#tracker button:disabled{opacity:.55;cursor:default}
+#tfcount:not(:empty){font-weight:800;font-size:15px;margin-top:18px}
+#tflist{list-style:none;padding:0;margin:10px 0}
+#tflist li{padding:12px 0;margin:0;border-top:1px solid #d5e2ef;font:700 14px/1.5 Manrope,Arial,sans-serif}
+#tflist small{color:#405c78;font:500 13px/1.5 Arial,sans-serif}
+#tflist strong{display:block;color:#36536e}
+#tflist .yes{color:#116244}
+#tflist .no{color:#962941}
+#tflist button{flex:none;white-space:nowrap} #tflist li>div{min-width:0}
