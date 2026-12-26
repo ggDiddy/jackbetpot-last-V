@@ -1,591 +1,6 @@
 {
- "updated": "2026-12-26T09:59:58Z",
+ "updated": "2026-12-26T17:41:00Z",
  "matches": [
-  {
-   "id": 560695,
-   "league": "Premier League",
-   "start": "2026-12-19T12:30:00Z",
-   "teams": [
-    "Brentford FC",
-    "Newcastle United FC"
-   ],
-   "status": "FINISHED",
-   "score": [
-    1,
-    4
-   ],
-   "crests": [
-    "https://crests.football-data.org/402.png",
-    "https://crests.football-data.org/67.png"
-   ],
-   "stats": [
-    {
-     "form": "WWDDW",
-     "points": 11,
-     "gf": 12,
-     "ga": 2,
-     "n": 5,
-     "over": 2,
-     "btts": 2
-    },
-    {
-     "form": "DWWLW",
-     "points": 10,
-     "gf": 8,
-     "ga": 4,
-     "n": 5,
-     "over": 3,
-     "btts": 2
-    }
-   ],
-   "h2h": []
-  },
-  {
-   "id": 564797,
-   "league": "La Liga",
-   "start": "2026-12-19T13:00:00Z",
-   "teams": [
-    "Sevilla FC",
-    "Real Racing Club de Santander"
-   ],
-   "status": "FINISHED",
-   "score": [
-    4,
-    0
-   ],
-   "crests": [
-    "https://crests.football-data.org/559.png",
-    "https://crests.football-data.org/5335.png"
-   ],
-   "stats": [
-    {
-     "form": "DDWWD",
-     "points": 9,
-     "gf": 11,
-     "ga": 4,
-     "n": 5,
-     "over": 2,
-     "btts": 3
-    },
-    {
-     "form": "WWWLD",
-     "points": 10,
-     "gf": 10,
-     "ga": 7,
-     "n": 5,
-     "over": 4,
-     "btts": 5
-    }
-   ],
-   "h2h": []
-  },
-  {
-   "id": 558480,
-   "league": "Serie A",
-   "start": "2026-12-19T14:00:00Z",
-   "teams": [
-    "US Sassuolo Calcio",
-    "Parma Calcio 1913"
-   ],
-   "status": "FINISHED",
-   "score": [
-    4,
-    1
-   ],
-   "crests": [
-    "https://crests.football-data.org/471.png",
-    "https://crests.football-data.org/112.png"
-   ],
-   "stats": [
-    {
-     "form": "LLDLW",
-     "points": 4,
-     "gf": 2,
-     "ga": 7,
-     "n": 5,
-     "over": 2,
-     "btts": 1
-    },
-    {
-     "form": "LLLLW",
-     "points": 3,
-     "gf": 3,
-     "ga": 11,
-     "n": 5,
-     "over": 3,
-     "btts": 2
-    }
-   ],
-   "h2h": []
-  },
-  {
-   "id": 565895,
-   "league": "Bundesliga",
-   "start": "2026-12-19T14:30:00Z",
-   "teams": [
-    "SV 07 Elversberg",
-    "Hamburger SV"
-   ],
-   "status": "FINISHED",
-   "score": [
-    1,
-    1
-   ],
-   "crests": [
-    "https://crests.football-data.org/719.png",
-    "https://crests.football-data.org/7.png"
-   ],
-   "stats": [
-    {
-     "form": "LLLWW",
-     "points": 6,
-     "gf": 10,
-     "ga": 11,
-     "n": 5,
-     "over": 4,
-     "btts": 3
-    },
-    {
-     "form": "WLDWL",
-     "points": 7,
-     "gf": 6,
-     "ga": 9,
-     "n": 5,
-     "over": 4,
-     "btts": 3
-    }
-   ],
-   "h2h": []
-  },
-  {
-   "id": 565896,
-   "league": "Bundesliga",
-   "start": "2026-12-19T14:30:00Z",
-   "teams": [
-    "Bayer 04 Leverkusen",
-    "Eintracht Frankfurt"
-   ],
-   "status": "FINISHED",
-   "score": [
-    4,
-    1
-   ],
-   "crests": [
-    "https://crests.football-data.org/3.png",
-    "https://crests.football-data.org/19.png"
-   ],
-   "stats": [
-    {
-     "form": "WWWWW",
-     "points": 15,
-     "gf": 14,
-     "ga": 3,
-     "n": 5,
-     "over": 5,
-     "btts": 3
-    },
-    {
-     "form": "DWDWD",
-     "points": 9,
-     "gf": 9,
-     "ga": 7,
-     "n": 5,
-     "over": 4,
-     "btts": 4
-    }
-   ],
-   "h2h": []
-  },
-  {
-   "id": 565899,
-   "league": "Bundesliga",
-   "start": "2026-12-19T14:30:00Z",
-   "teams": [
-    "1. FSV Mainz 05",
-    "1. FC Köln"
-   ],
-   "status": "FINISHED",
-   "score": [
-    2,
-    2
-   ],
-   "crests": [
-    "https://crests.football-data.org/15.png",
-    "https://crests.football-data.org/1.png"
-   ],
-   "stats": [
-    {
-     "form": "LLWWL",
-     "points": 6,
-     "gf": 8,
-     "ga": 11,
-     "n": 5,
-     "over": 5,
-     "btts": 5
-    },
-    {
-     "form": "LDWLW",
-     "points": 7,
-     "gf": 11,
-     "ga": 6,
-     "n": 5,
-     "over": 3,
-     "btts": 3
-    }
-   ],
-   "h2h": []
-  },
-  {
-   "id": 565901,
-   "league": "Bundesliga",
-   "start": "2026-12-19T14:30:00Z",
-   "teams": [
-    "FC Augsburg",
-    "SC Paderborn 07"
-   ],
-   "status": "FINISHED",
-   "score": [
-    3,
-    2
-   ],
-   "crests": [
-    "https://crests.football-data.org/16.png",
-    "https://crests.football-data.org/29.png"
-   ],
-   "stats": [
-    {
-     "form": "LWWWL",
-     "points": 9,
-     "gf": 13,
-     "ga": 10,
-     "n": 5,
-     "over": 4,
-     "btts": 3
-    },
-    {
-     "form": "DLWLL",
-     "points": 4,
-     "gf": 11,
-     "ga": 12,
-     "n": 5,
-     "over": 4,
-     "btts": 3
-    }
-   ],
-   "h2h": []
-  },
-  {
-   "id": 560692,
-   "league": "Premier League",
-   "start": "2026-12-19T15:00:00Z",
-   "teams": [
-    "Leeds United FC",
-    "Fulham FC"
-   ],
-   "status": "FINISHED",
-   "score": [
-    3,
-    0
-   ],
-   "crests": [
-    "https://crests.football-data.org/341.png",
-    "https://crests.football-data.org/63.png"
-   ],
-   "stats": [
-    {
-     "form": "WWLWD",
-     "points": 10,
-     "gf": 9,
-     "ga": 4,
-     "n": 5,
-     "over": 3,
-     "btts": 2
-    },
-    {
-     "form": "DLDDL",
-     "points": 3,
-     "gf": 5,
-     "ga": 8,
-     "n": 5,
-     "over": 2,
-     "btts": 4
-    }
-   ],
-   "h2h": []
-  },
-  {
-   "id": 560696,
-   "league": "Premier League",
-   "start": "2026-12-19T15:00:00Z",
-   "teams": [
-    "Manchester City FC",
-    "Hull City AFC"
-   ],
-   "status": "FINISHED",
-   "score": [
-    2,
-    1
-   ],
-   "crests": [
-    "https://crests.football-data.org/65.png",
-    "https://crests.football-data.org/322.png"
-   ],
-   "stats": [
-    {
-     "form": "DDWDD",
-     "points": 7,
-     "gf": 9,
-     "ga": 7,
-     "n": 5,
-     "over": 2,
-     "btts": 4
-    },
-    {
-     "form": "WWDWW",
-     "points": 13,
-     "gf": 10,
-     "ga": 3,
-     "n": 5,
-     "over": 1,
-     "btts": 2
-    }
-   ],
-   "h2h": []
-  },
-  {
-   "id": 560698,
-   "league": "Premier League",
-   "start": "2026-12-19T15:00:00Z",
-   "teams": [
-    "AFC Bournemouth",
-    "Coventry City FC"
-   ],
-   "status": "FINISHED",
-   "score": [
-    1,
-    1
-   ],
-   "crests": [
-    "https://crests.football-data.org/bournemouth.png",
-    "https://crests.football-data.org/1076.png"
-   ],
-   "stats": [
-    {
-     "form": "WWDLL",
-     "points": 7,
-     "gf": 5,
-     "ga": 7,
-     "n": 5,
-     "over": 2,
-     "btts": 2
-    },
-    {
-     "form": "WLWLL",
-     "points": 6,
-     "gf": 6,
-     "ga": 14,
-     "n": 5,
-     "over": 4,
-     "btts": 2
-    }
-   ],
-   "h2h": []
-  },
-  {
-   "id": 564791,
-   "league": "La Liga",
-   "start": "2026-12-19T15:15:00Z",
-   "teams": [
-    "Valencia CF",
-    "RCD Espanyol de Barcelona"
-   ],
-   "status": "FINISHED",
-   "score": [
-    0,
-    2
-   ],
-   "crests": [
-    "https://crests.football-data.org/95.png",
-    "https://crests.football-data.org/80.png"
-   ],
-   "stats": [
-    {
-     "form": "LWDWD",
-     "points": 8,
-     "gf": 7,
-     "ga": 6,
-     "n": 5,
-     "over": 3,
-     "btts": 2
-    },
-    {
-     "form": "DWDDD",
-     "points": 7,
-     "gf": 4,
-     "ga": 3,
-     "n": 5,
-     "over": 1,
-     "btts": 2
-    }
-   ],
-   "h2h": []
-  },
-  {
-   "id": 558479,
-   "league": "Serie A",
-   "start": "2026-12-19T17:00:00Z",
-   "teams": [
-    "AC Milan",
-    "Como 1907"
-   ],
-   "status": "FINISHED",
-   "score": [
-    1,
-    1
-   ],
-   "crests": [
-    "https://crests.football-data.org/98.png",
-    "https://crests.football-data.org/7397.png"
-   ],
-   "stats": [
-    {
-     "form": "WWWWD",
-     "points": 13,
-     "gf": 10,
-     "ga": 3,
-     "n": 5,
-     "over": 2,
-     "btts": 3
-    },
-    {
-     "form": "LWWLW",
-     "points": 9,
-     "gf": 7,
-     "ga": 5,
-     "n": 5,
-     "over": 2,
-     "btts": 1
-    }
-   ],
-   "h2h": []
-  },
-  {
-   "id": 560700,
-   "league": "Premier League",
-   "start": "2026-12-19T17:30:00Z",
-   "teams": [
-    "Liverpool FC",
-    "Tottenham Hotspur FC"
-   ],
-   "status": "FINISHED",
-   "score": [
-    2,
-    1
-   ],
-   "crests": [
-    "https://crests.football-data.org/64.png",
-    "https://crests.football-data.org/73.png"
-   ],
-   "stats": [
-    {
-     "form": "WDWLD",
-     "points": 8,
-     "gf": 7,
-     "ga": 5,
-     "n": 5,
-     "over": 3,
-     "btts": 2
-    },
-    {
-     "form": "WWDDL",
-     "points": 8,
-     "gf": 6,
-     "ga": 4,
-     "n": 5,
-     "over": 0,
-     "btts": 2
-    }
-   ],
-   "h2h": []
-  },
-  {
-   "id": 564792,
-   "league": "La Liga",
-   "start": "2026-12-19T17:30:00Z",
-   "teams": [
-    "CA Osasuna",
-    "Villarreal CF"
-   ],
-   "status": "FINISHED",
-   "score": [
-    1,
-    3
-   ],
-   "crests": [
-    "https://crests.football-data.org/79.png",
-    "https://crests.football-data.org/94.png"
-   ],
-   "stats": [
-    {
-     "form": "DWDWL",
-     "points": 8,
-     "gf": 5,
-     "ga": 7,
-     "n": 5,
-     "over": 1,
-     "btts": 2
-    },
-    {
-     "form": "WLWWW",
-     "points": 12,
-     "gf": 11,
-     "ga": 5,
-     "n": 5,
-     "over": 3,
-     "btts": 3
-    }
-   ],
-   "h2h": []
-  },
-  {
-   "id": 565898,
-   "league": "Bundesliga",
-   "start": "2026-12-19T17:30:00Z",
-   "teams": [
-    "RB Leipzig",
-    "Borussia Dortmund"
-   ],
-   "status": "FINISHED",
-   "score": [
-    2,
-    0
-   ],
-   "crests": [
-    "https://crests.football-data.org/721.png",
-    "https://crests.football-data.org/4.png"
-   ],
-   "stats": [
-    {
-     "form": "WWDLL",
-     "points": 7,
-     "gf": 14,
-     "ga": 12,
-     "n": 5,
-     "over": 5,
-     "btts": 5
-    },
-    {
-     "form": "WWLWW",
-     "points": 12,
-     "gf": 9,
-     "ga": 5,
-     "n": 5,
-     "over": 3,
-     "btts": 3
-    }
-   ],
-   "h2h": []
-  },
   {
    "id": 558481,
    "league": "Serie A",
@@ -1413,8 +828,11 @@
     "Aston Villa FC",
     "Leeds United FC"
    ],
-   "status": "TIMED",
-   "score": null,
+   "status": "FINISHED",
+   "score": [
+    2,
+    0
+   ],
    "crests": [
     "https://crests.football-data.org/58.png",
     "https://crests.football-data.org/341.png"
@@ -1449,8 +867,11 @@
     "Everton FC",
     "Sunderland AFC"
    ],
-   "status": "TIMED",
-   "score": null,
+   "status": "FINISHED",
+   "score": [
+    0,
+    2
+   ],
    "crests": [
     "https://crests.football-data.org/62.png",
     "https://crests.football-data.org/71.png"
@@ -1485,8 +906,11 @@
     "Fulham FC",
     "Brighton & Hove Albion FC"
    ],
-   "status": "TIMED",
-   "score": null,
+   "status": "FINISHED",
+   "score": [
+    0,
+    4
+   ],
    "crests": [
     "https://crests.football-data.org/63.png",
     "https://crests.football-data.org/397.png"
@@ -1529,8 +953,11 @@
     "Tottenham Hotspur FC",
     "AFC Bournemouth"
    ],
-   "status": "TIMED",
-   "score": null,
+   "status": "FINISHED",
+   "score": [
+    1,
+    0
+   ],
    "crests": [
     "https://crests.football-data.org/73.png",
     "https://crests.football-data.org/bournemouth.png"
@@ -1565,8 +992,11 @@
     "Ipswich Town FC",
     "Brentford FC"
    ],
-   "status": "TIMED",
-   "score": null,
+   "status": "FINISHED",
+   "score": [
+    0,
+    0
+   ],
    "crests": [
     "https://crests.football-data.org/349.png",
     "https://crests.football-data.org/402.png"
@@ -1609,7 +1039,7 @@
     "Hull City AFC",
     "Liverpool FC"
    ],
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "score": null,
    "crests": [
     "https://crests.football-data.org/322.png",
@@ -1814,12 +1244,12 @@
      "btts": 3
     },
     {
-     "form": "WLWDW",
-     "points": 10,
-     "gf": 8,
-     "ga": 3,
+     "form": "LWDWL",
+     "points": 7,
+     "gf": 5,
+     "ga": 5,
      "n": 5,
-     "over": 3,
+     "over": 2,
      "btts": 1
     }
    ],
@@ -1841,21 +1271,21 @@
    ],
    "stats": [
     {
-     "form": "WDDLL",
+     "form": "DDLLW",
      "points": 5,
-     "gf": 5,
+     "gf": 4,
      "ga": 6,
      "n": 5,
      "over": 1,
      "btts": 3
     },
     {
-     "form": "LDDWW",
-     "points": 8,
-     "gf": 6,
-     "ga": 2,
+     "form": "DDWWW",
+     "points": 11,
+     "gf": 10,
+     "ga": 1,
      "n": 5,
-     "over": 2,
+     "over": 3,
      "btts": 1
     }
    ],
@@ -1877,13 +1307,13 @@
    ],
    "stats": [
     {
-     "form": "DLDLL",
-     "points": 2,
-     "gf": 6,
-     "ga": 9,
+     "form": "LDLLL",
+     "points": 1,
+     "gf": 5,
+     "ga": 10,
      "n": 5,
      "over": 4,
-     "btts": 5
+     "btts": 4
     },
     {
      "form": "DWDDW",
@@ -1913,13 +1343,13 @@
    ],
    "stats": [
     {
-     "form": "LDDLL",
+     "form": "DDLLL",
      "points": 2,
-     "gf": 4,
-     "ga": 10,
+     "gf": 3,
+     "ga": 12,
      "n": 5,
      "over": 3,
-     "btts": 3
+     "btts": 2
     },
     {
      "form": "DDDWW",
@@ -1958,12 +1388,12 @@
      "btts": 2
     },
     {
-     "form": "WDDWL",
-     "points": 8,
-     "gf": 9,
+     "form": "DDWLD",
+     "points": 6,
+     "gf": 5,
      "ga": 6,
      "n": 5,
-     "over": 2,
+     "over": 1,
      "btts": 3
     }
    ],
@@ -2030,10 +1460,10 @@
      "btts": 4
     },
     {
-     "form": "LLWDD",
-     "points": 5,
-     "gf": 6,
-     "ga": 8,
+     "form": "LWDDW",
+     "points": 8,
+     "gf": 8,
+     "ga": 6,
      "n": 5,
      "over": 3,
      "btts": 3
@@ -2066,13 +1496,13 @@
      "btts": 5
     },
     {
-     "form": "WDLLD",
-     "points": 5,
-     "gf": 4,
+     "form": "DLLDL",
+     "points": 2,
+     "gf": 2,
      "ga": 8,
      "n": 5,
-     "over": 2,
-     "btts": 3
+     "over": 1,
+     "btts": 2
     }
    ],
    "h2h": []
@@ -2093,13 +1523,13 @@
    ],
    "stats": [
     {
-     "form": "DWDWW",
-     "points": 11,
+     "form": "WDWWW",
+     "points": 13,
      "gf": 15,
-     "ga": 6,
+     "ga": 4,
      "n": 5,
-     "over": 4,
-     "btts": 3
+     "over": 3,
+     "btts": 2
     },
     {
      "form": "DWLDW",
@@ -2129,13 +1559,13 @@
    ],
    "stats": [
     {
-     "form": "DLLLL",
+     "form": "LLLLD",
      "points": 1,
-     "gf": 3,
-     "ga": 13,
+     "gf": 1,
+     "ga": 11,
      "n": 5,
-     "over": 4,
-     "btts": 2
+     "over": 3,
+     "btts": 1
     },
     {
      "form": "LWWDL",
@@ -2165,26 +1595,661 @@
    ],
    "stats": [
     {
-     "form": "WLWDW",
-     "points": 10,
-     "gf": 8,
-     "ga": 3,
+     "form": "LWDWL",
+     "points": 7,
+     "gf": 5,
+     "ga": 5,
+     "n": 5,
+     "over": 2,
+     "btts": 1
+    },
+    {
+     "form": "LDLLL",
+     "points": 1,
+     "gf": 5,
+     "ga": 10,
+     "n": 5,
+     "over": 4,
+     "btts": 4
+    }
+   ],
+   "h2h": []
+  },
+  {
+   "id": 558473,
+   "league": "Serie A",
+   "start": "2027-01-02T11:30:00Z",
+   "teams": [
+    "Cagliari Calcio",
+    "Genoa CFC"
+   ],
+   "status": "TIMED",
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/104.png",
+    "https://crests.football-data.org/107.png"
+   ],
+   "stats": [
+    {
+     "form": "LLLDL",
+     "points": 1,
+     "gf": 1,
+     "ga": 7,
+     "n": 5,
+     "over": 1,
+     "btts": 1
+    },
+    {
+     "form": "WLDLL",
+     "points": 4,
+     "gf": 4,
+     "ga": 11,
+     "n": 5,
+     "over": 3,
+     "btts": 1
+    }
+   ],
+   "h2h": []
+  },
+  {
+   "id": 560730,
+   "league": "Premier League",
+   "start": "2027-01-02T12:30:00Z",
+   "teams": [
+    "Brighton & Hove Albion FC",
+    "Manchester United FC"
+   ],
+   "status": "TIMED",
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/397.png",
+    "https://crests.football-data.org/66.png"
+   ],
+   "stats": [
+    {
+     "form": "DDWWW",
+     "points": 11,
+     "gf": 10,
+     "ga": 1,
      "n": 5,
      "over": 3,
      "btts": 1
     },
     {
-     "form": "DLDLL",
-     "points": 2,
+     "form": "LLWLL",
+     "points": 3,
+     "gf": 7,
+     "ga": 12,
+     "n": 5,
+     "over": 5,
+     "btts": 4
+    }
+   ],
+   "h2h": []
+  },
+  {
+   "id": 564807,
+   "league": "La Liga",
+   "start": "2027-01-02T13:00:00Z",
+   "teams": [
+    "Rayo Vallecano de Madrid",
+    "Club Atlético de Madrid"
+   ],
+   "status": "TIMED",
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/87.png",
+    "https://crests.football-data.org/78.png"
+   ],
+   "stats": [
+    {
+     "form": "WWLLW",
+     "points": 9,
      "gf": 6,
-     "ga": 9,
+     "ga": 10,
+     "n": 5,
+     "over": 3,
+     "btts": 2
+    },
+    {
+     "form": "WLLDW",
+     "points": 7,
+     "gf": 13,
+     "ga": 12,
      "n": 5,
      "over": 4,
+     "btts": 4
+    }
+   ],
+   "h2h": []
+  },
+  {
+   "id": 558474,
+   "league": "Serie A",
+   "start": "2027-01-02T14:00:00Z",
+   "teams": [
+    "Torino FC",
+    "Venezia FC"
+   ],
+   "status": "TIMED",
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/586.png",
+    "https://crests.football-data.org/454.png"
+   ],
+   "stats": [
+    {
+     "form": "LLDDW",
+     "points": 5,
+     "gf": 7,
+     "ga": 8,
+     "n": 5,
+     "over": 3,
+     "btts": 3
+    },
+    {
+     "form": "LDWDL",
+     "points": 5,
+     "gf": 3,
+     "ga": 7,
+     "n": 5,
+     "over": 3,
+     "btts": 2
+    }
+   ],
+   "h2h": []
+  },
+  {
+   "id": 558478,
+   "league": "Serie A",
+   "start": "2027-01-02T14:00:00Z",
+   "teams": [
+    "ACF Fiorentina",
+    "SS Lazio"
+   ],
+   "status": "TIMED",
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/99.png",
+    "https://crests.football-data.org/110.png"
+   ],
+   "stats": [
+    {
+     "form": "LLWLL",
+     "points": 3,
+     "gf": 4,
+     "ga": 9,
+     "n": 5,
+     "over": 3,
+     "btts": 2
+    },
+    {
+     "form": "WWDWW",
+     "points": 13,
+     "gf": 15,
+     "ga": 6,
+     "n": 5,
+     "over": 5,
+     "btts": 4
+    }
+   ],
+   "h2h": []
+  },
+  {
+   "id": 560723,
+   "league": "Premier League",
+   "start": "2027-01-02T15:00:00Z",
+   "teams": [
+    "Brentford FC",
+    "Crystal Palace FC"
+   ],
+   "status": "TIMED",
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/402.png",
+    "https://crests.football-data.org/354.png"
+   ],
+   "stats": [
+    {
+     "form": "DDWLD",
+     "points": 6,
+     "gf": 5,
+     "ga": 6,
+     "n": 5,
+     "over": 1,
+     "btts": 3
+    },
+    {
+     "form": "LLDWD",
+     "points": 5,
+     "gf": 10,
+     "ga": 11,
+     "n": 5,
+     "over": 5,
      "btts": 5
+    }
+   ],
+   "h2h": []
+  },
+  {
+   "id": 560725,
+   "league": "Premier League",
+   "start": "2027-01-02T15:00:00Z",
+   "teams": [
+    "Arsenal FC",
+    "Ipswich Town FC"
+   ],
+   "status": "TIMED",
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/57.png",
+    "https://crests.football-data.org/349.png"
+   ],
+   "stats": [
+    {
+     "form": "DDDWW",
+     "points": 9,
+     "gf": 11,
+     "ga": 7,
+     "n": 5,
+     "over": 3,
+     "btts": 5
+    },
+    {
+     "form": "LLLLD",
+     "points": 1,
+     "gf": 1,
+     "ga": 11,
+     "n": 5,
+     "over": 3,
+     "btts": 1
+    }
+   ],
+   "h2h": []
+  },
+  {
+   "id": 560726,
+   "league": "Premier League",
+   "start": "2027-01-02T15:00:00Z",
+   "teams": [
+    "Sunderland AFC",
+    "Hull City AFC"
+   ],
+   "status": "TIMED",
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/71.png",
+    "https://crests.football-data.org/322.png"
+   ],
+   "stats": [
+    {
+     "form": "LWDDW",
+     "points": 8,
+     "gf": 8,
+     "ga": 6,
+     "n": 5,
+     "over": 3,
+     "btts": 3
+    },
+    {
+     "form": "WDWWL",
+     "points": 10,
+     "gf": 9,
+     "ga": 5,
+     "n": 5,
+     "over": 2,
+     "btts": 3
+    }
+   ],
+   "h2h": []
+  },
+  {
+   "id": 560727,
+   "league": "Premier League",
+   "start": "2027-01-02T15:00:00Z",
+   "teams": [
+    "Liverpool FC",
+    "Coventry City FC"
+   ],
+   "status": "TIMED",
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/64.png",
+    "https://crests.football-data.org/1076.png"
+   ],
+   "stats": [
+    {
+     "form": "DWLDW",
+     "points": 8,
+     "gf": 5,
+     "ga": 6,
+     "n": 5,
+     "over": 3,
+     "btts": 3
+    },
+    {
+     "form": "LWLLD",
+     "points": 4,
+     "gf": 4,
+     "ga": 13,
+     "n": 5,
+     "over": 3,
+     "btts": 2
+    }
+   ],
+   "h2h": []
+  },
+  {
+   "id": 560729,
+   "league": "Premier League",
+   "start": "2027-01-02T15:00:00Z",
+   "teams": [
+    "Nottingham Forest FC",
+    "Fulham FC"
+   ],
+   "status": "TIMED",
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/351.png",
+    "https://crests.football-data.org/63.png"
+   ],
+   "stats": [
+    {
+     "form": "WDDDW",
+     "points": 9,
+     "gf": 8,
+     "ga": 6,
+     "n": 5,
+     "over": 3,
+     "btts": 4
+    },
+    {
+     "form": "DDLLL",
+     "points": 2,
+     "gf": 3,
+     "ga": 12,
+     "n": 5,
+     "over": 3,
+     "btts": 2
+    }
+   ],
+   "h2h": []
+  },
+  {
+   "id": 564800,
+   "league": "La Liga",
+   "start": "2027-01-02T15:15:00Z",
+   "teams": [
+    "Levante UD",
+    "Valencia CF"
+   ],
+   "status": "TIMED",
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/88.png",
+    "https://crests.football-data.org/95.png"
+   ],
+   "stats": [
+    {
+     "form": "DLLDL",
+     "points": 2,
+     "gf": 6,
+     "ga": 10,
+     "n": 5,
+     "over": 3,
+     "btts": 4
+    },
+    {
+     "form": "WDWDL",
+     "points": 8,
+     "gf": 7,
+     "ga": 5,
+     "n": 5,
+     "over": 2,
+     "btts": 2
+    }
+   ],
+   "h2h": []
+  },
+  {
+   "id": 559587,
+   "league": "Ligue 1",
+   "start": "2027-01-02T16:00:00Z",
+   "teams": [
+    "Stade Brestois 29",
+    "Olympique de Marseille"
+   ],
+   "status": "TIMED",
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/512.png",
+    "https://crests.football-data.org/516.png"
+   ],
+   "stats": [
+    {
+     "form": "WWWLL",
+     "points": 9,
+     "gf": 7,
+     "ga": 5,
+     "n": 5,
+     "over": 1,
+     "btts": 1
+    },
+    {
+     "form": "WLWWW",
+     "points": 12,
+     "gf": 9,
+     "ga": 5,
+     "n": 5,
+     "over": 3,
+     "btts": 3
+    }
+   ],
+   "h2h": []
+  },
+  {
+   "id": 558471,
+   "league": "Serie A",
+   "start": "2027-01-02T17:00:00Z",
+   "teams": [
+    "AS Roma",
+    "Frosinone Calcio"
+   ],
+   "status": "TIMED",
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/100.png",
+    "https://crests.football-data.org/470.png"
+   ],
+   "stats": [
+    {
+     "form": "WWLLL",
+     "points": 6,
+     "gf": 10,
+     "ga": 7,
+     "n": 5,
+     "over": 4,
+     "btts": 2
+    },
+    {
+     "form": "LWDWL",
+     "points": 7,
+     "gf": 13,
+     "ga": 17,
+     "n": 5,
+     "over": 5,
+     "btts": 4
+    }
+   ],
+   "h2h": []
+  },
+  {
+   "id": 560722,
+   "league": "Premier League",
+   "start": "2027-01-02T17:30:00Z",
+   "teams": [
+    "AFC Bournemouth",
+    "Aston Villa FC"
+   ],
+   "status": "TIMED",
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/bournemouth.png",
+    "https://crests.football-data.org/58.png"
+   ],
+   "stats": [
+    {
+     "form": "DLLDL",
+     "points": 2,
+     "gf": 2,
+     "ga": 8,
+     "n": 5,
+     "over": 1,
+     "btts": 2
+    },
+    {
+     "form": "WDWWW",
+     "points": 13,
+     "gf": 15,
+     "ga": 4,
+     "n": 5,
+     "over": 3,
+     "btts": 2
+    }
+   ],
+   "h2h": []
+  },
+  {
+   "id": 564799,
+   "league": "La Liga",
+   "start": "2027-01-02T17:30:00Z",
+   "teams": [
+    "Real Sociedad de Fútbol",
+    "CA Osasuna"
+   ],
+   "status": "TIMED",
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/92.png",
+    "https://crests.football-data.org/79.png"
+   ],
+   "stats": [
+    {
+     "form": "LLLWL",
+     "points": 3,
+     "gf": 5,
+     "ga": 14,
+     "n": 5,
+     "over": 4,
+     "btts": 2
+    },
+    {
+     "form": "WDWLL",
+     "points": 7,
+     "gf": 5,
+     "ga": 9,
+     "n": 5,
+     "over": 2,
+     "btts": 2
     }
    ],
    "h2h": []
   }
  ],
- "history": []
+ "history": [
+  {
+   "id": 560708,
+   "league": "Premier League",
+   "start": "2026-12-26T15:00:00Z",
+   "teams": [
+    "Fulham FC",
+    "Brighton & Hove Albion FC"
+   ],
+   "status": "FINISHED",
+   "score": [
+    0,
+    4
+   ],
+   "crests": [
+    "https://crests.football-data.org/63.png",
+    "https://crests.football-data.org/397.png"
+   ],
+   "stats": [
+    {
+     "form": "LDDLL",
+     "points": 2,
+     "gf": 4,
+     "ga": 10,
+     "n": 5,
+     "over": 3,
+     "btts": 3
+    },
+    {
+     "form": "LDDWW",
+     "points": 8,
+     "gf": 6,
+     "ga": 2,
+     "n": 5,
+     "over": 2,
+     "btts": 1
+    }
+   ],
+   "h2h": [],
+   "tip": {
+    "at": "2026-12-25T10:34:28Z",
+    "points": [
+     2,
+     8
+    ],
+    "pick": "2"
+   }
+  },
+  {
+   "id": 560711,
+   "league": "Premier League",
+   "start": "2026-12-26T15:00:00Z",
+   "teams": [
+    "Ipswich Town FC",
+    "Brentford FC"
+   ],
+   "status": "FINISHED",
+   "score": [
+    0,
+    0
+   ],
+   "crests": [
+    "https://crests.football-data.org/349.png",
+    "https://crests.football-data.org/402.png"
+   ],
+   "stats": [
+    {
+     "form": "DLLLL",
+     "points": 1,
+     "gf": 3,
+     "ga": 13,
+     "n": 5,
+     "over": 4,
+     "btts": 2
+    },
+    {
+     "form": "WDDWL",
+     "points": 8,
+     "gf": 9,
+     "ga": 6,
+     "n": 5,
+     "over": 2,
+     "btts": 3
+    }
+   ],
+   "h2h": [],
+   "tip": {
+    "at": "2026-12-25T10:34:28Z",
+    "points": [
+     1,
+     8
+    ],
+    "pick": "2"
+   }
+  }
+ ]
 }
