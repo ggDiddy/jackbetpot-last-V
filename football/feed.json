@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:51:02Z",
+ "updated": "2026-12-27T05:47:04Z",
  "matches": [
   {
    "id": 558484,
@@ -1000,8 +1000,11 @@
     "Newcastle United FC",
     "Manchester City FC"
    ],
-   "status": "IN_PLAY",
-   "score": null,
+   "status": "FINISHED",
+   "score": [
+    1,
+    2
+   ],
    "crests": [
     "https://crests.football-data.org/67.png",
     "https://crests.football-data.org/65.png"
@@ -1241,10 +1244,10 @@
      "btts": 4
     },
     {
-     "form": "DWDDW",
-     "points": 9,
+     "form": "WDDWW",
+     "points": 11,
      "gf": 10,
-     "ga": 7,
+     "ga": 6,
      "n": 5,
      "over": 3,
      "btts": 4
@@ -1340,13 +1343,13 @@
    ],
    "stats": [
     {
-     "form": "WWLWW",
-     "points": 12,
+     "form": "WLWWL",
+     "points": 9,
      "gf": 10,
-     "ga": 3,
+     "ga": 5,
      "n": 5,
-     "over": 3,
-     "btts": 2
+     "over": 4,
+     "btts": 3
     },
     {
      "form": "WDDDW",
