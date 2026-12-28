@@ -1,45 +1,6 @@
 {
- "updated": "2026-12-27T19:47:49Z",
+ "updated": "2026-12-28T01:06:47Z",
  "matches": [
-  {
-   "id": 564796,
-   "league": "La Liga",
-   "start": "2026-12-20T20:00:00Z",
-   "teams": [
-    "RC Deportivo La Coruña",
-    "Real Madrid CF"
-   ],
-   "status": "FINISHED",
-   "score": [
-    0,
-    3
-   ],
-   "crests": [
-    "https://crests.football-data.org/560.png",
-    "https://crests.football-data.org/86.png"
-   ],
-   "stats": [
-    {
-     "form": "DLLWD",
-     "points": 5,
-     "gf": 5,
-     "ga": 10,
-     "n": 5,
-     "over": 3,
-     "btts": 4
-    },
-    {
-     "form": "WLWDW",
-     "points": 10,
-     "gf": 13,
-     "ga": 4,
-     "n": 5,
-     "over": 4,
-     "btts": 3
-    }
-   ],
-   "h2h": []
-  },
   {
    "id": 560701,
    "league": "Premier League",
@@ -501,8 +462,11 @@
     "Crystal Palace FC",
     "Arsenal FC"
    ],
-   "status": "IN_PLAY",
-   "score": null,
+   "status": "FINISHED",
+   "score": [
+    1,
+    1
+   ],
    "crests": [
     "https://crests.football-data.org/354.png",
     "https://crests.football-data.org/57.png"
@@ -662,12 +626,12 @@
      "btts": 2
     },
     {
-     "form": "DDDWW",
+     "form": "DDWWD",
      "points": 9,
-     "gf": 11,
-     "ga": 7,
+     "gf": 10,
+     "ga": 6,
      "n": 5,
-     "over": 3,
+     "over": 2,
      "btts": 5
     }
    ],
@@ -797,12 +761,12 @@
    ],
    "stats": [
     {
-     "form": "LLDWD",
-     "points": 5,
-     "gf": 10,
-     "ga": 11,
+     "form": "LDWDD",
+     "points": 6,
+     "gf": 9,
+     "ga": 9,
      "n": 5,
-     "over": 5,
+     "over": 4,
      "btts": 5
     },
     {
@@ -1130,12 +1094,12 @@
      "btts": 3
     },
     {
-     "form": "LLDWD",
-     "points": 5,
-     "gf": 10,
-     "ga": 11,
+     "form": "LDWDD",
+     "points": 6,
+     "gf": 9,
+     "ga": 9,
      "n": 5,
-     "over": 5,
+     "over": 4,
      "btts": 5
     }
    ],
@@ -1157,12 +1121,12 @@
    ],
    "stats": [
     {
-     "form": "DDDWW",
+     "form": "DDWWD",
      "points": 9,
-     "gf": 11,
-     "ga": 7,
+     "gf": 10,
+     "ga": 6,
      "n": 5,
-     "over": 3,
+     "over": 2,
      "btts": 5
     },
     {
@@ -2217,6 +2181,42 @@
      "n": 5,
      "over": 1,
      "btts": 1
+    }
+   ],
+   "h2h": []
+  },
+  {
+   "id": 564804,
+   "league": "La Liga",
+   "start": "2027-01-03T20:00:00Z",
+   "teams": [
+    "RC Celta de Vigo",
+    "RC Deportivo La Coruña"
+   ],
+   "status": "TIMED",
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/558.png",
+    "https://crests.football-data.org/560.png"
+   ],
+   "stats": [
+    {
+     "form": "LLLDL",
+     "points": 1,
+     "gf": 4,
+     "ga": 11,
+     "n": 5,
+     "over": 3,
+     "btts": 4
+    },
+    {
+     "form": "LLWDL",
+     "points": 4,
+     "gf": 5,
+     "ga": 13,
+     "n": 5,
+     "over": 4,
+     "btts": 4
     }
    ],
    "h2h": []
