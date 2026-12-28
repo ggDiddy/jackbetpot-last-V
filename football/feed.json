@@ -1,84 +1,6 @@
 {
- "updated": "2026-12-28T11:31:06Z",
+ "updated": "2026-12-28T22:29:09Z",
  "matches": [
-  {
-   "id": 560701,
-   "league": "Premier League",
-   "start": "2026-12-21T20:00:00Z",
-   "teams": [
-    "Chelsea FC",
-    "Aston Villa FC"
-   ],
-   "status": "FINISHED",
-   "score": [
-    0,
-    2
-   ],
-   "crests": [
-    "https://crests.football-data.org/61.png",
-    "https://crests.football-data.org/58.png"
-   ],
-   "stats": [
-    {
-     "form": "LLWWD",
-     "points": 7,
-     "gf": 11,
-     "ga": 11,
-     "n": 5,
-     "over": 5,
-     "btts": 4
-    },
-    {
-     "form": "DDWDW",
-     "points": 9,
-     "gf": 13,
-     "ga": 6,
-     "n": 5,
-     "over": 4,
-     "btts": 3
-    }
-   ],
-   "h2h": []
-  },
-  {
-   "id": 564788,
-   "league": "La Liga",
-   "start": "2026-12-21T20:00:00Z",
-   "teams": [
-    "Athletic Club",
-    "Real Betis Balompié"
-   ],
-   "status": "FINISHED",
-   "score": [
-    2,
-    1
-   ],
-   "crests": [
-    "https://crests.football-data.org/77.png",
-    "https://crests.football-data.org/90.png"
-   ],
-   "stats": [
-    {
-     "form": "LWDWD",
-     "points": 8,
-     "gf": 11,
-     "ga": 6,
-     "n": 5,
-     "over": 2,
-     "btts": 3
-    },
-    {
-     "form": "WDLWD",
-     "points": 8,
-     "gf": 10,
-     "ga": 8,
-     "n": 5,
-     "over": 1,
-     "btts": 3
-    }
-   ],
-   "h2h": []
-  },
   {
    "id": 560702,
    "league": "Premier League",
@@ -2230,6 +2152,42 @@
      "points": 4,
      "gf": 5,
      "ga": 13,
+     "n": 5,
+     "over": 4,
+     "btts": 4
+    }
+   ],
+   "h2h": []
+  },
+  {
+   "id": 564803,
+   "league": "La Liga",
+   "start": "2027-01-04T20:00:00Z",
+   "teams": [
+    "Real Betis Balompié",
+    "Deportivo Alavés"
+   ],
+   "status": "TIMED",
+   "score": null,
+   "crests": [
+    "https://crests.football-data.org/90.png",
+    "https://crests.football-data.org/263.png"
+   ],
+   "stats": [
+    {
+     "form": "DLWDL",
+     "points": 5,
+     "gf": 9,
+     "ga": 10,
+     "n": 5,
+     "over": 2,
+     "btts": 4
+    },
+    {
+     "form": "WWDDW",
+     "points": 11,
+     "gf": 12,
+     "ga": 7,
      "n": 5,
      "over": 4,
      "btts": 4
