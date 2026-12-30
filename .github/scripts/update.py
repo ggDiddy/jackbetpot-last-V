@@ -104,5 +104,12 @@ def run():
     render(feed,extended)
     path.write_text(json.dumps(feed,ensure_ascii=False,indent=1)+'\n')
 
+    # P1 is independent of the public feed and its original predictions.
+    try:
+        import p1
+        p1.run(source,snapshot,dt,iso,score)
+    except Exception as exc:
+        print('::warning::P1 skipped; existing public model continues. '+type(exc).__name__)
+
 if __name__=='__main__':
     run()
