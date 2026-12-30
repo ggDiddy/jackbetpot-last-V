@@ -29,13 +29,3 @@
     }
   });
 })();
-
-// Reserve the exact space used by a visible fixed partner banner.
-(() => {
-  const ad=document.getElementById('bottomBanner');
-  if(!ad || getComputedStyle(ad).position!=='fixed')return;
-  const sync=()=>document.documentElement.style.setProperty('--jb84-ad',ad.classList.contains('hidden')?'0px':ad.offsetHeight+'px');
-  sync();
-  if(window.ResizeObserver)new ResizeObserver(sync).observe(ad);
-  new MutationObserver(sync).observe(ad,{attributes:true,attributeFilter:['class','style']});
-})();

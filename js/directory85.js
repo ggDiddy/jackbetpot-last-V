@@ -4,7 +4,7 @@
  const tabs=[...bar.querySelectorAll('button')];
  const list=by('operators');
  const input=list.querySelector('input');
- const cards=[...list.querySelectorAll('.op:not(.bcgame-frozen)')];
+ const cards=[...list.querySelectorAll('.op')];
  const normal=s=>s.toLowerCase().replace(/\s/g,'');
  function filter(){
    const term=normal(input.value);

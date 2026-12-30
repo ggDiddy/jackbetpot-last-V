@@ -170,29 +170,6 @@ document.addEventListener('DOMContentLoaded', function() {
     }
   });
 
-  // Bottom Banner Close Functionality
-  const bottomBanner = document.getElementById('bottomBanner');
-  const closeBannerBtn = document.getElementById('closeBanner');
-  
-  if (bottomBanner && closeBannerBtn) {
-    // Check if banner was previously closed
-    const bannerClosed = sessionStorage.getItem('bottomBannerClosed');
-    
-    if (bannerClosed === 'true') {
-      bottomBanner.classList.add('hidden');
-    }
-    
-    closeBannerBtn.addEventListener('click', function() {
-      bottomBanner.classList.add('hidden');
-      sessionStorage.setItem('bottomBannerClosed', 'true');
-      
-      // Remove banner from DOM after animation
-      setTimeout(() => {
-        bottomBanner.style.display = 'none';
-      }, 400);
-    });
-  }
-
   // Accordion Functionality
   const accordionHeaders = document.querySelectorAll('.accordion-header');
   
