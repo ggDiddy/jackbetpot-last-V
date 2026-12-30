@@ -3,6 +3,7 @@ from pathlib import Path
 from html import escape as esc
 from datetime import datetime, timedelta, timezone
 import json, math
+from p3 import panel as market_panel
 
 EAT=timezone(timedelta(hours=3))
 LEAGUES={'PL':'Premier League','PD':'La Liga','SA':'Serie A','FL1':'Ligue 1','BL1':'Bundesliga'}
@@ -53,7 +54,8 @@ def card(m,r,t):
 <details><summary>Why this forecast?</summary><p>{reason} {note}</p>
 <div class="pf-stats"><div><b>Home</b><span>Comparison</span><b>Away</b></div>{rows}</div>
 <p>Model goals are scoring estimates, not shot-based xG. The last three rows show the latest five league games at this page update. Form runs oldest to newest. W = win, D = draw, L = loss.</p>
-<p>Forecast saved {stamp(date(r['at']))}. Later results can change the form shown above.</p></details></article>'''
+<p>Forecast saved {stamp(date(r['at']))}. Later results can change the form shown above.</p></details>
+{market_panel(r)}</article>'''
 
 def render(feed,ledger):
     now=date(feed['updated'])
@@ -83,9 +85,19 @@ def render(feed,ledger):
 <p role="status" id="pf-note">{len(cards)} forecasts at this update. Check the kick-off dates.</p>
 <div id="pf-cards">{body}</div>
 <button id="pf-more" hidden>Show all forecasts</button>
-<details id="pf-method"><summary>How P1 estimates probabilities</summary>
+<details id="pf-method"><summary>How P1 works and how it was tested</summary>
 <p>We estimate scoring rates from each team’s attack and defence relative to its league. Recent games and the relevant venue carry more weight. A Poisson model converts the two scoring rates into home, draw and away probabilities. The largest percentage can be below 50%.</p>
 <p>P1 uses at least five completed matches per team from the same domestic league season. It excludes injuries, line-ups and odds. A forecast is saved between 36 hours and 30 minutes before kick-off. Rescheduled matches may be excluded. Data from <a href="https://www.football-data.org/">football-data.org</a>.</p>
+<p id="pf-test"><strong>Historical test · 3,023 matches</strong></p>
+<p>We replayed the 2024/25 and 2025/26 seasons in England, Spain, Germany, Italy and France using <a href="https://www.football-data.co.uk/">Football-Data.co.uk</a> league results. Each forecast used games starting at least 40 hours earlier, with five completed matches per team required.</p>
+<p>We compared model probabilities with how often each event had occurred in that league earlier in the season. A lower Brier score means smaller probability errors. These retrospective results are separate from forecasts published before kick-off.</p>
+<div class="pf-stats"><div><b>P1</b><span>Brier score</span><b>League</b></div>
+<div><b>0.2497</b><span>BTTS Yes</span><b>0.2479</b></div>
+<div><b>0.2482</b><span>Over 2.5</span><b>0.2484</b></div>
+<div><b>0.1964</b><span>1X</span><b>0.2191</b></div>
+<div><b>0.2204</b><span>X2</span><b>0.2466</b></div>
+<div><b>0.1877</b><span>12</span><b>0.1898</b></div></div>
+<p>1X and X2 had lower errors in both seasons. Over 2.5 had lower error only in 2024/25. For the 12 outcome the model always favoured a decisive result, so the high frequency of non-draws alone is no evidence of skill.</p>
 <p>The fixtures and results below use the separate five-match form rule. The <a href="/football-prediction-results/">form record</a> does not measure P1. Neither method guarantees a result.</p></details>
 <p class="pf-links"><a href="/weekly-jackpot-predictions/">Weekly fixtures</a> · <a href="/kenya">Kenya checker</a> · <a href="/nigeria/">Lagos planner</a></p></section>'''
 
@@ -96,6 +108,8 @@ def enhance(page,feed):
     html=render(feed,json.loads(path.read_text(encoding='utf8')))
     if 'id="pf-assets"' not in page:
         page=page.replace('</head>','<link id="pf-assets" rel="stylesheet" href="/football/p2.css"><script defer src="/football/p2.js"></script></head>',1)
+    if 'id="pm-assets"' not in page:
+        page=page.replace('</head>','<link id="pm-assets" rel="stylesheet" href="/football/p3.css"><script defer src="/football/p3.js"></script></head>',1)
     nav='<nav class="jb-links" aria-label="Football guides">'
     if nav in page.split('<!-- schedule:start -->')[0]:
         left,tail=page.split(nav,1)
