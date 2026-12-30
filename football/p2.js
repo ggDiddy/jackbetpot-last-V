@@ -38,3 +38,8 @@
   setInterval(display,30000);
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)display();});
 })();
+
+// P7 is optional. No offer code runs on pages without the forecast list.
+if(document.getElementById('pf-cards')){
+  import('./p7.js').then(m=>m.start()).catch(()=>{});
+}

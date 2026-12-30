@@ -40,3 +40,19 @@ main:has(#pf) .guide h1{font-size:clamp(28px,4vw,43px);line-height:1.13}
 #pf #pf-more{width:100%;background:#125492;color:white;margin-bottom:12px}
 #pf .pf-links{text-align:center;margin:15px 0}
 @media(max-width:520px){#pf button,#pf select{font-size:13px}#pf .pf-meta{font-size:12px}#pf .pf-heading span{font-size:11px}#pf .pf-tabs{gap:2px}main:has(#pf) .guide p:not(.kicker){font-size:14px}#pf .pf-form b{width:20px;font-size:11px}#pf .pf-cell b{font-size:17px}}
+
+/* P7 compact partner row */
+#pf .jp7{display:grid;grid-template-columns:36px minmax(0,1fr) auto;align-items:center;gap:10px;padding:6px 10px;margin:12px 0;background:linear-gradient(105deg,#0d2848,#104c82);border-radius:13px;color:white;text-align:left}
+#pf .jp7>span{display:grid;place-items:center;overflow:hidden;border-radius:9px;background:white;color:#12497f;font:800 14px JBManrope,Arial,sans-serif;width:36px;height:36px}
+#pf .jp7 img{display:block;width:100%;height:100%;object-fit:contain}
+#pf .jp7 strong{display:block;color:white;font:800 16px/1.3 JBManrope,Arial,sans-serif;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#pf .jp7 small{display:block;color:#d4e7fc;font:11px/1.35 JBInter,Arial,sans-serif}
+#pf .jp7 a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 15px;background:white;color:#0c4174;border-radius:9px;font:800 14px/1.15 JBManrope,Arial,sans-serif;text-decoration:none;white-space:nowrap}
+#pf .jp7 a:hover{background:#e5f3ff}
+#pf .jp7 a:focus-visible{outline:2px solid #ffc95e;outline-offset:2px}
+@media(max-width:420px){
+ #pf .jp7{padding:5px 7px;gap:7px;grid-template-columns:32px minmax(0,1fr) auto}
+ #pf .jp7>span{width:32px;height:32px}
+ #pf .jp7 strong{font-size:14px}
+ #pf .jp7 a{font-size:13px;padding:0 10px}
+}
