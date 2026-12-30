@@ -1,0 +1,188 @@
+diff --git a/football/lagos97.css b/football/lagos97.css
+new file mode 100644
+index 0000000..f4f8283
+--- /dev/null
++++ b/football/lagos97.css
+@@ -0,0 +1,21 @@
++.ng97 [hidden]{display:none!important}
++.ng97 nav,.tabs97,.fields97{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
++.j8 .ng97 nav a,.ng97 button{font:700 14px/1.35 Manrope,Arial,sans-serif;background:#eaf3fc;color:#114978;cursor:pointer;border:0;border-radius:10px;text-decoration:none;padding:13px 15px}
++.j8 .ng97 nav a:hover,.ng97 button:hover{background:#dcecff}
++#panel97{background:#f3f7fd;border:1px solid #d6e3f0;border-radius:20px;padding:clamp(14px,3vw,26px)}
++.j8 #panel97 h2{margin:6px 0;font-size:clamp(21px,4vw,27px)}
++.j8 #panel97 p{font-size:14px;color:#425975;margin:6px 0;line-height:1.55}
++.tabs97 button{flex:1;background:white;border:1px solid #c8dbee;padding-inline:4px}
++.tabs97 button[aria-pressed=true],#retry97{background:#135492;color:white}
++.fields97 label{min-width:0;flex:1 1 152px;font:700 14px/1.5 Manrope,Arial,sans-serif}
++.fields97 label:first-child{flex:4 1 310px}
++.fields97 select{display:block;width:100%;margin-top:5px;border:1px solid #b8cce1;border-radius:9px;padding:12px 7px;background:white;color:#183852;font:16px Arial;box-sizing:border-box;text-overflow:ellipsis}
++#count97{margin:20px 0 8px;color:#174e83;font:800 15px/1.55 Manrope,Arial,sans-serif}
++.ng97 .game97{background:white;border:1px solid #d5e0ed;border-radius:12px;margin:9px 0;padding:14px;display:grid;grid-template-columns:125px 1fr;gap:10px;overflow-wrap:anywhere;font:700 15px/1.45 Manrope,Arial,sans-serif}
++.ng97 .chosen97{background:#e2f1ff;border-color:#2872ad}
++.ng97 small{display:block;font:600 13px/1.5 Manrope,Arial,sans-serif;color:#465e77}
++.ng97 time{color:#104f86;font-weight:800}
++.ng97 #rest97{margin-top:14px}
++.ng97 summary{cursor:pointer;padding:9px 0}
++.ng97 article{scroll-margin-top:135px;margin:26px 0}
++@media(max-width:540px){.j8 .ng97 nav a,.ng97 button{font-size:12px;padding:14px 7px}.ng97 .game97{grid-template-columns:1fr;gap:5px}.ng97 time small{display:inline;margin-left:8px}}
+diff --git a/football/lagos97.js b/football/lagos97.js
+new file mode 100644
+index 0000000..609bc6c
+--- /dev/null
++++ b/football/lagos97.js
+@@ -0,0 +1,83 @@
++(() => {
++  const get = name => document.getElementById(name+'97');
++  const controls=get('controls'), info=get('info'), anchor=get('anchor'), rest=get('rest'), retry=get('retry');
++  const tabs=[...controls.querySelectorAll('button[data-window]')];
++  const format=opts=>new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Lagos',...opts});
++  const day=format({weekday:'short',day:'numeric',month:'short'}), clock=format({hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
++  const minute=60000, hour=60*minute, dateKey=t=>Math.floor((t+hour)/(24*hour));
++  const when=t=>day.format(t)+' · '+clock.format(t);
++  const el=(tag,label)=>{const e=document.createElement(tag);e.textContent=label;return e;};
++  let games=[],mode='all',updated=0;
++  function show(){
++    const now=Date.now(), first=dateKey(now);
++    const list=games.filter(g=>g.t>now && dateKey(g.t)<first+7 &&
++      (mode==='all'||(mode==='mid'?[2,3,4]:[0,6]).includes(g.weekday)));
++    const previous=anchor.value;
++    anchor.replaceChildren(new Option('Automatic · earliest start',''));
++    list.forEach(g=>anchor.add(new Option(when(g.t)+' · '+g.name,g.key)));
++    const pin=list.find(g=>g.key===previous);
++    anchor.value=pin?.key||'';
++    anchor.disabled=!list.length;
++    const duration=Number(get('length').value)*minute;
++    const chosen=pin?[pin]:[], skipped=[];
++    for(const g of list){
++      if(g===pin)continue;
++      const conflict=chosen.find(c=>Math.abs(g.t-c.t)<duration);
++      if(conflict) skipped.push([g,conflict]);
++      else chosen.push(g);
++    }
++    chosen.sort((a,b)=>a.t-b.t);
++    const starts=new Set(list.map(g=>g.t)).size;
++    const minutes=chosen.length*duration/minute;
++    info.textContent='Updated '+when(updated)+' WAT · '+day.format(now)+' – '+day.format((first+6)*24*hour)+
++      (now-updated>8*hour?' · Data over 8 hours old. Confirm kick-offs.':' · Scheduled games only. Coverage may be partial.');
++    get('count').textContent=list.length?
++      list.length+' fixtures · '+starts+' distinct starts · '+chosen.length+' in plan · '+Math.floor(minutes/60)+'h '+minutes%60+'m viewing':
++      'No upcoming fixtures in this window. Try another filter or check the weekly list.';
++    function row(g,conflict){
++      const item=el('div',''),time=el('time',clock.format(g.t)+'–'+clock.format(g.t+duration)+(dateKey(g.t+duration)>dateKey(g.t)?' +1d':''));
++      time.dateTime=new Date(g.t).toISOString();
++      time.append(el('small',day.format(g.t)));
++      const title=el('div',g.name);
++      title.append(el('small',g.league+(pin===g?' · Your choice':'')));
++      if(conflict)title.append(el('small','Overlaps '+conflict.name+' at '+clock.format(conflict.t)+' WAT'));
++      item.className='game97'+(pin===g?' chosen97':'');
++      item.append(time,title);return item;
++    }
++    get('games').replaceChildren(...chosen.map(g=>row(g)));
++    rest.hidden=!skipped.length;
++    rest.querySelector('summary').textContent='Overlapping fixtures ('+skipped.length+')';
++    rest.querySelector('div').replaceChildren(...skipped.map(pair=>row(...pair)));
++  }
++  for(const tab of tabs)tab.onclick=()=>{
++    if(tab.dataset.window===mode)return;
++    mode=tab.dataset.window;anchor.value='';rest.open=false;
++    tabs.forEach(b=>b.setAttribute('aria-pressed',String(b===tab)));show();
++  };
++  get('length').onchange=anchor.onchange=show;
++  async function load(){
++    retry.hidden=true;
++    const abort=new AbortController(),timer=setTimeout(()=>abort.abort(),12000);
++    try{
++      const response=await fetch('/football/feed.json',{cache:'no-store',signal:abort.signal});
++      if(!response.ok)throw Error();
++      const data=await response.json(), stamp=Date.parse(data.updated);
++      if(!Number.isFinite(stamp)||stamp<updated||!Array.isArray(data.matches))throw Error();
++      const map=new Map();
++      for(const m of data.matches){
++        const t=Date.parse(m?.start);
++        if(!Number.isFinite(t)||m.status!=='TIMED'||!Number.isSafeInteger(m.id)||!Array.isArray(m.teams)||m.teams.length!==2||
++          !m.teams.every(s=>typeof s==='string'&&s.trim())||typeof m.league!=='string')continue;
++        map.set(m.id,{key:String(m.id),t,name:m.teams.join(' v '),league:m.league,weekday:new Date(t+hour).getUTCDay()});
++      }
++      games=[...map.values()].sort((a,b)=>a.t-b.t);
++      updated=stamp;controls.hidden=false;show();
++    }catch{
++      info.textContent='Could not refresh the schedule. '+(updated?'Last update: '+when(updated)+' WAT.':'Use the weekly list above.');
++      retry.hidden=false;
++    }finally{clearTimeout(timer);}
++  }
++  retry.onclick=load;load();
++  setInterval(()=>{if(!document.hidden)load();},300000);
++  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&updated)show();});
++})();
+diff --git a/nigeria/index.html b/nigeria/index.html
+new file mode 100644
+index 0000000..06ba19b
+--- /dev/null
++++ b/nigeria/index.html
+@@ -0,0 +1,41 @@
++<!doctype html>
++<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
++<title>Football Fixtures in Nigeria Time | Lagos Watch Planner | JackBetPot</title>
++<meta name="description" content="Plan seven days of football in West Africa Time. Choose a must-watch game, spot simultaneous kick-offs and build a weekend schedule around it."><link rel="canonical" href="https://jackbetpot.com/nigeria/">
++<meta property="og:url" content="https://jackbetpot.com/nigeria/"><meta property="og:title" content="Football Fixtures in Nigeria Time | Lagos Watch Planner"><meta property="og:description" content="Plan seven days of football in West Africa Time. Choose a must-watch game, spot simultaneous kick-offs and build a weekend schedule around it."><meta property="og:image" content="https://jackbetpot.com/images/brand.webp"><meta property="og:type" content="website">
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jackbetpot.com/"}, {"@type": "ListItem", "position": 2, "name": "Predictions", "item": "https://jackbetpot.com/predictions"}, {"@type": "ListItem", "position": 3, "name": "Nigeria", "item": "https://jackbetpot.com/nigeria/"}]}</script>
++<link rel="icon" href="/images/icon.png"><link rel="stylesheet" href="/css/styles.css"><link rel="stylesheet" href="/css/jbp8.css"><link rel="stylesheet" href="/css/layout84.css"><link rel="stylesheet" href="/football/lagos97.css">
++<script defer src="/js/layout84.js"></script><script defer src="/football/lagos97.js"></script></head>
++<body class="j8"><div id="jb84-top"></div><div class="jb84-head" role="banner"><div class="jb84-row"><a href="/" aria-label="JackBetPot home"><img width="154" height="56" src="/images/brand.webp" alt="JackBetPot"></a><button type="button" aria-expanded="false" aria-controls="jb84-menu"><span aria-hidden="true"></span>Menu</button><nav id="jb84-menu" aria-label="Main navigation"><a href="/">Home</a><a href="/sportsbooks">Sportsbooks</a><a href="/casinos">Casinos</a><a href="/predictions" aria-current="location">Predictions</a><a href="/football/">Football</a><a href="/betting-school">Betting School</a><a href="/faq">FAQ</a></nav></div><nav class="jb-shortcuts" aria-label="Quick navigation"><div><a id="jb-return" href="/predictions">Back</a><a href="/">Home</a><a href="/predictions" aria-current="location">Predictions</a><a href="/football/">Football</a><a href="/betting-school">School</a></div></nav></div><main><header class="cover home-cover"><div class="wrap"><div class="tag">Nigeria &nbsp; / &nbsp; WAT · UTC+1</div><img src="/images/crest.webp" alt="">
++<h1>Football in Nigeria time</h1><p>Pick one match you don’t want to miss. Fit other games around it, from midweek evenings to a full weekend in Lagos.</p></div></header>
++<div class="wrap narrow ng97">
++<nav aria-label="Football shortcuts"><a href="/weekly-jackpot-predictions/">Weekly picks</a><a href="/predictions">Predictions</a><a href="#timing97">Time guide</a></nav>
++<section id="panel97"><div class="tag">Lagos watch planner</div>
++<h2>Pick your viewing window</h2>
++<p id="info97" role="status">Fixtures from selected European competitions. All dates follow Lagos time.</p>
++<noscript>Turn on JavaScript for the planner, or use the <a href="/weekly-jackpot-predictions/">weekly fixture list</a> and subtract two hours from Nairobi time.</noscript>
++<button hidden id="retry97">Retry</button>
++<div id="controls97" hidden>
++<div class="tabs97" role="group" aria-label="Kick-off days"><button data-window="all" aria-pressed="true">7 days</button><button data-window="mid" aria-pressed="false">Tue–Thu</button><button data-window="end" aria-pressed="false">Sat–Sun</button></div>
++<div class="fields97"><label>Must-watch match<select id="anchor97"></select></label>
++<label>Time per game<select id="length97"><option value="120">2 hours</option><option value="135">2 h 15 min</option><option value="150">2 h 30 min</option></select></label></div>
++<p class="note97">Changing the day filter resets your selection. Times include your chosen allowance for half-time and delays.</p>
++<div id="count97" role="status"></div>
++<div id="games97"></div>
++<details id="rest97"><summary></summary><div></div></details>
++</div></section>
++<article class="paper" id="timing97"><h2>Why a later start can still clash</h2>
++<p>Imagine three Saturday kick-offs at 14:00, 15:30 and 17:00 WAT. With two hours per game, you can watch the first and third. If you choose the 15:30 match, it takes the only slot that overlaps both others.</p>
++<p>The planner reserves your choice, then takes the earliest available starts that fit around it. For equal starts, the first listed fixture wins the tie. Choose a different match to override it. These are viewing windows, not predicted final whistles.</p>
++<h2>Which day counts in Lagos?</h2>
++<p>A match listed for Saturday at 01:00 EAT starts on Friday at 23:00 WAT. It belongs to Friday here, even if it finishes on Saturday. For a schedule marked UTC, add one hour instead. A 23:30 UTC kick-off moves to 00:30 the next day.</p>
++<h2>Checking a weekly jackpot card in Nigeria</h2>
++<p>Keep the original row numbers when comparing a card with the <a href="/weekly-jackpot-predictions/">weekly predictions</a>. A viewing plan skips overlapping games. A card can include every one of them. Match both team names in home–away order and check the date after converting the time.</p>
++<p>Use the <a href="/predictions#checker">1X2 checker</a> for a completed list. For individual published picks, check the <a href="/football-prediction-results/">results record</a>.</p>
++<p class="fine">Data from <a href="https://www.football-data.org/">football-data.org</a>. Coverage is limited to selected European leagues and the Champions League. This is an independent schedule for viewers in Nigeria. It does not list the Nigerian league or official operator cards. Confirm any schedule changes with the competition.</p></article>
++</div></main><footer class="jb84-foot"><div class="jb84-inner"><div class="jb84-brand"><a href="/"><img src="/images/crest.webp" width="38" height="46" alt="">JackBetPot</a><a href="#jb84-top" data-up>Back to top ↑</a></div>
++<div class="jb84-cols"><div><strong>Explore</strong><a href="/sportsbooks">Sportsbooks</a><a href="/casinos">Casinos</a><a href="/predictions">Predictions</a><a href="/football/">Football</a></div>
++<div><strong>Resources</strong><a href="/betting-school">Betting School</a><a href="/football/form-calculator/">Form calculator</a><a href="/betting-glossary/">Glossary</a><a href="/faq">FAQ</a></div>
++<div><strong>JackBetPot</strong><a href="/about/">About us</a><a href="/lucas-olivan">Our author</a><a href="/editorial-policy/">Editorial policy</a><a href="mailto:jack.bet.pot.demko@gmail.com">Contact us</a></div>
++<div><strong>Player safety</strong><a href="/responsible-gambling/">Gambling support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div></div>
++<div class="jb84-end"><b>18+</b><span>Adults only. Gambling involves risk. No result is guaranteed.</span><span>© 2026 JackBetPot</span></div></div></footer></body></html>
+diff --git a/predictions.html b/predictions.html
+index 6572a93..881e0b2 100644
+--- a/predictions.html
++++ b/predictions.html
+@@ -126,2 +126,3 @@
+ <p>Look for timestamps before kick-off, a full record including losses and clear rules for postponed matches. A record showing only winners cannot establish accuracy or profit.</p>
++<p>Two fixtures starting together? <a href="/nigeria/">Compare kick-offs and plan a weekend in Nigeria time</a>.</p>
+ <h2>Further reading</h2><p>Start with the <a href="/betting-school">Betting School</a> lessons on <a href="/learn/reading-1x2/">1X2 results</a> and <a href="/learn/common-mistakes/">misleading win rates</a>. See the <a href="/kenya">Kenya time guide</a> to convert kick-off times.</p><p>Read our <a href="/editorial-policy/">editorial policy</a> and meet <a href="/lucas-olivan">Lucas Olivan</a>. Match picks are generated automatically.</p></article></main>
+diff --git a/sitemap.xml b/sitemap.xml
+index c0c83b8..e6b34e4 100644
+--- a/sitemap.xml
++++ b/sitemap.xml
+@@ -51,2 +51,3 @@
+   <url><loc>https://jackbetpot.com/football-prediction-results/</loc></url>
++  <url><loc>https://jackbetpot.com/nigeria/</loc></url>
+ </urlset>
+\ No newline at end of file
+diff --git a/weekly-jackpot-predictions/index.html b/weekly-jackpot-predictions/index.html
+index 874d784..06cfc24 100644
+--- a/weekly-jackpot-predictions/index.html
++++ b/weekly-jackpot-predictions/index.html
+@@ -187,2 +187,3 @@
+ <!-- weekly:end -->
++<p>Watching from Nigeria? <a href="/nigeria/">Build a Lagos watch plan around one match</a> and see which kick-offs overlap.</p>
+ <article class="paper"><h2>How to read the weekly calendar</h2>
