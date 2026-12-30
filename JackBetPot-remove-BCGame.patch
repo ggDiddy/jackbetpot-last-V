@@ -1,0 +1,1222 @@
+diff --git a/betting-school.html b/betting-school.html
+index dd3f02f..0f2109a 100644
+--- a/betting-school.html
++++ b/betting-school.html
+@@ -15,26 +15,6 @@
+             /><img src="/images/dmca-compliant-gray-137x40.png.webp" alt=""
+             /><img src="/images/gpwa-approved-portal-91x40.png.webp" alt=""
+             /><img src="/images/be-gamble-aware-300x40.png.webp" alt=""
+-            /></div><div class="jb84-end"><b>18+</b><span>Adults only. Gambling involves risk. No result is guaranteed.</span><span>© 2026 JackBetPot</span></div></div></footer><p class="fine wrap" style="text-align:center">Partner offer · Regional eligibility and terms apply. We may earn a commission.</p><div class="bottom-banner bcgame-frozen" id="bottomBanner">
+-      <div class="bottom-banner-content">
+-        <div class="banner-casino-logo">
+-          <img src="./images/BC-Game-Logo.webp" alt="BCGame casino logo" />
+-        </div>
+-        <div class="banner-info">
+-          <h4>Sign Up & Get UP TO</h4>
+-          <p>$20,000.00</p>
+-        </div>
+-        <a rel="sponsored" href="https://partnerbcgame.com/vqvzsldql" class="banner-cta-btn"
+-          >Unlock</a
+-        >
+-        <button class="banner-close" id="closeBanner" aria-label="Close banner">
+-          <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+-            <path
+-              d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+-            />
+-          </svg>
+-        </button>
+-      </div>
+-    </div>
++            /></div><div class="jb84-end"><b>18+</b><span>Adults only. Gambling involves risk. No result is guaranteed.</span><span>© 2026 JackBetPot</span></div></div></footer>
+ 
+     <script src="/js/main.js"></script><script src="/js/jbp8.js"></script><script src="/js/school8.js"></script></body></html>
+\ No newline at end of file
+diff --git a/casinos.html b/casinos.html
+index c78a26f..61ed5e7 100644
+--- a/casinos.html
++++ b/casinos.html
+@@ -88,10 +88,7 @@
+ <section id="operators" data-view><div class="head"><h2>All casinos</h2><span class="tally" aria-live="polite"></span></div>
+ <label class="lookup" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg><input type="search" aria-label="Search casinos" placeholder="Search casinos" autocomplete="off"></label>
+ <p id="no-match" hidden>No matches. Check the spelling or <button type="button">clear search</button>.</p>
+-<details class="op bcgame-frozen"><summary><img src="./images/BC-Game-Logo.webp" alt="" loading="lazy"><span class="name">BCgame<small>Rating 9.9/10</small></span><span class="amount">Up To $20,000.00<small>Exclusive Rewards</small></span></summary>
+-<div class="terms"><p><b>BCgame · 9.9/10</b><br>Exclusive Rewards · New customer offer • Sign up bonus<br>Best in-play betting</p><a target="_blank" rel="sponsored" href="https://partnerbcgame.com/vqvzsldql" class="partner-button" onclick="trackClick('bcgame')">
+-              View offer
+-            </a><a target="_blank" rel="sponsored" href="https://partnerbcgame.com/vqvzsldql" class="read-more">View partner terms →</a></div></details>
++
+ <details class="op"><summary><img src="./images/888-casino.png" alt="" loading="lazy"><span class="name">888<small>Rating 9.6/10</small></span><span class="amount">$1500 + 10 Free Spins<small>Welcome Bonus</small></span></summary>
+ <div class="terms"><p><b>888 · 9.6/10</b><br>Welcome Bonus · Wagering 30x • Sign up bonus<br>Excellent mobile app</p><a href="https://www.888.com" class="partner-button" target="_blank" rel="sponsored noopener noreferrer" onclick="trackClick('888casino')">
+               Play Now
+@@ -831,28 +828,9 @@
+ <div class="jb84-extra">Partner link · <a href="https://sites.aubestonlinecasinos.com/" target="_blank" rel="noopener">Best Online Casinos</a></div><div class="jb84-badges"><img src="/images/18-plus.svg" alt="18+ Age Restriction Symbol - Adults Only"><img src="/images/dmca-compliant-gray-137x40.png.webp" alt="DMCA Compliant Badge"><img src="/images/gpwa-approved-portal-91x40.png.webp" alt="GPWA Approved Portal Badge"><img src="/images/be-gamble-aware-300x40.png.webp" alt="BeGambleAware - Responsible Gambling"></div><div class="jb84-end"><b>18+</b><span>Adults only. Gambling involves risk. No result is guaranteed.</span><span>© 2026 JackBetPot</span></div></div></footer>
+ 
+     <!-- Back to Top Button -->
+-    
+ 
+-    <!-- Bottom Banner -->
+-    <div class="bottom-banner bcgame-frozen" id="bottomBanner">
+-      
+-      <div class="bottom-banner-content">
+-        <div class="banner-casino-logo">
+-          <img src="./images/BC-Game-Logo.webp" alt="BCGame casino logo" />
+-      </div>
+-        <div class="banner-info">
+-          <h4>Sign Up & Get
+-                  UP TO </h4>
+-          <p>$20,000.00</p>
+-        </div>
+-        <a rel="sponsored" href="https://partnerbcgame.com/vqvzsldql" class="banner-cta-btn">Unlock</a>
+-        <button class="banner-close" id="closeBanner" aria-label="Close banner">
+-          <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+-            <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+-          </svg>
+-        </button>
+-      </div>
+-    </div>
++
++
+ 
+     <script src="js/main.js"></script>
+   </body>
+diff --git a/css/jbp8.css b/css/jbp8.css
+index 18cc8fa..e837d6a 100644
+--- a/css/jbp8.css
++++ b/css/jbp8.css
+@@ -57,7 +57,6 @@ body.j8{background:#f5f8fc;color:#10294a;padding-top:69px;--blue:#104f98;--pale:
+ .j8 .fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.j8 .fields label{font:700 14px Manrope,Arial;min-width:0;color:#113452}
+ .j8 .fields :is(input,select){margin-top:5px;display:block;min-width:0;width:100%;padding:11px 8px;min-height:46px;background:#fff;color:#123052;border:1px solid #aebfd3;border-radius:9px;font:16px Inter,Arial}
+ .j8 output{background:#e8f4ff;color:#113c70;padding:14px;border-radius:11px;display:block;margin:14px 0 0;line-height:1.6;font-size:15px}
+-.j8 .bottom-banner#bottomBanner{position:relative!important;bottom:auto!important;left:auto!important;right:auto!important;transform:none!important;width:min(92%,1030px);margin:18px auto;border-radius:16px;z-index:1}
+ .j8 .footer{padding:32px 0 18px}.j8 .footer-col h4{color:#c6e2ff}.j8 .footer-col li{margin-bottom:6px}.j8 .footer a{overflow-wrap:anywhere}
+ .j8 .shade{font-size:13px;margin:16px 0;color:#526b83}
+ .j8 .footer .gambling-logo{min-width:0;max-width:100%}.j8 .footer .gambling-logo img{max-width:100%;height:auto}
+diff --git a/css/styles.css b/css/styles.css
+index 7cbb33f..a7fcd6c 100644
+--- a/css/styles.css
++++ b/css/styles.css
+@@ -1445,11 +1445,6 @@ a:hover {
+   padding-left: 20px;
+ }
+ 
+-/* Frozen partners */
+-.bcgame-frozen {
+-  display: none !important;
+-}
+-
+ /* Footer */
+ .footer {
+   background: var(--navy-dark);
+@@ -3396,217 +3391,6 @@ a:hover {
+   }
+ }
+ 
+-/* Bottom Sticky Banner */
+-.bottom-banner {
+-  position: fixed;
+-  bottom: 0;
+-  left: 0;
+-  right: 0;
+-  background: linear-gradient(135deg, var(--custom-blue) 0%, #0a3d7a 100%);
+-  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.2);
+-  z-index: 9999;
+-  transform: translateY(0);
+-  transition: transform 0.4s ease;
+-  animation: slideUpBanner 0.5s ease-out;
+- 
+-}
+-
+-.bottom-banner.hidden {
+-  transform: translateY(100%);
+-}
+-
+-.bottom-banner-content {
+-  max-width: 1400px;
+-  margin: 0 auto;
+-  padding: 15px 80px 15px 25px;
+-  display: flex;
+-  align-items: center;
+-  gap: 20px;
+-  position: relative;
+-}
+-
+-.banner-casino-logo {
+-  flex-shrink: 0;
+-  max-width: 120px;
+-  max-height: 80px;
+-  display: flex;
+-  align-items: center;
+-  justify-content: center;
+-}
+-
+-.banner-casino-logo img {
+-  max-width: 100%;
+-  max-height: 100%;
+-  object-fit: contain;
+-}
+-
+-.banner-info {
+-  flex: 1;
+-  color: white;
+-}
+-
+-.banner-info h4 {
+-  margin: 0 0 4px 0;
+-  font-size: 1.25rem;
+-  font-weight: 700;
+-  color: white;
+-}
+-
+-.banner-info p {
+-  margin: 0;
+-  font-size: 1.2rem;
+-  color: rgba(255, 255, 255, 0.9);
+-}
+-
+-.banner-cta-btn {
+-  flex-shrink: 0;
+-  background: #28a745;
+-  color: #e3e3e4;
+-  padding: 14px 32px;
+-  border-radius: 8px;
+-  font-weight: 700;
+-  font-size: 1rem;
+-  text-decoration: none;
+-  transition: all 0.3s ease;
+-  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+-  white-space: nowrap;
+-}
+-
+-.banner-cta-btn:hover {
+-  background: #28a745;
+-  transform: translateY(-2px);
+-  box-shadow: 0 6px 20px rgba(0, 255, 55, 0.5);
+-  color: whitesmoke;
+-}
+-
+-.banner-close {
+-  position: absolute;
+-  top: 50%;
+-  right: 20px;
+-  transform: translateY(-50%);
+-  background: rgba(255, 255, 255, 0.15);
+-  border: none;
+-  color: white;
+-  width: 36px;
+-  height: 36px;
+-  border-radius: 50%;
+-  cursor: pointer;
+-  display: flex;
+-  align-items: center;
+-  justify-content: center;
+-  transition: all 0.3s ease;
+-  padding: 0;
+-}
+-
+-.banner-close:hover {
+-  background: rgba(255, 255, 255, 0.25);
+-  transform: translateY(-50%) rotate(90deg);
+-}
+-
+-.banner-close svg {
+-  pointer-events: none;
+-}
+-
+-@keyframes slideUpBanner {
+-  from {
+-    transform: translateY(100%);
+-  }
+-  to {
+-    transform: translateY(0);
+-  }
+-}
+-
+-/* Responsive Bottom Banner */
+-@media (max-width: 968px) {
+-  .bottom-banner-content {
+-    padding: 12px 70px 12px 20px;
+-    gap: 15px;
+-  }
+-  
+-  .banner-casino-logo {
+-    width: 100px;
+-    height: 45px;
+-  }
+-  
+-  .banner-info h4 {
+-    font-size: 1.1rem;
+-  }
+-  
+-  .banner-info p {
+-    font-size: 0.85rem;
+-  }
+-  
+-  .banner-cta-btn {
+-    padding: 12px 24px;
+-    font-size: 0.95rem;
+-  }
+-}
+-
+-@media (max-width: 768px) {
+-  .bottom-banner-content {
+-    flex-wrap: wrap;
+-    padding: 15px 60px 15px 15px;
+-    gap: 12px;
+-  }
+-  
+-  .banner-casino-logo {
+-    width: 90px;
+-    height: 40px;
+-  }
+-  
+-  .banner-info {
+-    flex: 1 1 100%;
+-    order: 2;
+-  }
+-  
+-  .banner-cta-btn {
+-    order: 3;
+-    flex: 1;
+-  }
+-}
+-
+-@media (max-width: 576px) {
+-  .bottom-banner-content {
+-    flex-direction: column;
+-    align-items: stretch;
+-    padding: 15px 50px 15px 15px;
+-    gap: 10px;
+-  }
+-  
+-  .banner-casino-logo {
+-    align-self: flex-start;
+-    width: 85px;
+-    height: 36px;
+-  }
+-  
+-  .banner-info h4 {
+-    font-size: 1rem;
+-  }
+-  
+-  .banner-info p {
+-    font-size: 0.8rem;
+-  }
+-  
+-  .banner-cta-btn {
+-    width: 100%;
+-    text-align: center;
+-    padding: 12px 20px;
+-  }
+-  
+-  .banner-close {
+-    top: 15px;
+-    right: 15px;
+-    transform: translateY(0);
+-    width: 32px;
+-    height: 32px;
+-  }
+-  
+-  .banner-close:hover {
+-    transform: rotate(90deg);
+-  }
+-}
+-
+-
+ @keyframes slideUp {
+   from {
+     transform: translateY(100%);
+diff --git a/faq.html b/faq.html
+index 34bbfab..03d5f5d 100644
+--- a/faq.html
++++ b/faq.html
+@@ -103,7 +103,7 @@
+         ]
+       }
+     </script>
+-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is sports betting?", "acceptedAnswer": {"@type": "Answer", "text": "Sports betting is the activity of placing wagers on the outcome of sporting events. You can bet on various outcomes including which team will win, the final score, individual player performances, and many other possibilities. When you win a bet, you receive a payout based on the odds at the time of your bet. Modern sportsbooks offer thousands of betting markets across dozens of sports worldwide."}}, {"@type": "Question", "name": "Why do we say jackpot?", "acceptedAnswer": {"@type": "Answer", "text": "The word \"jackpot\" has its roots in 19th-century American poker. In a popular variant called Jacks or Better, a player needed at least a pair of Jacks to open the betting. If nobody at the table held qualifying cards, the pot was left untouched and kept growing round after round - it literally became the \"jack's pot\", contracted over time into jackpot. By the late 1800s the term had spread beyond poker to describe any large accumulated prize - whether in lotteries, slot machines, or everyday language (\"hit the jackpot\" meaning unexpected great success). Today in sports betting a jackpot refers to a high-odds accumulator or progressive prize pool that keeps building until someone wins."}}, {"@type": "Question", "name": "What makes a jackpot a jackpot in betting?", "acceptedAnswer": {"@type": "Answer", "text": "In modern betting a jackpot typically refers to one of three things: Progressive jackpot slots - a prize pool that grows with every spin across all players until one person hits the winning combination. Jackpot accumulators - a multi-leg bet (parlay) where all selections must win; the long odds create a jackpot-sized payout from a small stake. Operator jackpot pools - sportsbooks like BCgame run dedicated jackpot contests where players compete for a shared prize pot. The defining feature is outsized reward relative to stake - small bet, life-changing prize. That's what makes a jackpot a jackpot, and why JackBetPot focuses on helping you find the best jackpot odds and bonuses."}}, {"@type": "Question", "name": "How do betting odds work?", "acceptedAnswer": {"@type": "Answer", "text": "Betting odds represent the probability of an outcome and determine your potential winnings. There are three main formats: Decimal (2.50): Multiply your stake by the odds to get total return. $10 at 2.50 = $25 total ($15 profit) Fractional (3/2): Profit relative to stake. $10 at 3/2 = $15 profit + $10 stake = $25 American (+150/-200): Positive shows profit on $100 stake; negative shows stake needed to win $100 Lower odds indicate higher probability events, while higher odds indicate less likely outcomes with bigger potential payouts."}}, {"@type": "Question", "name": "What is the best sportsbook for beginners?", "acceptedAnswer": {"@type": "Answer", "text": "For beginners, we recommend Bet365 or Betway. Both offer: User-friendly interfaces that are easy to navigate Excellent mobile apps for betting on the go Low minimum deposits ($10) Generous welcome bonuses with fair terms Comprehensive betting tutorials and help sections 24/7 customer support Check our sportsbook reviews for detailed comparisons."}}, {"@type": "Question", "name": "Is online betting legal?", "acceptedAnswer": {"@type": "Answer", "text": "The legality of online betting depends on your jurisdiction. In many countries including the UK, most of Europe, and several US states, online betting is fully legal and regulated. Always check your local laws before placing bets. Only use licensed operators that are regulated by reputable authorities such as the UK Gambling Commission, Malta Gaming Authority, or your local gaming commission. Licensed operators provide player protections, fair gaming guarantees, and dispute resolution mechanisms."}}, {"@type": "Question", "name": "What are wagering requirements?", "acceptedAnswer": {"@type": "Answer", "text": "Wagering requirements (also called rollover or playthrough) specify how many times you must bet your bonus amount before withdrawing winnings. For example, a $100 bonus with 10x wagering requires $1,000 in total bets before you can withdraw. Lower wagering requirements are better for players. Sports betting bonuses typically have lower requirements (1x-5x) compared to casino bonuses (20x-50x)."}}, {"@type": "Question", "name": "Can I claim multiple welcome bonuses?", "acceptedAnswer": {"@type": "Answer", "text": "You can claim one welcome bonus per sportsbook/casino. However, you can sign up with multiple different operators to claim various welcome offers. Each operator has their own welcome bonus, so signing up with 5 different sportsbooks could give you 5 different bonuses. Always read the terms and conditions, and never create multiple accounts at the same operator as this is against terms of service and can result in account closure."}}, {"@type": "Question", "name": "What is a free bet?", "acceptedAnswer": {"@type": "Answer", "text": "A free bet allows you to place a wager without risking your own money. If the bet wins, you typically receive the profit (winnings minus the original stake) as cash or bonus funds. If it loses, you lose nothing. Free bets are common welcome offers and ongoing promotions. They usually have minimum odds requirements (e.g., 1.50) and expiry dates, so use them promptly."}}, {"@type": "Question", "name": "What payment methods can I use?", "acceptedAnswer": {"@type": "Answer", "text": "Most sportsbooks accept a variety of payment methods: Cards: Visa, Mastercard, Maestro E-wallets: PayPal, Skrill, Neteller Bank transfers: Direct bank payments Prepaid: Paysafecard, prepaid Visa Crypto: Bitcoin, Ethereum (select sites) E-wallets typically offer the fastest withdrawals (24 hours or less), while card withdrawals may take 1-5 business days."}}, {"@type": "Question", "name": "How long do withdrawals take?", "acceptedAnswer": {"@type": "Answer", "text": "Withdrawal times vary by method and operator: E-wallets (PayPal, Skrill): 0-24 hours Debit/Credit cards: 1-5 business days Bank transfers: 2-5 business days First withdrawals may require identity verification (KYC), which can add 24-72 hours. Verified accounts enjoy faster processing."}}, {"@type": "Question", "name": "How do I know if a sportsbook is safe?", "acceptedAnswer": {"@type": "Answer", "text": "Look for these signs of a safe, legitimate sportsbook: Valid license from a reputable authority (UKGC, MGA, Gibraltar) SSL encryption (padlock icon in browser) Published responsible gambling tools Clear terms and conditions Established reputation and reviews Secure payment processing Check the operator’s current licence and website address in the relevant local register."}}, {"@type": "Question", "name": "What is KYC verification?", "acceptedAnswer": {"@type": "Answer", "text": "KYC (Know Your Customer) is identity verification required by licensed operators. You'll typically need to provide: Photo ID (passport, driving license) Proof of address (utility bill, bank statement) Sometimes proof of payment method This is a legal requirement that protects against fraud, money laundering, and underage gambling. Complete verification early to avoid withdrawal delays."}}, {"@type": "Question", "name": "What responsible gambling tools are available?", "acceptedAnswer": {"@type": "Answer", "text": "Licensed operators must provide tools to help you gamble responsibly: Deposit limits: Set daily, weekly, or monthly caps Loss limits: Maximum amount you can lose Time limits: Reminders after set playing time Reality checks: Pop-up notifications showing session length Cool-off periods: Short-term account breaks Self-exclusion: Block yourself from gambling If gambling is affecting your life, seek help from organizations like BeGambleAware or GamCare."}}, {"@type": "Question", "name": "How do I self-exclude from gambling sites?", "acceptedAnswer": {"@type": "Answer", "text": "Self-exclusion options include: Individual site: Contact support or use account settings to self-exclude from one site GAMSTOP (UK): Register at gamstop.co.uk to exclude from all UK-licensed gambling sites State programs (US): Many states have voluntary exclusion programs Self-exclusion is irreversible for the chosen period and helps those struggling to control their gambling."}}]}</script>
++    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is sports betting?", "acceptedAnswer": {"@type": "Answer", "text": "Sports betting is the activity of placing wagers on the outcome of sporting events. You can bet on various outcomes including which team will win, the final score, individual player performances, and many other possibilities. When you win a bet, you receive a payout based on the odds at the time of your bet. Modern sportsbooks offer thousands of betting markets across dozens of sports worldwide."}}, {"@type": "Question", "name": "Why do we say jackpot?", "acceptedAnswer": {"@type": "Answer", "text": "The word \"jackpot\" has its roots in 19th-century American poker. In a popular variant called Jacks or Better, a player needed at least a pair of Jacks to open the betting. If nobody at the table held qualifying cards, the pot was left untouched and kept growing round after round - it literally became the \"jack's pot\", contracted over time into jackpot. By the late 1800s the term had spread beyond poker to describe any large accumulated prize - whether in lotteries, slot machines, or everyday language (\"hit the jackpot\" meaning unexpected great success). Today in sports betting a jackpot refers to a high-odds accumulator or progressive prize pool that keeps building until someone wins."}}, {"@type": "Question", "name": "What makes a jackpot a jackpot in betting?", "acceptedAnswer": {"@type": "Answer", "text": "In modern betting a jackpot typically refers to one of three things: Progressive jackpot slots - a prize pool that grows with every spin across all players until one person hits the winning combination. Jackpot accumulators - a multi-leg bet (parlay) where all selections must win; the long odds create a jackpot-sized payout from a small stake. Operator jackpot pools - some sportsbooks run dedicated jackpot contests where players compete for a shared prize pot. The defining feature is outsized reward relative to stake - small bet, life-changing prize. That's what makes a jackpot a jackpot, and why JackBetPot focuses on helping you find the best jackpot odds and bonuses."}}, {"@type": "Question", "name": "How do betting odds work?", "acceptedAnswer": {"@type": "Answer", "text": "Betting odds represent the probability of an outcome and determine your potential winnings. There are three main formats: Decimal (2.50): Multiply your stake by the odds to get total return. $10 at 2.50 = $25 total ($15 profit) Fractional (3/2): Profit relative to stake. $10 at 3/2 = $15 profit + $10 stake = $25 American (+150/-200): Positive shows profit on $100 stake; negative shows stake needed to win $100 Lower odds indicate higher probability events, while higher odds indicate less likely outcomes with bigger potential payouts."}}, {"@type": "Question", "name": "What is the best sportsbook for beginners?", "acceptedAnswer": {"@type": "Answer", "text": "For beginners, we recommend Bet365 or Betway. Both offer: User-friendly interfaces that are easy to navigate Excellent mobile apps for betting on the go Low minimum deposits ($10) Generous welcome bonuses with fair terms Comprehensive betting tutorials and help sections 24/7 customer support Check our sportsbook reviews for detailed comparisons."}}, {"@type": "Question", "name": "Is online betting legal?", "acceptedAnswer": {"@type": "Answer", "text": "The legality of online betting depends on your jurisdiction. In many countries including the UK, most of Europe, and several US states, online betting is fully legal and regulated. Always check your local laws before placing bets. Only use licensed operators that are regulated by reputable authorities such as the UK Gambling Commission, Malta Gaming Authority, or your local gaming commission. Licensed operators provide player protections, fair gaming guarantees, and dispute resolution mechanisms."}}, {"@type": "Question", "name": "What are wagering requirements?", "acceptedAnswer": {"@type": "Answer", "text": "Wagering requirements (also called rollover or playthrough) specify how many times you must bet your bonus amount before withdrawing winnings. For example, a $100 bonus with 10x wagering requires $1,000 in total bets before you can withdraw. Lower wagering requirements are better for players. Sports betting bonuses typically have lower requirements (1x-5x) compared to casino bonuses (20x-50x)."}}, {"@type": "Question", "name": "Can I claim multiple welcome bonuses?", "acceptedAnswer": {"@type": "Answer", "text": "You can claim one welcome bonus per sportsbook/casino. However, you can sign up with multiple different operators to claim various welcome offers. Each operator has their own welcome bonus, so signing up with 5 different sportsbooks could give you 5 different bonuses. Always read the terms and conditions, and never create multiple accounts at the same operator as this is against terms of service and can result in account closure."}}, {"@type": "Question", "name": "What is a free bet?", "acceptedAnswer": {"@type": "Answer", "text": "A free bet allows you to place a wager without risking your own money. If the bet wins, you typically receive the profit (winnings minus the original stake) as cash or bonus funds. If it loses, you lose nothing. Free bets are common welcome offers and ongoing promotions. They usually have minimum odds requirements (e.g., 1.50) and expiry dates, so use them promptly."}}, {"@type": "Question", "name": "What payment methods can I use?", "acceptedAnswer": {"@type": "Answer", "text": "Most sportsbooks accept a variety of payment methods: Cards: Visa, Mastercard, Maestro E-wallets: PayPal, Skrill, Neteller Bank transfers: Direct bank payments Prepaid: Paysafecard, prepaid Visa Crypto: Bitcoin, Ethereum (select sites) E-wallets typically offer the fastest withdrawals (24 hours or less), while card withdrawals may take 1-5 business days."}}, {"@type": "Question", "name": "How long do withdrawals take?", "acceptedAnswer": {"@type": "Answer", "text": "Withdrawal times vary by method and operator: E-wallets (PayPal, Skrill): 0-24 hours Debit/Credit cards: 1-5 business days Bank transfers: 2-5 business days First withdrawals may require identity verification (KYC), which can add 24-72 hours. Verified accounts enjoy faster processing."}}, {"@type": "Question", "name": "How do I know if a sportsbook is safe?", "acceptedAnswer": {"@type": "Answer", "text": "Look for these signs of a safe, legitimate sportsbook: Valid license from a reputable authority (UKGC, MGA, Gibraltar) SSL encryption (padlock icon in browser) Published responsible gambling tools Clear terms and conditions Established reputation and reviews Secure payment processing Check the operator’s current licence and website address in the relevant local register."}}, {"@type": "Question", "name": "What is KYC verification?", "acceptedAnswer": {"@type": "Answer", "text": "KYC (Know Your Customer) is identity verification required by licensed operators. You'll typically need to provide: Photo ID (passport, driving license) Proof of address (utility bill, bank statement) Sometimes proof of payment method This is a legal requirement that protects against fraud, money laundering, and underage gambling. Complete verification early to avoid withdrawal delays."}}, {"@type": "Question", "name": "What responsible gambling tools are available?", "acceptedAnswer": {"@type": "Answer", "text": "Licensed operators must provide tools to help you gamble responsibly: Deposit limits: Set daily, weekly, or monthly caps Loss limits: Maximum amount you can lose Time limits: Reminders after set playing time Reality checks: Pop-up notifications showing session length Cool-off periods: Short-term account breaks Self-exclusion: Block yourself from gambling If gambling is affecting your life, seek help from organizations like BeGambleAware or GamCare."}}, {"@type": "Question", "name": "How do I self-exclude from gambling sites?", "acceptedAnswer": {"@type": "Answer", "text": "Self-exclusion options include: Individual site: Contact support or use account settings to self-exclude from one site GAMSTOP (UK): Register at gamstop.co.uk to exclude from all UK-licensed gambling sites State programs (US): Many states have voluntary exclusion programs Self-exclusion is irreversible for the chosen period and helps those struggling to control their gambling."}}]}</script>
+   <link rel="stylesheet" href="/css/jbp8.css"><link rel="stylesheet" href="/css/layout84.css"><link rel="stylesheet" href="/css/reading86.css"><script defer src="/js/reading86.js"></script><script defer src="/js/layout84.js"></script></head>
+   <body class="j8 jb86"><div id="jb84-top"></div><div class="jb84-head" role="banner"><div class="jb84-row"><a href="/" aria-label="JackBetPot home"><img width="154" height="56" src="/images/brand.webp" alt="JackBetPot"></a><button type="button" aria-expanded="false" aria-controls="jb84-menu"><span aria-hidden="true"></span>Menu</button><nav id="jb84-menu" aria-label="Main navigation"><a href="/">Home</a><a href="/sportsbooks">Sportsbooks</a><a href="/casinos">Casinos</a><a href="/predictions">Predictions</a><a href="/football/">Football</a><a href="/betting-school">Betting School</a><a href="/faq">FAQ</a></nav></div><nav class="jb-shortcuts" aria-label="Quick navigation"><div><a id="jb-return" href="/">Back</a><a href="/">Home</a><a href="/predictions">Predictions</a><a href="/football/">Football</a><a href="/betting-school">School</a></div></nav></div>
+     <!-- Navigation -->
+@@ -138,7 +138,7 @@
+                   <ul>
+                     <li><strong>Progressive jackpot slots</strong> - a prize pool that grows with every spin across all players until one person hits the winning combination.</li>
+                     <li><strong>Jackpot accumulators</strong> - a multi-leg bet (parlay) where all selections must win; the long odds create a jackpot-sized payout from a small stake.</li>
+-                    <li><strong>Operator jackpot pools</strong> - sportsbooks like BCgame run dedicated jackpot contests where players compete for a shared prize pot.</li>
++                    <li><strong>Operator jackpot pools</strong> - some sportsbooks run dedicated jackpot contests where players compete for a shared prize pot.</li>
+                   </ul>
+                   <p>
+                     The defining feature is <strong>outsized reward relative to stake</strong> - small bet, life-changing prize. That's what makes a jackpot a jackpot, and why JackBetPot focuses on helping you find the best jackpot odds and bonuses.
+@@ -362,30 +362,9 @@
+             /></div><div class="jb84-end"><b>18+</b><span>Adults only. Gambling involves risk. No result is guaranteed.</span><span>© 2026 JackBetPot</span></div></div></footer>
+ 
+     <!-- Back to Top Button -->
+-    
+ 
+-    <!-- Bottom Banner -->
+-    <div class="bottom-banner bcgame-frozen" id="bottomBanner">
+-      <div class="bottom-banner-content">
+-        <div class="banner-casino-logo">
+-          <img src="./images/BC-Game-Logo.webp" alt="BCGame casino logo" />
+-        </div>
+-        <div class="banner-info">
+-          <h4>Sign Up & Get UP TO</h4>
+-          <p>$20,000.00</p>
+-        </div>
+-        <a rel="sponsored" href="https://partnerbcgame.com/vqvzsldql" class="banner-cta-btn"
+-          >Unlock</a
+-        >
+-        <button class="banner-close" id="closeBanner" aria-label="Close banner">
+-          <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+-            <path
+-              d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"
+-            />
+-          </svg>
+-        </button>
+-      </div>
+-    </div>
++
++
+ 
+     <script src="js/main.js"></script>
+   </body>
+diff --git a/images/BC-Game-Logo.webp b/images/BC-Game-Logo.webp
+deleted file mode 100644
+index d52a7d19a520a599d6ebbfc145628f98957cfc51..0000000000000000000000000000000000000000
+GIT binary patch
+literal 0
+HcmV?d00001
+
+literal 28142
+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%0AX
+ziWl+VdMDc@64uBhNK`781xdr|UqaHHSaSXF2B;vc%?yIL4;u#7I68yvBg&UlJkfdb
+z%>II3n@q`Q$RSCGAfc~kroYKeqVugj<h`}X7bT$d$iI$mela%Oa+li^feW;Ft|f@F
+zfTVz9wv7?8XcBO=>PGN0^!A&!I0ZEUs9^~9jqM~r2F2F)5f(~l+R)!|(~u%%9fUxj
+zq~cCYoc0R-F9ZJLjjvjb@8IWFKpyFDA)tNf9q~`6)jX0+eJz#BQgP<@7k9LeCD(&C
+z2+V9TJ2o4jN~!@Uf@nhk#fS*oM@ERG0g<C&+xJX0B4g+tFrmgcx=Ht6U9$OP68WZA
+zz2DqXEZ#syR$z<NRc9%Z*ETN7A=Q#4=9%ns0|W);F+}@fWIz$KY(Lrzzid)LsrcT4
+z=C+VCcR15~D?2W^u6(Y$J3<~R0fU|Q#X7IWfv)OEm}fh1En5aM@^kxsZh{Z54FsqF
+zU<^e>7Ze5-{wQpJgJxY2-0tMOehSh^I}X3zw`uQgZRh5z>yEq0XVf7-^|c=Mm(jlN
+z3EZ+Vtez}f)3z6PEKAI!x2b1W7L6zoB`~r;5ex_@VhA!QM&YC09dVZ6gWC7MD2S&Y
+ztlfIFZp9TJ6F>SN{X#(A>Vw)|uHF4Pw#iS=Clf!dw>w6$NcZ9mfDbPqKvXXjny5q<
+zR9%4ZyEFmyKO)*Q)#Uz7{rVT~PK9^(^6!n2&w3RBryk?j{yWcjysoep@xk)ePX`xR
+z+d;_gmTN9S6`R*43n&)CEt`R32-Y!Ixl%H0D34wKOZ|2q>eu+stktG>|NL*SN8T$v
+z8)JP}VQ>E-{I8d^SHZ<xM(Sz`+(H8r3}qpvX<So75DePh0uio3h*2~EunAtNF^gK=
+z5y=`^9&8~GO+q{=wviSRJ_LGoShh|xNyT8^d(&P1-s9dZ8gBOZ2*`sS|3va=eUlrn
+z|Frh^5kFOlyLQ+|6AD=`2SqThK~k8omuYdMhzC_d0L`5dCPpWwo0Gk?6(WDFPfD8w
+zMIt5_6rfE9GPrA1ILpv&&++@$J23XX<u`UfzU*6hE(TK9J67eo+L@Kro3qIpPrvHr
+z>|hxK;g+?As1gCi2Q>gx$sp2dkX6_vG``W2bSMdLJ)Hi+A`}&%-!_(0e>x;1bODuA
+zb2_n6#yabO7Qcgo5h0KEs?^b~J)N-JpK7m~VW8iIQ!_<Op^ji#X~lmURU#DQKZ1Ew
+zA~Z)01%&X`c3z^{l8O2(^~%OUN$4cSw5A@#z|wvG_H1a=O%6V&AkX&L4NR=M>&@o%
+zo~yGpzh6A%lo`aLY!k96G8ZE@4^*P<OaOqmp@V59^7Q(`n)E9HGTijmVbOR=MA%SI
+zLdUb*3vLe9d&Nen$<7;JV&vUkbmASZ-N)QQ-)_pW)(<L*PCN=5M8rl|8ii^UwpuVS
+zplCpoA#s_$glw4nc^@l-;0F;CN=$NWE%B#T+s9UKb{=`T^fXMIvAzy>PqA`?_SPUa
+zXL)6nMrbX7DIf?IrVNXr?S>q7M;HgA?Lr;MFi;Iy3`=qKJt&$t$)%?^@#h_vkEVC=
+z>qkJIE&(Y4BgxCwc5l}IoH+ZT&l1b0=ZV@mnH{7z!3IDB48gFy64RRdFCCc~g$XvT
+zLlfF*PdFD76YSrF_yf6r72m^eAt0akZQd8d&;Gu@zCfOM$0w<NJ*dxqbm3xmV%f$0
+zG)nVxIrAa2ny65+y`dJ<P7W6WkPYNineyw#NlPwfnw>>^dW_X{u)ldnhdV;P@0!b0
+zx8cM8eW!i)qpvSoJiSYv|8T3zD`t}szP2@iY!AXg)?nG@3SWT{1R4d&T1brAdf9uE
+z>%A=-a>YYkf98+}eCUkV{BYY#{nKAP*}1wr)xP)e2DjcdaK2+46v0lgKd6w9;kDIR
+z`gKX=5RgP0L+R1jMEkh;`kSj4dBSw$jm(q%#;;%4zWu?QQ~l-c4%A&dJZVv@OXwJF
+zyuD}kOOj5TplP~c)ow@6x}w#hiQQQq9%lnN<PYEWn)l|O<8S|XW^((oXmLF*T&BK8
+z>^(V`mycVQbf;`?`(YtR_gkI6@5Z*dXXN3NuODrXd)>|=zxeHa{%-<(;qQ}YeaFw`
+z9{0ZAkUZ1B{C1qV`W?X+rAv>#UU^G5eq6Wm&?^bvyZ@{Hulm30|EmA1{;&GK>i??$
+ZtNyS0zv}<0|EvD5`oHS`s{ijcG62*%)&l?l
+
+diff --git a/index.html b/index.html
+index 9237aeb..8b1f409 100644
+--- a/index.html
++++ b/index.html
+@@ -6,10 +6,7 @@
+ <meta name="twitter:title" content="Online Casino &amp; Sportsbook Comparisons | JackBetPot"><meta name="twitter:description" content="Compare casino and sportsbook terms, check upcoming football fixtures and learn about odds using free tools and short lessons.">
+ <link rel="stylesheet" href="/css/styles.css"><link rel="stylesheet" href="/css/jbp8.css">
+ <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "url": "https://jackbetpot.com/", "name": "Online Casino & Sportsbook Comparisons", "description": "Compare casino and sportsbook terms, check upcoming football fixtures and learn about odds using free tools and short lessons.", "inLanguage": "en"}</script><link rel="stylesheet" href="/css/layout84.css"><script defer src="/js/layout84.js"></script></head>
+-<body class="j8"><div id="jb84-top"></div><div class="jb84-head" role="banner"><div class="jb84-row"><a href="/" aria-label="JackBetPot home"><img width="154" height="56" src="/images/brand.webp" alt="JackBetPot"></a><button type="button" aria-expanded="false" aria-controls="jb84-menu"><span aria-hidden="true"></span>Menu</button><nav id="jb84-menu" aria-label="Main navigation"><a href="/">Home</a><a href="/sportsbooks">Sportsbooks</a><a href="/casinos">Casinos</a><a href="/predictions">Predictions</a><a href="/football/">Football</a><a href="/betting-school">Betting School</a><a href="/faq">FAQ</a></nav></div></div><main><header class="cover home-cover"><div class="wrap"><div class="tag">JackBetPot &nbsp; / &nbsp; Home</div><img alt="" src="/images/crest.webp"><h1>Compare casinos<br>&amp; sportsbooks</h1><p>Check terms, explore football stats or learn how odds work.</p></div></header><div class="wrap"><div class="switch" hidden data-switch role="group" aria-label="Choose a section"><button type="button" aria-controls="sportsbooks">Sportsbooks</button><button type="button" aria-controls="casinos">Casinos</button><button type="button" aria-controls="tips">Predictions</button></div><section id="sportsbooks" data-list="sportsbooks"><div class="head"><h2>Sportsbooks</h2><a href="/sportsbooks">Full guide →</a></div><details class="op"><summary><img src="./images/BC-Game-Logo.webp" alt="" loading="lazy"><span class="name">BCgame<small>Rating 9.9/10</small></span><span class="amount">Up To $20,000.00<small>Exclusive Rewards</small></span></summary>
+-<div class="terms"><p><b>BCgame · 9.9/10</b><br>Exclusive Rewards · New customer offer • Sign up bonus<br>Best in-play betting</p><a target="_blank" rel="sponsored noopener noreferrer" href="https://partnerbcgame.com/vqvzsldql" class="partner-button" onclick="trackClick('bcgame')">
+-              Bet Now
+-            </a><a target="_blank" rel="sponsored noopener noreferrer" href="https://partnerbcgame.com/vqvzsldql" class="sportsbook-review-link">View partner terms →</a></div></details><details class="op"><summary><img src="./images/gollazzo-casino.png" alt="" loading="lazy"><span class="name">Galozzo<small>Rating 9.4/10</small></span><span class="amount">Up to $150 in Bonus Bets<small>Welcome Bonus</small></span></summary>
++<body class="j8"><div id="jb84-top"></div><div class="jb84-head" role="banner"><div class="jb84-row"><a href="/" aria-label="JackBetPot home"><img width="154" height="56" src="/images/brand.webp" alt="JackBetPot"></a><button type="button" aria-expanded="false" aria-controls="jb84-menu"><span aria-hidden="true"></span>Menu</button><nav id="jb84-menu" aria-label="Main navigation"><a href="/">Home</a><a href="/sportsbooks">Sportsbooks</a><a href="/casinos">Casinos</a><a href="/predictions">Predictions</a><a href="/football/">Football</a><a href="/betting-school">Betting School</a><a href="/faq">FAQ</a></nav></div></div><main><header class="cover home-cover"><div class="wrap"><div class="tag">JackBetPot &nbsp; / &nbsp; Home</div><img alt="" src="/images/crest.webp"><h1>Compare casinos<br>&amp; sportsbooks</h1><p>Check terms, explore football stats or learn how odds work.</p></div></header><div class="wrap"><div class="switch" hidden data-switch role="group" aria-label="Choose a section"><button type="button" aria-controls="sportsbooks">Sportsbooks</button><button type="button" aria-controls="casinos">Casinos</button><button type="button" aria-controls="tips">Predictions</button></div><section id="sportsbooks" data-list="sportsbooks"><div class="head"><h2>Sportsbooks</h2><a href="/sportsbooks">Full guide →</a></div><details class="op"><summary><img src="./images/gollazzo-casino.png" alt="" loading="lazy"><span class="name">Galozzo<small>Rating 9.4/10</small></span><span class="amount">Up to $150 in Bonus Bets<small>Welcome Bonus</small></span></summary>
+ <div class="terms"><p><b>Galozzo · 9.4/10</b><br>Welcome Bonus · Fast signup • Hockey and soccer markets<br>Strong odds on soccer and hockey</p><a href="https://glzz.fynkelto.com/?mid=375881_2174475" class="partner-button" target="_blank" rel="sponsored noopener noreferrer" onclick="trackClick('galozzo')">
+               Bet Now
+             </a><a href="galozzo.html" class="sportsbook-review-link">Read full review →</a></div></details><details class="op"><summary><img src="./images/5bet-casino-logo.png" alt="" loading="lazy"><span class="name">5Bet Casino<small>Rating 8.1/10</small></span><span class="amount">Try 5Bet&#x27;s New Sportsbook<small>NEW</small></span></summary>
+@@ -103,24 +100,6 @@
+ <div><strong>Resources</strong><a href="/betting-school">Betting School</a><a href="/football/form-calculator/">Form calculator</a><a href="/betting-glossary/">Glossary</a><a href="/faq">FAQ</a></div>
+ <div><strong>JackBetPot</strong><a href="/about/">About us</a><a href="/lucas-olivan">Our author</a><a href="/editorial-policy/">Editorial policy</a><a href="mailto:jack.bet.pot.demko@gmail.com">Contact us</a></div>
+ <div><strong>Player safety</strong><a href="/responsible-gambling/">Gambling support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div></div>
+-<div class="jb84-extra">Partner link · <a href="https://sites.aubestonlinecasinos.com/" target="_blank" rel="noopener">Best Online Casinos</a></div><div class="jb84-badges"><img src="/images/18-plus.svg" alt="18+ Age Restriction Symbol - Adults Only"><img src="/images/dmca-compliant-gray-137x40.png.webp" alt="DMCA Compliant Badge"><img src="/images/gpwa-approved-portal-91x40.png.webp" alt="GPWA Approved Portal Badge"><img src="/images/be-gamble-aware-300x40.png.webp" alt="BeGambleAware - Responsible Gambling"></div><div class="jb84-end"><b>18+</b><span>Adults only. Gambling involves risk. No result is guaranteed.</span><span>© 2026 JackBetPot</span></div></div></footer><p class="fine wrap" style="text-align:center">Partner offer · Regional eligibility and terms apply. We may earn a commission.</p><div class="bottom-banner bcgame-frozen" id="bottomBanner">
+-      
+-      <div class="bottom-banner-content">
+-        <div class="banner-casino-logo">
+-          <img src="./images/BC-Game-Logo.webp" alt="BCGame casino logo" />
+-      </div>
+-        <div class="banner-info">
+-          <h4>Sign Up & Get
+-                  UP TO </h4>
+-          <p>$20,000.00</p>
+-        </div>
+-        <a target="_blank" rel="sponsored noopener noreferrer" href="https://partnerbcgame.com/vqvzsldql" class="banner-cta-btn">Unlock</a>
+-        <button class="banner-close" id="closeBanner" aria-label="Close banner">
+-          <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+-            <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+-          </svg>
+-        </button>
+-      </div>
+-    </div>
++<div class="jb84-extra">Partner link · <a href="https://sites.aubestonlinecasinos.com/" target="_blank" rel="noopener">Best Online Casinos</a></div><div class="jb84-badges"><img src="/images/18-plus.svg" alt="18+ Age Restriction Symbol - Adults Only"><img src="/images/dmca-compliant-gray-137x40.png.webp" alt="DMCA Compliant Badge"><img src="/images/gpwa-approved-portal-91x40.png.webp" alt="GPWA Approved Portal Badge"><img src="/images/be-gamble-aware-300x40.png.webp" alt="BeGambleAware - Responsible Gambling"></div><div class="jb84-end"><b>18+</b><span>Adults only. Gambling involves risk. No result is guaranteed.</span><span>© 2026 JackBetPot</span></div></div></footer>
+ 
+     <script src="/js/main.js"></script><script src="/js/jbp8.js"></script></body></html>
+\ No newline at end of file
+diff --git a/js/directory85.js b/js/directory85.js
+index eaeb8b9..2d044b4 100644
+--- a/js/directory85.js
++++ b/js/directory85.js
+@@ -4,7 +4,7 @@
+  const tabs=[...bar.querySelectorAll('button')];
+  const list=by('operators');
+  const input=list.querySelector('input');
+- const cards=[...list.querySelectorAll('.op:not(.bcgame-frozen)')];
++ const cards=[...list.querySelectorAll('.op')];
+  const normal=s=>s.toLowerCase().replace(/\s/g,'');
+  function filter(){
+    const term=normal(input.value);
+diff --git a/js/layout84.js b/js/layout84.js
+index 7ab25c3..bd07942 100644
+--- a/js/layout84.js
++++ b/js/layout84.js
+@@ -29,13 +29,3 @@
+     }
+   });
+ })();
+-
+-// Reserve the exact space used by a visible fixed partner banner.
+-(() => {
+-  const ad=document.getElementById('bottomBanner');
+-  if(!ad || getComputedStyle(ad).position!=='fixed')return;
+-  const sync=()=>document.documentElement.style.setProperty('--jb84-ad',ad.classList.contains('hidden')?'0px':ad.offsetHeight+'px');
+-  sync();
+-  if(window.ResizeObserver)new ResizeObserver(sync).observe(ad);
+-  new MutationObserver(sync).observe(ad,{attributes:true,attributeFilter:['class','style']});
+-})();
+diff --git a/js/main.js b/js/main.js
+index b8f2905..7548113 100644
+--- a/js/main.js
++++ b/js/main.js
+@@ -170,29 +170,6 @@ document.addEventListener('DOMContentLoaded', function() {
+     }
+   });
+ 
+-  // Bottom Banner Close Functionality
+-  const bottomBanner = document.getElementById('bottomBanner');
+-  const closeBannerBtn = document.getElementById('closeBanner');
+-  
+-  if (bottomBanner && closeBannerBtn) {
+-    // Check if banner was previously closed
+-    const bannerClosed = sessionStorage.getItem('bottomBannerClosed');
+-    
+-    if (bannerClosed === 'true') {
+-      bottomBanner.classList.add('hidden');
+-    }
+-    
+-    closeBannerBtn.addEventListener('click', function() {
+-      bottomBanner.classList.add('hidden');
+-      sessionStorage.setItem('bottomBannerClosed', 'true');
+-      
+-      // Remove banner from DOM after animation
+-      setTimeout(() => {
+-        bottomBanner.style.display = 'none';
+-      }, 400);
+-    });
+-  }
+-
+   // Accordion Functionality
+   const accordionHeaders = document.querySelectorAll('.accordion-header');
+   
+diff --git a/prelanding.html b/prelanding.html
+index dda6743..2e224a7 100644
+--- a/prelanding.html
++++ b/prelanding.html
+@@ -4,7 +4,7 @@
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <title>JackBetPot - Your #1 Betting & Casino Guide</title>
+-  <meta name="description" content="Discover the best sportsbooks and casinos. Expert reviews, exclusive bonuses up to $20,000, and football guides." />
++  <meta name="description" content="Discover the best sportsbooks and casinos. Expert reviews, bonus terms, and football guides." />
+   <meta name="robots" content="noindex, nofollow" />
+ 
+   <!-- Open Graph -->
+@@ -182,7 +182,7 @@
+     /* ===================== STATS ROW ===================== */
+     .stats-row {
+       display: grid;
+-      grid-template-columns: repeat(3, 1fr);
++      grid-template-columns: 1fr;
+       gap: 1rem;
+       margin: 1.8rem 0;
+     }
+@@ -242,51 +242,6 @@
+     .fi-gold  { background: rgba(245,197,24,0.15); color: var(--gold); }
+     .fi-green { background: rgba(34,197,94,0.15);  color: var(--green); }
+ 
+-    /* ===================== BONUS BADGE ===================== */
+-    .bonus-badge {
+-      background: linear-gradient(135deg, rgba(245,197,24,0.15), rgba(230,168,23,0.08));
+-      border: 1px solid rgba(245,197,24,0.35);
+-      border-radius: 14px;
+-      padding: 1rem 1.5rem;
+-      margin: 1.5rem 0;
+-      position: relative;
+-      overflow: hidden;
+-    }
+-    .bonus-badge::before {
+-      content: '';
+-      position: absolute;
+-      top: -50%;
+-      left: -50%;
+-      width: 200%;
+-      height: 200%;
+-      background: conic-gradient(
+-        transparent 0deg,
+-        rgba(245,197,24,0.08) 60deg,
+-        transparent 120deg
+-      );
+-      animation: spin-slow 6s linear infinite;
+-    }
+-    @keyframes spin-slow { to { transform: rotate(360deg); } }
+-    .bonus-badge-inner { position: relative; z-index: 1; }
+-    .bonus-title {
+-      font-size: 0.72rem;
+-      text-transform: uppercase;
+-      letter-spacing: 0.15em;
+-      color: var(--gold);
+-      margin-bottom: 0.3rem;
+-    }
+-    .bonus-amount {
+-      font-size: clamp(1.6rem, 4vw, 2.2rem);
+-      font-weight: 900;
+-      color: var(--white);
+-      line-height: 1;
+-    }
+-    .bonus-sub {
+-      font-size: 0.8rem;
+-      color: var(--text-dim);
+-      margin-top: 0.2rem;
+-    }
+-
+     /* ===================== AGE GATE ===================== */
+     .age-gate {
+       background: rgba(255,255,255,0.03);
+@@ -456,7 +411,7 @@
+ 
+     /* ===================== RESPONSIVE ===================== */
+     @media (max-width: 480px) {
+-      .stats-row { grid-template-columns: repeat(3,1fr); gap: 0.5rem; }
++      .stats-row { grid-template-columns: 1fr; gap: 0.5rem; }
+       .stat-item  { padding: 0.75rem 0.25rem; }
+       .hero-card  { border-radius: 18px; }
+       .features-list { gap: 0.55rem; }
+@@ -502,26 +457,12 @@
+ 
+     <!-- Stats -->
+     <div class="stats-row">
+-      <div class="stat-item">
+-        <div class="stat-number gold counting" data-target="20000" data-prefix="$" data-suffix="+" data-format="comma">$20K+</div>
+-        <div class="stat-label">Max Bonus</div>
+-      </div>
+-      
+       <div class="stat-item">
+         <div class="stat-number counting" data-target="50" data-suffix="+" data-format="number">50+</div>
+         <div class="stat-label">Reviews</div>
+       </div>
+     </div>
+ 
+-    <!-- Bonus badge -->
+-    <div class="bonus-badge">
+-      <div class="bonus-badge-inner">
+-        <div class="bonus-title">🎰 Top Exclusive Offer Today</div>
+-        <div class="bonus-amount">Up to $20,000 Welcome Bonus</div>
+-        <div class="bonus-sub">Available at our #1 rated platform · BCgame</div>
+-      </div>
+-    </div>
+-
+     <!-- Features -->
+     <div class="features-list">
+       <div class="feature-item">
+diff --git a/privacy/index.html b/privacy/index.html
+index bbfae16..4a0997a 100644
+--- a/privacy/index.html
++++ b/privacy/index.html
+@@ -9,7 +9,7 @@
+ <p class="intro">You can browse JackBetPot without creating an account here. This notice describes the website features and the services they contact.</p>
+ <h2>Hosting and match data</h2><p>GitHub Pages hosts the site and <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">logs visitor IP addresses for security</a>. The match board requests a results file from raw.githubusercontent.com. Team crest images can load from crests.football-data.org. Requests can disclose your IP address and technical browser information to those services.</p>
+ <p>The site’s scheduled job retrieves football data independently of individual visits. For provider practices see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a> and <a href="https://www.football-data.org/">football-data.org</a>.</p>
+-<h2>What stays in the browser</h2><p>Betting School saves completed lesson IDs in local storage on this browser until you reset progress in Betting School or clear site data. Quiz answers and calculator entries are processed locally.</p><p>On pages with a bottom banner, closing it sets <code>bottomBannerClosed</code> in session storage. This normally lasts until you close the tab. The football form calculator, 1X2 checker and time converter calculate locally. These tools do not send your entries to JackBetPot. Printing or saving a result makes a copy under your control.</p>
++<h2>What stays in the browser</h2><p>Betting School saves completed lesson IDs in local storage on this browser until you reset progress in Betting School or clear site data. Quiz answers and calculator entries are processed locally.</p><p>The football form calculator, 1X2 checker and time converter calculate locally. These tools do not send your entries to JackBetPot. Printing or saving a result makes a copy under your control.</p>
+ <h2>External sites and affiliate links</h2><p>Following a partner link may send a referral identifier to a tracking provider or operator. The destination may receive browser and network data, use cookies and associate a referral with later activity. Check its privacy notice before sharing personal information.</p>
+ <h2>Email and privacy requests</h2><p>Writing to <a href="mailto:jack.bet.pot.demko@gmail.com">jack.bet.pot.demko@gmail.com</a> shares your address and whatever you include in your message so that your request can be handled. Do not send passwords, account documents or banking information. Use the same address for questions about access, correction or deletion of personal data. Depending on your location, you may have additional rights or be able to contact a data protection authority.</p></main><footer class="jb84-foot"><div class="jb84-inner"><div class="jb84-brand"><a href="/"><img src="/images/crest.webp" width="38" height="46" alt="">JackBetPot</a><a href="#jb84-top" data-up>Back to top ↑</a></div>
+ <div class="jb84-cols"><div><strong>Explore</strong><a href="/sportsbooks">Sportsbooks</a><a href="/casinos">Casinos</a><a href="/predictions">Predictions</a><a href="/football/">Football</a></div>
+diff --git a/service-worker.js b/service-worker.js
+index ae690a5..12c3685 100644
+--- a/service-worker.js
++++ b/service-worker.js
+@@ -1,4 +1,5 @@
+-const CACHE = 'jackbetpot-v2';
++const CACHE = 'jackbetpot-v3';
++self.addEventListener('activate', e => e.waitUntil(caches.delete('jackbetpot-v2')));
+ const ASSETS = ['/', '/predictions', '/css/styles.css', '/js/main.js', '/images/brand.webp'];
+ self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS))));
+ self.addEventListener('fetch', e => e.respondWith(caches.match(e.request).then(r => r || fetch(e.request))));
+\ No newline at end of file
+diff --git a/sportsbooks.html b/sportsbooks.html
+index 668c792..2a039f0 100644
+--- a/sportsbooks.html
++++ b/sportsbooks.html
+@@ -155,10 +155,7 @@
+ <section id="operators" data-view><div class="head"><h2>All sportsbooks</h2><span class="tally" aria-live="polite"></span></div>
+ <label class="lookup" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg><input type="search" aria-label="Search sportsbooks" placeholder="Search sportsbooks" autocomplete="off"></label>
+ <p id="no-match" hidden>No matches. Check the spelling or <button type="button">clear search</button>.</p>
+-<details class="op bcgame-frozen"><summary><img src="./images/BC-Game-Logo.webp" alt="" loading="lazy"><span class="name">BCgame<small>Rating 9.9/10</small></span><span class="amount">Up To $20,000.00<small>Exclusive Rewards</small></span></summary>
+-<div class="terms"><p><b>BCgame · 9.9/10</b><br>Exclusive Rewards · New customer offer • Sign up bonus<br>Best in-play betting</p><a target="_blank" rel="sponsored" href="https://partnerbcgame.com/vqvzsldql" class="partner-button" onclick="trackClick('bcgame')">
+-              Bet Now
+-            </a><a target="_blank" rel="sponsored" href="https://partnerbcgame.com/vqvzsldql" class="read-more">Read full review →</a></div></details>
++
+ <details class="op"><summary><img src="./images/ozoon.png" alt="" loading="lazy"><span class="name">Ozoon<small>Rating 9.5/10</small></span><span class="amount">up to $C3,500 + 400 FS<small>Welcome Bonus</small></span></summary>
+ <div class="terms"><p><b>Ozoon · 9.5/10</b><br>Welcome Bonus · First bet terms apply<br>Trusted global brand</p><a rel="sponsored" href="https://go.clicksme.org/click?pid=4525&amp;offer_id=343&amp;l=1786092174" class="partner-button" onclick="trackClick('ozoon')">
+               BET now
+@@ -948,28 +945,9 @@
+             /></div><div class="jb84-end"><b>18+</b><span>Adults only. Gambling involves risk. No result is guaranteed.</span><span>© 2026 JackBetPot</span></div></div></footer>
+ 
+     <!-- Back to Top Button -->
+-    
+ 
+-    <!-- Bottom Banner -->
+-    <div class="bottom-banner bcgame-frozen" id="bottomBanner">
+-      
+-      <div class="bottom-banner-content">
+-        <div class="banner-casino-logo">
+-          <img src="./images/BC-Game-Logo.webp" alt="BCGame casino logo" />
+-      </div>
+-        <div class="banner-info">
+-          <h4>Sign Up & Get
+-                  UP TO </h4>
+-          <p>$20,000.00</p>
+-        </div>
+-        <a rel="sponsored" href="https://partnerbcgame.com/vqvzsldql" class="banner-cta-btn">Unlock</a>
+-        <button class="banner-close" id="closeBanner" aria-label="Close banner">
+-          <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+-            <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+-          </svg>
+-        </button>
+-      </div>
+-    </div>
++
++
+ 
+     <script src="js/main.js"></script>
+   </body>
