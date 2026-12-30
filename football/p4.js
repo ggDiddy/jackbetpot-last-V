@@ -74,7 +74,9 @@
     const area=ui('rows');area.replaceChildren();
     rows.forEach((r,i)=>{
       const m=lookup(r),n=i+1,row=make('div','','jb4-row'),s=scoreOf(r);
-      row.append(make('strong',n+'. '+(r.id?name(r):r.label||'Choose a fixture')));
+      const title=make('strong',n+'. '+(r.id?name(r):r.label||'Choose a fixture'));
+      if(m&&window.jp6Pair)window.jp6Pair(title,m.teams,m.crests,n+'. ');
+      row.append(title);
       if(r.id)row.append(make('p',r.league+' · '+time(r.start)));
       if(!m&&r.id)row.append(make('p',feed.has(r.id)?'Fixture changed. Check the date and teams before linking again.':'Outside available data. Check manually.'));
       if(!m&&!r.id&&r.label)row.append(make('p','No unique match. Check team order, duplicate rows and data coverage.'));

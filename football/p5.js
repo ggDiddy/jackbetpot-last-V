@@ -30,7 +30,9 @@
     }
     const detail=el('details','');
     detail.append(el('summary','Probabilities & time saved'),el('p',line),el('p','P1 forecast saved '+date(r.at)+(k?'. This view is derived from the saved model.':'.')));
-    node.append(header,el('h3',r.name),el('div','Kick-off · '+date(r.t),'when94'),pair,detail);
+    const heading=el('h3',r.name);
+    window.jp6Pair?.(heading,r.teams,r.crests);
+    node.append(header,heading,el('div','Kick-off · '+date(r.t),'when94'),pair,detail);
     return node;
   }
   const tabs=[...id('controls').querySelectorAll('button')];

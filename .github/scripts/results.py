@@ -2,6 +2,7 @@
 from datetime import timedelta
 from html import escape as esc
 from pathlib import Path
+import p6
 import json
 from predictions import date, stamp, int_string
 
@@ -41,7 +42,7 @@ def record(row,now):
     tip=m['tip']
     pick=tip['pick']
     name=esc(m['teams'][int(pick)-1])
-    teams=esc(' v '.join(m['teams']))
+    teams=' v '.join(p6.clubs(m))
     league=esc(m['league'])
     points=' vs '.join(map(int_string,tip['points']))
     status={'hit':'Correct','miss':'Missed','pending':'Pending'}[state]
@@ -96,6 +97,13 @@ def refresh():
         raise ValueError('Invalid results markers')
     content=report(json.loads(Path('football/feed.json').read_text(encoding='utf-8')))
     updated=old.split(START)[0]+START+'\n'+content+'\n'+END+old.split(END)[1]
+    try:
+        from p5 import enhance
+        updated=enhance(updated,json.loads(Path('football/feed.json').read_text(encoding='utf-8')))
+    except Exception as exc:
+        print('::warning::P1 results unavailable: '+type(exc).__name__)
+        updated=updated.replace(START,START+'\n<p>P1 record temporarily unavailable. The figures below use the five-match form rule only.</p>',1)
+    updated=p6.assets(updated)
     if updated!=old:
         page.write_text(updated,encoding='utf-8')
 

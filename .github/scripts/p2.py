@@ -1,5 +1,6 @@
 """Static presentation only. P1 and form picks have separate records."""
 from pathlib import Path
+import p6
 from html import escape as esc
 from datetime import datetime, timedelta, timezone
 import json, math
@@ -37,7 +38,7 @@ def card(m,r,t):
     pct=percentages(p)
     title=[names[0]+' win','Draw',names[1]+' win'][pick]
     stats=m['stats']
-    clubs=''.join(f'<div><small>{side}</small><strong>{name}</strong>{form(s)}</div>' for side,name,s in zip(('Home','Away'),names,stats))
+    clubs=''.join(f'<div><small>{side}</small><strong>{name}</strong>{form(s)}</div>' for side,name,s in zip(('Home','Away'),p6.clubs(m),stats))
     bars=''.join(f'<div class="pf-cell{" pf-top" if i==pick else ""}"><span>{label}</span><b>{pct[i]}</b><i style="width:{pct[i]}"></i></div>' for i,label in enumerate(('1 · Home','X · Draw','2 · Away')))
     rows=''
     for label,values in [('Model goals', [f'{x:.2f}' for x in r['goals']]),('Season games used',r['sample']),('Form points',[s['points'] for s in stats]),('Goals scored',[s['gf'] for s in stats]),('Goals conceded',[s['ga'] for s in stats])]:
@@ -119,8 +120,8 @@ def render(feed,ledger):
 <div><b>0.2204</b><span>X2</span><b>0.2466</b></div>
 <div><b>0.1877</b><span>12</span><b>0.1898</b></div></div>
 <p>1X and X2 had lower errors in both seasons. Over 2.5 had lower error only in 2024/25. For the 12 outcome the model always favoured a decisive result, so the high frequency of non-draws alone is no evidence of skill.</p>
-<p>The fixtures and results below use the separate five-match form rule. The <a href="/football-prediction-results/">form record</a> does not measure P1. Neither method guarantees a result.</p></details>
-<p class="pf-links"><a href="/weekly-jackpot-predictions/">Weekly fixtures</a> · <a href="/kenya">Kenya checker</a> · <a href="/nigeria/">Lagos planner</a></p></section>'''
+<p>The fixtures and results below use the separate five-match form rule. The <a href="/football-prediction-results/#form">form record</a> does not measure P1. Neither method guarantees a result.</p></details>
+<p class="pf-links"><a href="/football-prediction-results/#p1">P1 results &amp; accuracy</a> · <a href="/weekly-jackpot-predictions/">Weekly fixtures</a> · <a href="/kenya">Kenya checker</a> · <a href="/nigeria/">Lagos planner</a></p></section>'''
 
 def enhance(page,feed):
     path=Path('.github/p1-record.json')

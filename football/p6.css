@@ -1,0 +1,10 @@
+body .jp6{display:inline-grid;vertical-align:middle;position:relative;width:23px;height:23px;flex:none;place-items:center;margin:0 .32em 0 0;padding:0;background:#edf4fc;color:#184978;border-radius:50%;overflow:hidden;isolation:isolate}
+body .jp6 i{font:800 10px/1 JBManrope,Arial,sans-serif;letter-spacing:0}
+body .jp6 img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:white;visibility:hidden}
+body .jp6 img.ready{visibility:visible}
+#pf .pf-teams{grid-template-columns:repeat(2,minmax(0,1fr))}
+#pf .pf-teams strong{display:flex;align-items:center;min-width:0;max-width:100%;overflow-wrap:anywhere;gap:7px}
+#pf .pf-teams .jp6{width:clamp(26px,4vw,36px);height:clamp(26px,4vw,36px);margin:0}
+#pf .pf-teams>div+div strong{flex-direction:row-reverse}
+#snapshot91 .jp6{width:20px;height:20px}
+@media(max-width:480px){#pf .pf-teams{gap:8px}#pf .pf-teams strong{gap:4px;font-size:15px}}

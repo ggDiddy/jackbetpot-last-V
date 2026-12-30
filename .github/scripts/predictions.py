@@ -3,6 +3,7 @@ from datetime import datetime, timedelta, timezone
 from html import escape
 import json
 from pathlib import Path
+import p6
 
 EAT = timezone(timedelta(hours=3))
 START = '<!-- schedule:start -->'
@@ -19,7 +20,7 @@ def stamp(dt):
 
 def fixture(m, finished):
     kickoff = date(m['start'])
-    home, away = map(escape, m['teams'])
+    home, away = p6.clubs(m)
     score = ' v ' if not finished else ' ' + '–'.join(map(int_string, m['score'])) + ' '
     lines = [f'<li><small>{escape(m["league"])} · {kickoff:%H:%M} EAT</small>',
              f'<strong>{home}{score}{away}</strong>']
@@ -82,6 +83,7 @@ def refresh():
         updated=enhance(updated,json.loads(Path('football/feed.json').read_text(encoding='utf-8')))
     except Exception as exc:
         print('::warning::P2 panel unavailable: '+type(exc).__name__)
+    updated=p6.assets(updated)
     if updated!=old:
         page.write_text(updated,encoding='utf-8')
 

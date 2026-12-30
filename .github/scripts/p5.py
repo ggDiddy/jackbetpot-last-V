@@ -1,5 +1,6 @@
 """Public audit of frozen P1 forecasts, separate from the form record."""
 from pathlib import Path
+import p6
 from datetime import timedelta
 from html import escape
 import json
@@ -27,7 +28,7 @@ def collect(doc,now):
             score=None
         void=bool(r.get('void'))
         rows.append(dict(id=key,l=NAMES.get(code,code),t=t.isoformat(),at=at.isoformat(),
-                         name=' v '.join(r['teams']),p=p,pick=r['pick'],s=None if void else score,
+                         teams=r['teams'],crests=[f'https://crests.football-data.org/{i}.png' if type(i)==int else None for i in (home,away)],name=' v '.join(r['teams']),p=p,pick=r['pick'],s=None if void else score,
                          v=void,extra=[extra[k] for k in ('BTTS','Over 2.5','1X','X2','12')]))
     return sorted(rows,key=lambda x:x['t'],reverse=True)
 
@@ -50,7 +51,7 @@ def report(feed):
         state='Void' if r['v'] else 'Awaiting score'
         if r['s']:
             state='–'.join(map(str,r['s']))+(' · Correct' if result(r)==r['pick'] else ' · Missed')
-        history.append(f'<li>{escape(r["name"])} · {stamp(date(r["t"]))} · {r["pick"]} · {state}</li>')
+        history.append(f'<li>{' v '.join(p6.clubs(r))} · {stamp(date(r["t"]))} · {r["pick"]} · {state}</li>')
     return f'''<nav id="p5-nav" aria-label="Prediction method"><a href="#p1" aria-current="true">P1 model</a><a href="#form">Form rule</a></nav>
 <section id="p1" data-updated="{now.isoformat()}">
 <p class="fine">Updated {stamp(now)} · Nairobi time</p>
