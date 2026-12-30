@@ -77,6 +77,11 @@ def refresh():
         raise ValueError('Invalid schedule markers')
     content=schedule(json.loads(Path('football/feed.json').read_text(encoding='utf-8')))
     updated=old.split(START)[0]+START+'\n'+content+'\n'+END+old.split(END)[1]
+    try:
+        from p2 import enhance
+        updated=enhance(updated,json.loads(Path('football/feed.json').read_text(encoding='utf-8')))
+    except Exception as exc:
+        print('::warning::P2 panel unavailable: '+type(exc).__name__)
     if updated!=old:
         page.write_text(updated,encoding='utf-8')
 

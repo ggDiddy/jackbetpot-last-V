@@ -1,0 +1,42 @@
+main:has(#pf) .guide{background:radial-gradient(ellipse at 86% 100%,#114e83,transparent 58%),linear-gradient(112deg,#0e203a,#093562);padding-bottom:14px}
+main:has(#pf) .guide p{margin:8px auto}
+main:has(#pf) .guide h1{font-size:clamp(28px,4vw,43px);line-height:1.13}
+#pf{scroll-margin-top:135px;width:min(92%,760px);margin:24px auto;color:#112e4b;font:15px/1.5 JBInter,Arial,sans-serif;overflow-wrap:anywhere}
+#pf *{box-sizing:border-box}
+#pf [hidden]{display:none!important}
+#pf .pf-heading,#pf .pf-meta,#pf .pf-lead,#pf summary,#pf .pf-filters{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+#pf h2{color:#102d4b;font:700 clamp(21px,4vw,28px)/1.2 JBManrope,Arial,sans-serif;letter-spacing:-.03em;margin:0}
+#pf .pf-heading span{background:#e8f2fe;color:#155391;padding:5px 9px;border-radius:20px;font:bold 12px/1.4 JBManrope,Arial,sans-serif}
+#pf p,#pf-note{font:14px/1.55 JBInter,Arial,sans-serif;margin:8px 0;color:#465c74}
+#pf a{color:#145793;text-decoration:underline;text-underline-offset:3px}
+#pf .pf-tabs,#pf .pf-bars,#pf .pf-stats>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+#pf .pf-tabs{padding:4px;background:#edf3fa;border-radius:12px;margin:15px 0 10px}
+#pf button,#pf select{cursor:pointer;background:transparent;color:#194870;font:700 14px/1.4 JBManrope,Arial,sans-serif;min-height:44px;border:0;border-radius:9px}
+#pf button[aria-pressed=true],#pf-more{background:#115494;color:white}
+#pf select{flex:1;min-width:0;border:1px solid #cad9e8;padding:8px;background:white;text-overflow:ellipsis}
+#pf .pf-match{border:1px solid #d5e0eb;border-radius:18px;padding:clamp(13px,3vw,22px);margin:14px 0;background:white;box-shadow:0 4px 16px #0e345009}
+#pf .pf-meta,#pf small{font-size:13px;color:#455f7c}
+#pf small{text-transform:uppercase;letter-spacing:.1em;font-size:11px}
+#pf .pf-meta time{font-weight:bold;color:#125492}
+#pf .pf-teams{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:15px 0}
+#pf .pf-teams>div{display:flex;flex-direction:column;align-items:flex-start}
+#pf .pf-teams>div+div{align-items:flex-end;text-align:right}
+#pf .pf-teams strong{font:700 clamp(16px,3vw,22px)/1.28 JBManrope,Arial,sans-serif;letter-spacing:-.02em;margin:3px 0 10px;flex:1}
+#pf .pf-form{display:flex;gap:3px}
+#pf .pf-form b{font:700 12px/22px Arial;width:22px;border-radius:5px;text-align:center}
+.pf-W{background:#d9f4e8;color:#085f45}.pf-D{background:#fff0ce;color:#7a4c02}.pf-L{background:#fce2e5;color:#912b40}
+#pf .pf-cell{position:relative;background:#f1f5fa;border-radius:9px;text-align:center;padding:10px 0;overflow:hidden;font-size:13px}
+#pf .pf-cell b{display:block;font:700 19px/1.45 JBManrope,Arial,sans-serif}
+#pf .pf-cell i{position:absolute;height:4px;background:#7392b1;left:0;bottom:0}
+#pf .pf-top{background:#e4f0ff;color:#0c4e90}
+#pf .pf-top i{background:#1166b3}
+#pf .pf-lead{font-size:14px;padding:13px 0;color:#475f78}
+#pf .pf-lead strong{color:#104c84}
+#pf details{border-top:1px solid #dbe5ed;scroll-margin-top:145px}
+#pf summary{color:#13548b;cursor:pointer;font:700 15px/1.35 JBManrope,Arial,sans-serif;list-style:none;padding:12px 0 2px;min-height:44px}
+#pf summary:after{content:'+';font-size:20px}
+#pf details[open] summary:after{content:'−'}
+#pf .pf-stats>div{grid-template-columns:1fr 2fr 1fr;border-bottom:1px solid #e1eaf2;padding:8px 0;text-align:center;font-size:14px}
+#pf #pf-more{width:100%;background:#125492;color:white;margin-bottom:12px}
+#pf .pf-links{text-align:center;margin:15px 0}
+@media(max-width:520px){#pf button,#pf select{font-size:13px}#pf .pf-meta{font-size:12px}#pf .pf-heading span{font-size:11px}#pf .pf-tabs{gap:2px}main:has(#pf) .guide p:not(.kicker){font-size:14px}#pf .pf-form b{width:20px;font-size:11px}#pf .pf-cell b{font-size:17px}}
