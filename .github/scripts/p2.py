@@ -46,7 +46,7 @@ def card(m,r,t):
     reason=(f'The model gives {names[int(r["goals"][1]>r["goals"][0])]} a scoring advantage of {diff:.2f} goals.' if diff>=.01 else 'The teams have almost identical scoring estimates.')
     gap=sorted(p)[-1]-sorted(p)[-2]
     note='The two leading outcomes are less than five percentage points apart.' if gap<.05 else f'The other two outcomes together account for {(1-max(p))*100:.1f}%.'
-    return f'''<article class="pf-match" data-start="{t.isoformat()}" data-league="{esc(m['league'])}">
+    return f'''<article class="pf-match" data-match="{int(m['id'])}" data-start="{t.isoformat()}" data-league="{esc(m['league'])}">
 <div class="pf-meta"><span>{esc(m['league'])}</span>{stamp(t)}</div>
 <div class="pf-teams">{clubs}</div>
 <div class="pf-bars">{bars}</div>
@@ -77,6 +77,27 @@ def render(feed,ledger):
         cards.append(card(m,r,t))
     body='\n'.join(cards)
     return f'''<section id="pf" data-updated="{now.isoformat()}">
+<details id="jackpot-builder">
+<summary>Jackpot Builder <span>13 · 15 · 17 matches</span></summary>
+<p>Paste your own fixture list, check the team order and mark your 1X2 picks. Only fixtures in our feed can be matched. This is not an official operator card.</p>
+<noscript>Enable JavaScript to build a card, or <a href="/kenya-jackpot-predictions/#sheet">print a blank sheet</a>.</noscript>
+<div id="jb4-ui" hidden>
+<div class="jb4-pair"><label>Card size<select id="jb4-size"><option>13</option><option>15</option><option>17</option></select></label>
+<label>Kick-off time<select id="jb4-zone"><option value="3">Nairobi · EAT</option><option value="1">Lagos · WAT</option><option value="0">UTC</option></select></label></div>
+<details id="jb4-entry" open><summary>Paste a list</summary>
+<label for="jb4-input">One fixture per line, home team first</label>
+<textarea id="jb4-input" maxlength="4000" rows="4" placeholder="1. Fulham vs Arsenal&#10;2. Chelsea - Brentford"></textarea>
+<p>Use v, vs, a spaced dash or a tab between teams. Use a single dash for a missing fixture. Numbered rows stay in their original positions. Leave out odds, stakes and personal information.</p>
+<div class="jb4-actions"><button id="jb4-import" type="button">Match fixtures</button><button type="button" id="jb4-example">Try sample</button></div></details>
+<p id="jb4-error" role="alert"></p>
+<p id="jb4-feed" role="status">Loading fixtures…</p>
+<div class="jb4-actions"><button type="button" id="jb4-refresh">Refresh scores</button><button type="button" id="jb4-clear">Clear card</button></div>
+<p>1 = home win · X = draw · 2 = away win. Your choices are separate from P1. Only completed scores count. A pick entered after kick-off is a personal note, not a verified forecast.</p>
+<p id="jb4-store">One card is saved automatically in this browser on this device.</p>
+<div id="jb4-count" role="status"></div>
+<div id="jb4-rows"></div>
+<p>Scores may be delayed. No operator settlement is inferred. If a fixture leaves our feed before you check, its result may be unavailable.</p>
+</div></details>
 <div class="pf-heading"><h2>1X2 forecasts</h2><span>P1 · Experimental</span></div>
 <p class="pf-date">Updated {stamp(now)} · <a href="#pf-method">Method</a></p>
 <div class="pf-controls" hidden>
@@ -110,6 +131,8 @@ def enhance(page,feed):
         page=page.replace('</head>','<link id="pf-assets" rel="stylesheet" href="/football/p2.css"><script defer src="/football/p2.js"></script></head>',1)
     if 'id="pm-assets"' not in page:
         page=page.replace('</head>','<link id="pm-assets" rel="stylesheet" href="/football/p3.css"><script defer src="/football/p3.js"></script></head>',1)
+    if 'id="jb4-assets"' not in page:
+        page=page.replace('</head>','<link id="jb4-assets" rel="stylesheet" href="/football/p4.css"><script defer src="/football/p4.js"></script></head>',1)
     nav='<nav class="jb-links" aria-label="Football guides">'
     if nav in page.split('<!-- schedule:start -->')[0]:
         left,tail=page.split(nav,1)

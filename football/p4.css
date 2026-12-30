@@ -1,0 +1,25 @@
+#pf #jackpot-builder{border:1px solid #d2e2f2;background:#f2f7fd;border-radius:14px;padding:0 14px;margin:0 0 19px}
+#pf #jackpot-builder>summary{padding:13px 0;font-size:16px;justify-content:flex-start}
+#pf #jackpot-builder>summary span{font-size:12px;color:#425975}
+#pf #jackpot-builder>summary:after{margin-left:auto}
+#pf #jb4-ui{padding-bottom:10px}
+#pf #jb4-ui .jb4-pair,#pf .jb4-actions{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+#pf #jb4-ui label{font:700 14px/1.5 JBManrope,Arial,sans-serif;display:block;flex:1 1 125px;min-width:0}
+#pf #jb4-ui select,#pf #jb4-ui textarea{display:block;width:100%;margin:5px 0;border:1px solid #bdd0e2;border-radius:9px;color:#153a61;background:white;font:16px/1.45 JBInter,Arial,sans-serif;padding:9px}
+#pf #jb4-ui textarea{resize:vertical}
+#pf #jb4-ui button{background:#e2eefc;color:#10457e;padding:9px 13px;font-size:14px}
+#pf #jb4-ui button:disabled{opacity:.5;cursor:default}
+#pf #jb4-ui #jb4-import,#pf #jb4-ui button[aria-pressed=true]{color:white;background:#125492}
+#pf #jb4-ui #jb4-error{color:#932a39;font-weight:bold}
+#pf #jb4-count{background:#11365e;color:white;font:700 14px/1.6 JBManrope,Arial,sans-serif;padding:12px;border-radius:10px;margin:12px 0}
+#pf .jb4-row{border:1px solid #dae4ed;border-radius:12px;padding:13px;background:white;margin:10px 0}
+#pf .jb4-row>strong{font:700 16px/1.4 JBManrope,Arial,sans-serif;display:block}
+#pf .jb4-row .jb4-picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:9px 0}
+#pf #jb4-ui .jb4-picks button{padding:6px 0}
+#pf .jb4-row p{font-size:13px}
+#pf .jb4-row .jb4-model{color:#104f87;background:#eef5fd;padding:8px;border-radius:7px}
+#pf .jb4-row .jb4-hit{color:#12654c;font-weight:bold}
+#pf .jb4-row .jb4-miss{color:#a03939;font-weight:bold}
+#pf .jb4-row summary{font-size:14px}
+@media(max-width:400px){#pf #jackpot-builder{padding:0 9px}#pf #jackpot-builder>summary{font-size:14px}#pf #jackpot-builder>summary span{font-size:11px}#pf .jb4-row{padding:10px}#pf #jb4-ui button{font-size:13px;padding:7px 9px}}
+#pf #jackpot-builder details:not([open])>summary:after{content:'+'}
