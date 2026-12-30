@@ -1,0 +1,186 @@
+diff --git a/betting-school.html b/betting-school.html
+index dd3f02f..4f2bf2c 100644
+--- a/betting-school.html
++++ b/betting-school.html
+@@ -7,4 +7,9 @@
+ <link rel="stylesheet" href="/css/styles.css"><link rel="stylesheet" href="/css/jbp8.css">
+-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://jackbetpot.com/betting-school", "name": "Betting School: Odds, Football Markets and Risk", "description": "Learn to read odds and results with 18 free lessons, worked examples, short quizzes and calculators. Study at your own pace.", "inLanguage": "en"}</script><link rel="stylesheet" href="/css/layout84.css"><script defer src="/js/layout84.js"></script></head>
+-<body class="j8"><div id="jb84-top"></div><div class="jb84-head" role="banner"><div class="jb84-row"><a href="/" aria-label="JackBetPot home"><img width="154" height="56" src="/images/brand.webp" alt="JackBetPot"></a><button type="button" aria-expanded="false" aria-controls="jb84-menu"><span aria-hidden="true"></span>Menu</button><nav id="jb84-menu" aria-label="Main navigation"><a href="/">Home</a><a href="/sportsbooks">Sportsbooks</a><a href="/casinos">Casinos</a><a href="/predictions">Predictions</a><a href="/football/">Football</a><a href="/betting-school">Betting School</a><a href="/faq">FAQ</a></nav></div><nav class="jb-shortcuts" aria-label="Quick navigation"><div><a id="jb-return" href="/">Back</a><a href="/">Home</a><a href="/predictions">Predictions</a><a href="/football/">Football</a><a href="/betting-school">School</a></div></nav></div><main><header class="cover "><div class="wrap"><div class="tag">18 lessons · 3 levels</div><h1>Betting School</h1><p>Understand odds, read football markets and recognise risk. Practise with examples, no money required.</p></div></header><div class="wrap narrow"><div class="highlight" id="tracker" hidden><div class="qnav"><b id="count"></b><button id="clear" hidden>Reset progress</button></div><progress max="18" value="0"></progress><a id="resume" class="action"></a><p class="fine" id="storage">Score 3/3 to finish a lesson. Progress stays in this browser.</p></div><div class="switch" hidden data-switch role="group" aria-label="Choose a section"><button type="button" aria-controls="beginner">Beginner</button><button type="button" aria-controls="intermediate">Intermediate</button><button type="button" aria-controls="advanced">Advanced</button></div><section id="beginner"><div class="head"><h2>Beginner lessons</h2></div><a class="unit" href="/learn/understanding-odds/" data-lesson="understanding-odds"><span class="num">01</span><span><strong>Understanding odds</strong><small>Separate the total return from the profit.</small></span></a><a class="unit" href="/learn/reading-1x2/" data-lesson="reading-1x2"><span class="num">02</span><span><strong>Reading a 1X2 market</strong><small>Identify the home win, draw and away win.</small></span></a><a class="unit" href="/learn/recognising-risk/" data-lesson="recognising-risk"><span class="num">03</span><span><strong>Recognising risk</strong><small>Notice chasing and know when to stop.</small></span></a><a class="unit" href="/learn/bookmaker-margin/" data-lesson="bookmaker-margin"><span class="num">04</span><span><strong>Why prices include a margin</strong><small>Check whether the percentages add up.</small></span></a><a class="unit" href="/learn/bet-types/" data-lesson="bet-types"><span class="num">05</span><span><strong>Singles, doubles and system bets</strong><small>See which selections depend on each other.</small></span></a><a class="unit" href="/learn/settlement-terms/" data-lesson="settlement-terms"><span class="num">06</span><span><strong>Settlement terms explained</strong><small>Read a slip marked won, lost, void or push.</small></span></a></section><section id="intermediate"><div class="head"><h2>Intermediate lessons</h2></div><a class="unit" href="/learn/budget-limits/" data-lesson="budget-limits"><span class="num">07</span><span><strong>Budget and time limits</strong><small>Account for losses across sessions.</small></span></a><a class="unit" href="/learn/implied-probability/" data-lesson="implied-probability"><span class="num">08</span><span><strong>Implied probability</strong><small>Translate a decimal price into a break-even rate.</small></span></a><a class="unit" href="/learn/asian-handicap/" data-lesson="asian-handicap"><span class="num">09</span><span><strong>Asian handicap lines</strong><small>Split a quarter line into two equal parts.</small></span></a><a class="unit" href="/learn/accumulators/" data-lesson="accumulators"><span class="num">10</span><span><strong>Accumulator probability</strong><small>Understand how dependence changes a calculation.</small></span></a><a class="unit" href="/learn/football-statistics/" data-lesson="football-statistics"><span class="num">11</span><span><strong>Reading football form</strong><small>Compare results with the context behind them.</small></span></a><a class="unit" href="/learn/common-mistakes/" data-lesson="common-mistakes"><span class="num">12</span><span><strong>Spotting selective records</strong><small>Find missing results and misleading averages.</small></span></a></section><section id="advanced"><div class="head"><h2>Advanced lessons</h2></div><a class="unit" href="/learn/expected-value/" data-lesson="expected-value"><span class="num">13</span><span><strong>Expected value</strong><small>Test how an estimate changes the average result.</small></span></a><a class="unit" href="/learn/normalising-prices/" data-lesson="normalising-prices"><span class="num">14</span><span><strong>Removing overround</strong><small>Rescale prices and examine the assumption.</small></span></a><a class="unit" href="/learn/variance/" data-lesson="variance"><span class="num">15</span><span><strong>Variance and losing streaks</strong><small>Compare paths with the same average.</small></span></a><a class="unit" href="/learn/closing-line-value/" data-lesson="closing-line-value"><span class="num">16</span><span><strong>Closing line value</strong><small>Compare two prices for the same selection.</small></span></a><a class="unit" href="/learn/model-validation/" data-lesson="model-validation"><span class="num">17</span><span><strong>Testing a forecast model</strong><small>Check calibration on unseen matches.</small></span></a><a class="unit" href="/learn/market-risk/" data-lesson="market-risk"><span class="num">18</span><span><strong>Correlated market risk</strong><small>Identify several positions exposed to one event.</small></span></a></section><div class="head"><h2>Practice tools</h2></div><div class="tools"><a class="mini" href="/betting-glossary/#odds"><span class="glyph">1/X</span><b>Odds</b><span class="fine">Convert formats and probability</span></a><a class="mini" href="/football/form-calculator/"><span class="glyph">WDL</span><b>Form</b><span class="fine">Check up to 20 results</span></a><a class="mini" href="/casino-bonus-rules/#wagering"><span class="glyph">%</span><b>Wagering</b><span class="fine">Calculate qualifying turnover</span></a></div><div class="head"><h2>Further reading</h2></div><div class="links8"><a href="/no-deposit-casinos/">No deposit casinos →</a><a href="/casino-bonus-rules/">Casino bonus rules →</a><a href="/crypto-casinos/">Crypto casinos →</a><a href="/casino-registration-guide/">Casino registration guide →</a><a href="/betting-glossary/">Betting glossary →</a></div><div class="paper"><h2>Need support?</h2><p>If gambling is causing stress, stop and reach out. See our <a href="/responsible-gambling/">support guide</a> for help options. Availability varies by country.</p><div class="links8"><a href="https://www.gamcare.org.uk">GamCare</a><a href="https://www.begambleaware.org">BeGambleAware</a><a href="https://www.gamblersanonymous.org">Gamblers Anonymous</a><a href="https://www.gamstop.co.uk">GAMSTOP</a></div></div></div></main><footer class="jb84-foot"><div class="jb84-inner"><div class="jb84-brand"><a href="/"><img src="/images/crest.webp" width="38" height="46" alt="">JackBetPot</a><a href="#jb84-top" data-up>Back to top ↑</a></div>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://jackbetpot.com/betting-school", "name": "Betting School: Odds, Football Markets and Risk", "description": "Learn to read odds and results with 18 free lessons, worked examples, short quizzes and calculators. Study at your own pace.", "inLanguage": "en"}</script><link rel="stylesheet" href="/css/layout84.css"><script defer src="/js/layout84.js"></script><link rel="stylesheet" href="/football/tools96.css"><script defer src="/football/tools96.js"></script></head>
++<body class="j8"><div id="jb84-top"></div><div class="jb84-head" role="banner"><div class="jb84-row"><a href="/" aria-label="JackBetPot home"><img width="154" height="56" src="/images/brand.webp" alt="JackBetPot"></a><button type="button" aria-expanded="false" aria-controls="jb84-menu"><span aria-hidden="true"></span>Menu</button><nav id="jb84-menu" aria-label="Main navigation"><a href="/">Home</a><a href="/sportsbooks">Sportsbooks</a><a href="/casinos">Casinos</a><a href="/predictions">Predictions</a><a href="/football/">Football</a><a href="/betting-school">Betting School</a><a href="/faq">FAQ</a></nav></div><nav class="jb-shortcuts" aria-label="Quick navigation"><div><a id="jb-return" href="/">Back</a><a href="/">Home</a><a href="/predictions">Predictions</a><a href="/football/">Football</a><a href="/betting-school">School</a></div></nav></div><main><header class="cover "><div class="wrap"><div class="tag">18 lessons · 3 levels</div><h1>Betting School</h1><p>Understand odds, read football markets and recognise risk. Practise with examples, no money required.</p></div></header><div class="wrap narrow"><section class="lab96" id="sample96"><h2>Which record tells you more?</h2>
++<p>Two fictional reports show 80% accuracy. A got 4 of 5 picks right. B got 40 of 50 right. Both use the same rules. Imagine the next pick misses for each. What changes?</p>
++<details><summary>Check the arithmetic</summary><p>A falls to 4/6, or 66.7%. B falls to 40/51, or 78.4%. One miss moves the smaller sample by 13.3 percentage points and the larger one by only 1.6. A larger sample makes this number less sensitive to a single result.</p></details>
++<details><summary>What if B skipped 150 other games?</summary><p>B covered 50 out of 200 games, or 25%. Its 80% applies only to those 50. To compare reports fairly, check the leagues, dates, selection rules and whether misses stayed visible. Neither percentage tells you the chance of a perfect card.</p></details>
++<p>Try it on the <a href="/football-prediction-results/">published record</a>. Count settled picks separately from pending ones. Then <a href="/predictions#coverage96">measure card coverage</a>.</p></section>
++<div class="highlight" id="tracker" hidden><div class="qnav"><b id="count"></b><button id="clear" hidden>Reset progress</button></div><progress max="18" value="0"></progress><a id="resume" class="action"></a><p class="fine" id="storage">Score 3/3 to finish a lesson. Progress stays in this browser.</p></div><div class="switch" hidden data-switch role="group" aria-label="Choose a section"><button type="button" aria-controls="beginner">Beginner</button><button type="button" aria-controls="intermediate">Intermediate</button><button type="button" aria-controls="advanced">Advanced</button></div><section id="beginner"><div class="head"><h2>Beginner lessons</h2></div><a class="unit" href="/learn/understanding-odds/" data-lesson="understanding-odds"><span class="num">01</span><span><strong>Understanding odds</strong><small>Separate the total return from the profit.</small></span></a><a class="unit" href="/learn/reading-1x2/" data-lesson="reading-1x2"><span class="num">02</span><span><strong>Reading a 1X2 market</strong><small>Identify the home win, draw and away win.</small></span></a><a class="unit" href="/learn/recognising-risk/" data-lesson="recognising-risk"><span class="num">03</span><span><strong>Recognising risk</strong><small>Notice chasing and know when to stop.</small></span></a><a class="unit" href="/learn/bookmaker-margin/" data-lesson="bookmaker-margin"><span class="num">04</span><span><strong>Why prices include a margin</strong><small>Check whether the percentages add up.</small></span></a><a class="unit" href="/learn/bet-types/" data-lesson="bet-types"><span class="num">05</span><span><strong>Singles, doubles and system bets</strong><small>See which selections depend on each other.</small></span></a><a class="unit" href="/learn/settlement-terms/" data-lesson="settlement-terms"><span class="num">06</span><span><strong>Settlement terms explained</strong><small>Read a slip marked won, lost, void or push.</small></span></a></section><section id="intermediate"><div class="head"><h2>Intermediate lessons</h2></div><a class="unit" href="/learn/budget-limits/" data-lesson="budget-limits"><span class="num">07</span><span><strong>Budget and time limits</strong><small>Account for losses across sessions.</small></span></a><a class="unit" href="/learn/implied-probability/" data-lesson="implied-probability"><span class="num">08</span><span><strong>Implied probability</strong><small>Translate a decimal price into a break-even rate.</small></span></a><a class="unit" href="/learn/asian-handicap/" data-lesson="asian-handicap"><span class="num">09</span><span><strong>Asian handicap lines</strong><small>Split a quarter line into two equal parts.</small></span></a><a class="unit" href="/learn/accumulators/" data-lesson="accumulators"><span class="num">10</span><span><strong>Accumulator probability</strong><small>Understand how dependence changes a calculation.</small></span></a><a class="unit" href="/learn/football-statistics/" data-lesson="football-statistics"><span class="num">11</span><span><strong>Reading football form</strong><small>Compare results with the context behind them.</small></span></a><a class="unit" href="/learn/common-mistakes/" data-lesson="common-mistakes"><span class="num">12</span><span><strong>Spotting selective records</strong><small>Find missing results and misleading averages.</small></span></a></section><section id="advanced"><div class="head"><h2>Advanced lessons</h2></div><a class="unit" href="/learn/expected-value/" data-lesson="expected-value"><span class="num">13</span><span><strong>Expected value</strong><small>Test how an estimate changes the average result.</small></span></a><a class="unit" href="/learn/normalising-prices/" data-lesson="normalising-prices"><span class="num">14</span><span><strong>Removing overround</strong><small>Rescale prices and examine the assumption.</small></span></a><a class="unit" href="/learn/variance/" data-lesson="variance"><span class="num">15</span><span><strong>Variance and losing streaks</strong><small>Compare paths with the same average.</small></span></a><a class="unit" href="/learn/closing-line-value/" data-lesson="closing-line-value"><span class="num">16</span><span><strong>Closing line value</strong><small>Compare two prices for the same selection.</small></span></a><a class="unit" href="/learn/model-validation/" data-lesson="model-validation"><span class="num">17</span><span><strong>Testing a forecast model</strong><small>Check calibration on unseen matches.</small></span></a><a class="unit" href="/learn/market-risk/" data-lesson="market-risk"><span class="num">18</span><span><strong>Correlated market risk</strong><small>Identify several positions exposed to one event.</small></span></a></section><div class="head"><h2>Practice tools</h2></div><div class="tools"><a class="mini" href="/betting-glossary/#odds"><span class="glyph">1/X</span><b>Odds</b><span class="fine">Convert formats and probability</span></a><a class="mini" href="/football/form-calculator/"><span class="glyph">WDL</span><b>Form</b><span class="fine">Check up to 20 results</span></a><a class="mini" href="/casino-bonus-rules/#wagering"><span class="glyph">%</span><b>Wagering</b><span class="fine">Calculate qualifying turnover</span></a></div><div class="head"><h2>Further reading</h2></div><div class="links8"><a href="/no-deposit-casinos/">No deposit casinos →</a><a href="/casino-bonus-rules/">Casino bonus rules →</a><a href="/crypto-casinos/">Crypto casinos →</a><a href="/casino-registration-guide/">Casino registration guide →</a><a href="/betting-glossary/">Betting glossary →</a></div><div class="paper"><h2>Need support?</h2><p>If gambling is causing stress, stop and reach out. See our <a href="/responsible-gambling/">support guide</a> for help options. Availability varies by country.</p><div class="links8"><a href="https://www.gamcare.org.uk">GamCare</a><a href="https://www.begambleaware.org">BeGambleAware</a><a href="https://www.gamblersanonymous.org">Gamblers Anonymous</a><a href="https://www.gamstop.co.uk">GAMSTOP</a></div></div></div></main><footer class="jb84-foot"><div class="jb84-inner"><div class="jb84-brand"><a href="/"><img src="/images/crest.webp" width="38" height="46" alt="">JackBetPot</a><a href="#jb84-top" data-up>Back to top ↑</a></div>
+ <div class="jb84-cols"><div><strong>Explore</strong><a href="/sportsbooks">Sportsbooks</a><a href="/casinos">Casinos</a><a href="/predictions">Predictions</a><a href="/football/">Football</a></div>
+diff --git a/football/tools96.css b/football/tools96.css
+new file mode 100644
+index 0000000..a8946a2
+--- /dev/null
++++ b/football/tools96.css
+@@ -0,0 +1,17 @@
++main .lab96{box-sizing:border-box;background:#f2f7fd;border:1px solid #d4e3f2;border-radius:16px;margin:18px auto;padding:18px;color:#112e4b;font:15px/1.55 Manrope,Arial,sans-serif;scroll-margin-top:135px;overflow-wrap:anywhere}
++main .lab96.hub96{width:min(92%,760px)}
++main .lab96 h2,main .lab96 summary{font:800 19px/1.35 Manrope,Arial,sans-serif;color:#103861;margin:0;cursor:pointer}
++main .lab96 p{font-size:15px;line-height:1.55;margin:9px 0;color:#294660}
++main .lab96 a{color:#11538f;text-decoration:underline;font-weight:700}
++main .lab96 label{display:block;font-weight:700;font-size:14px}
++main .lab96 input,main .lab96 select{margin:5px 0 9px;width:100%;min-width:0;background:white;box-sizing:border-box;border:1px solid #adc6dc;border-radius:9px;padding:11px 9px;font:16px Arial;color:#12375c}
++main .lab96 button,main .ics96{background:#14528b;color:white;padding:11px 14px;border:0;border-radius:9px;cursor:pointer;font:700 14px/1.5 Manrope,Arial,sans-serif}
++main .lab96 button:disabled{opacity:.55}
++main .lab96 output{display:block;font-weight:700;color:#12477a;margin-top:8px}
++main .lab96 details{padding:10px 0;border-top:1px solid #cedfec;background:transparent}
++main .lab96 details summary{font-size:15px}
++main .card92 .alt96{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between;font:700 14px/1.5 Manrope,Arial,sans-serif;color:#174e83;margin-top:10px}
++main .ics96{background:#ebf4ff;color:#124577}
++main .card92{scroll-margin-top:145px}
++main .card92:focus{outline:3px solid #367acc}
++main .card92 .why96{font:14px/1.5 Manrope,Arial,sans-serif;padding:10px 0;color:#284868}
+diff --git a/football/tools96.js b/football/tools96.js
+new file mode 100644
+index 0000000..88acf55
+--- /dev/null
++++ b/football/tools96.js
+@@ -0,0 +1,77 @@
++(() => {
++  const id = key => document.getElementById(key+'96');
++  const el = (tag,text) => {const node=document.createElement(tag);node.textContent=text;return node;};
++  function reveal(){
++    if(location.hash==='#coverage96' && id('coverage')) id('coverage').open=true;
++  }
++  reveal();
++  window.addEventListener('hashchange',reveal);
++  if(id('calc')){
++    const form=id('calc'), total=id('total'),used=id('used');
++    const update=()=>{
++      used.max=total.value;
++      const n=used.valueAsNumber, m=Number(total.value);
++      id('out').textContent=used.validity.valid?
++        (100*n/m).toFixed(1)+'% covered · '+(m-n)+' without a pick':'Enter a whole number from 0 to '+m+'.';
++    };
++    form.hidden=false;form.oninput=update;form.onsubmit=e=>e.preventDefault();update();
++  }
++  if(id('swing')){
++    for(const card of document.querySelectorAll('#day92 .card92')){
++      const forms=[...card.querySelectorAll('.team92 .form92')].map(row=>row.textContent.replace(/\s/g,''));
++      if(forms.length!==2 || !forms.every(s=>/^[WDL]{5}$/.test(s)))continue;
++      const points=s=>[...s].reduce((n,r)=>n+({W:3,D:1,L:0})[r],0);
++      const [a,b]=forms.map(s=>points(s.slice(0,4))),[c,d]=forms.map(points);
++      const gap=(x,y)=>x===y?'level':(x>y?'home +':'away +')+Math.abs(x-y);
++      const details=el('details','');
++      const p=el('p','First four: '+a+' vs '+b+' ('+gap(a,b)+'). Latest: '+forms[0][4]+' vs '+forms[1][4]+'. All five: '+c+' vs '+d+' ('+gap(c,d)+'). Home first. This uses the displayed form, which may have changed since the pick was saved.');
++      p.className='why96';details.append(el('summary','Last result impact'),p);card.append(details);
++    }
++  }
++  if(!id('plan'))return;
++  const format=zone=>new Intl.DateTimeFormat('en-GB',{timeZone:zone,weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
++  const eat=format('Africa/Nairobi'),wat=format('Africa/Lagos'), games=[];
++  const stamp=d=>d.toISOString().replace(/[-:]/g,'').slice(0,15)+'Z';
++  function download(name,date){
++    const uid=[...new TextEncoder().encode(name)].reduce((h,b)=>Math.imul(h^b,16777619)>>>0,2166136261);
++    const summary=name.replace(/[\\,;]/g,c=>'\\'+c).replace(/[\r\n]/g,' ');
++    const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//JackBetPot//Football//EN','BEGIN:VEVENT',
++      'UID:'+stamp(date)+'-'+uid+'@jackbetpot.com','DTSTAMP:'+stamp(new Date()),'DTSTART:'+stamp(date),
++      'SUMMARY:'+summary,'END:VEVENT','END:VCALENDAR',''];
++    const content=lines.map(s=>s.replace(/(.{24})(?=.)/gu,'$1\r\n ')).join('\r\n');
++    const a=el('a','');a.href=URL.createObjectURL(new Blob([content],{type:'text/calendar;charset=utf-8'}));
++    a.download='kickoff-'+stamp(date)+'.ics';document.body.append(a);a.click();a.remove();
++    setTimeout(()=>URL.revokeObjectURL(a.href),30000);
++  }
++  for(const card of document.querySelectorAll('#week93 .week-card')){
++    const time=card.querySelector('.meta92 time'),teams=[...card.querySelectorAll('.team92 strong')];
++    if(!time || teams.length!==2)continue;
++    const date=new Date(time.dateTime);
++    if(!Number.isFinite(date.getTime()))continue;
++    const name=teams.map(t=>t.textContent.trim()).join(' v ');
++    const row=el('div',wat.format(date)+' WAT · Lagos');row.className='alt96';
++    if(card.querySelector('.meta92 span:last-child')?.textContent.trim()==='Scheduled' && date>Date.now()){
++      const button=el('button','Save .ics');button.className='ics96';
++      button.onclick=()=>{if(date>Date.now())download(name,date);else button.textContent='Kick-off passed';};
++      row.append(button);
++    }
++    card.append(row);
++    games.push({card,title:eat.format(date)+' · '+name,search:name+' '+time.parentNode.textContent});
++  }
++  if(!games.length)return;
++  const team=id('team'),pick=id('pick'),jump=id('jump');
++  const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
++  function filter(){
++    pick.replaceChildren();
++    games.forEach((g,i)=>{if(norm(g.search).includes(norm(team.value.trim())))pick.add(new Option(g.title,i));});
++    jump.disabled=pick.disabled=!pick.length;
++    if(!pick.length)pick.add(new Option('No match found',''));
++  }
++  team.oninput=filter;filter();id('search').hidden=false;
++  jump.onclick=()=>{
++    const card=games[pick.value]?.card;
++    if(!card)return;
++    document.querySelector('#controls93 [data-key="all"]')?.click();
++    card.tabIndex=-1;card.focus({preventScroll:true});card.scrollIntoView({block:'start'});
++  };
++})();
+diff --git a/jackpot-predictions-today/index.html b/jackpot-predictions-today/index.html
+index f090279..5ae9201 100644
+--- a/jackpot-predictions-today/index.html
++++ b/jackpot-predictions-today/index.html
+@@ -5,3 +5,3 @@
+ <link rel="icon" href="/images/icon.png"><link rel="stylesheet" href="/css/styles.css"><link rel="stylesheet" href="/css/jbp8.css"><link rel="stylesheet" href="/css/layout84.css"><link rel="stylesheet" href="/football/today92.css">
+-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jackbetpot.com/"}, {"@type": "ListItem", "position": 2, "name": "Predictions", "item": "https://jackbetpot.com/predictions"}, {"@type": "ListItem", "position": 3, "name": "Today", "item": "https://jackbetpot.com/jackpot-predictions-today/"}]}</script><script defer src="/js/layout84.js"></script><script defer src="/football/today92.js"></script></head>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jackbetpot.com/"}, {"@type": "ListItem", "position": 2, "name": "Predictions", "item": "https://jackbetpot.com/predictions"}, {"@type": "ListItem", "position": 3, "name": "Today", "item": "https://jackbetpot.com/jackpot-predictions-today/"}]}</script><script defer src="/js/layout84.js"></script><script defer src="/football/today92.js"></script><link rel="stylesheet" href="/football/tools96.css"><script defer src="/football/tools96.js"></script></head>
+ <body class="j8"><div id="jb84-top"></div><div class="jb84-head" role="banner"><div class="jb84-row"><a href="/" aria-label="JackBetPot home"><img width="154" height="56" src="/images/brand.webp" alt="JackBetPot"></a><button type="button" aria-expanded="false" aria-controls="jb84-menu"><span aria-hidden="true"></span>Menu</button><nav id="jb84-menu" aria-label="Main navigation"><a href="/">Home</a><a href="/sportsbooks">Sportsbooks</a><a href="/casinos">Casinos</a><a href="/predictions" aria-current="location">Predictions</a><a href="/football/">Football</a><a href="/betting-school">Betting School</a><a href="/faq">FAQ</a></nav></div><nav class="jb-shortcuts" aria-label="Quick navigation"><div><a id="jb-return" href="/predictions">Back</a><a href="/">Home</a><a href="/predictions" aria-current="location">Predictions</a><a href="/football/">Football</a><a href="/betting-school">School</a></div></nav></div><main>
+@@ -9,2 +9,6 @@
+ <div class="wrap narrow">
++<details class="lab96" id="swing96"><summary>How much did the latest result change?</summary>
++<p>Open “Last result impact” on a match to compare the first four games in each form row with all five. Each team adds its own latest result. A win adds three points, a draw one and a loss zero.</p>
++<p>For example, a 7–4 lead becomes 10–4 after a win and a loss. The gap rises from three to six. That crosses the five-point threshold, but the four-game sample alone never qualifies for a pick.</p>
++<a href="/football/form-calculator/">Try your own results</a> · <a href="/weekly-jackpot-predictions/">Plan the next seven days</a></details>
+ <!-- today:start -->
+diff --git a/predictions.html b/predictions.html
+index 6572a93..30eb54e 100644
+--- a/predictions.html
++++ b/predictions.html
+@@ -6,3 +6,3 @@
+ .guide p{margin:12px auto;font-size:16px}
+-</style><link rel="stylesheet" href="/football/guides.css"><style>a[href^="mailto:"]{overflow-wrap:anywhere}</style><link rel="stylesheet" href="/css/layout84.css"><script defer src="/js/layout84.js"></script><link rel="stylesheet" href="/football/snapshot91.css"><noscript><style>#checker form{display:none}</style></noscript></head>
++</style><link rel="stylesheet" href="/football/guides.css"><style>a[href^="mailto:"]{overflow-wrap:anywhere}</style><link rel="stylesheet" href="/css/layout84.css"><script defer src="/js/layout84.js"></script><link rel="stylesheet" href="/football/snapshot91.css"><noscript><style>#checker form{display:none}</style></noscript><link rel="stylesheet" href="/football/tools96.css"><script defer src="/football/tools96.js"></script></head>
+ <body><div id="jb84-top"></div><div class="jb84-head" role="banner"><div class="jb84-row"><a href="/" aria-label="JackBetPot home"><img width="154" height="56" src="/images/brand.webp" alt="JackBetPot"></a><button type="button" aria-expanded="false" aria-controls="jb84-menu"><span aria-hidden="true"></span>Menu</button><nav id="jb84-menu" aria-label="Main navigation"><a href="/">Home</a><a href="/sportsbooks">Sportsbooks</a><a href="/casinos">Casinos</a><a href="/predictions">Predictions</a><a href="/football/">Football</a><a href="/betting-school">Betting School</a><a href="/faq">FAQ</a></nav></div><nav class="jb-shortcuts" aria-label="Quick navigation"><div><a id="jb-return" href="/">Back</a><a href="/">Home</a><a href="/predictions">Predictions</a><a href="/football/">Football</a><a href="/betting-school">School</a></div></nav></div><main><header class="guide"><p class="kicker">European leagues &nbsp; / &nbsp; 1X2</p><h1>Football jackpot predictions</h1>
+@@ -10,2 +10,11 @@
+ <div class="jump91"><a href="#checker">Check results</a><a href="/kenya">Kenya guide</a><a href="#method">How picks work</a></div></header><nav class="jb-links" aria-label="Football guides"><a href="/jackpot-predictions-today/">Today’s picks</a><a href="/weekly-jackpot-predictions/">Weekly calendar</a><a href="/football-prediction-results/">Prediction history</a><a href="/football/form-calculator/">Form calculator</a><a href="/football/premier-league/">Premier League</a><a href="/football/champions-league/">Champions League</a><a href="/kenya-jackpot-predictions/">Kenya jackpot</a><a href="/kenya-football-today/">Today in Kenya</a><a href="/sportpesa-jackpot-guide/">SportPesa guide</a><a href="/betika-jackpot-guide/">Betika guide</a></nav>
++<details class="lab96 hub96" id="coverage96"><summary>How much of my card is covered?</summary>
++<p>Match the teams, home order and date on your card with the <a href="/weekly-jackpot-predictions/#picks">saved weekly picks</a>. Count only matching fixtures with a published pick. Leave every other row blank. A missing pick does not mean a draw.</p>
++<form hidden id="calc96">
++<label>Matches on your card<select id="total96"><option>13</option><option>15</option><option>17</option></select></label>
++<label>Matching fixtures with a pick<input type="number" id="used96" min="0" max="13" step="1" value="3" required></label>
++<output id="out96" aria-live="polite"></output>
++</form>
++<p>Example: 3 picks on a 13-match card cover 23.1% of the card. Even if all three are right, ten outcomes remain untested.</p>
++<a href="/betting-school#sample96">Practise reading accuracy claims</a> · <a href="/football-prediction-results/">See the results record</a></details>
+ <!-- schedule:start -->
+diff --git a/weekly-jackpot-predictions/index.html b/weekly-jackpot-predictions/index.html
+index 874d784..bbce42b 100644
+--- a/weekly-jackpot-predictions/index.html
++++ b/weekly-jackpot-predictions/index.html
+@@ -2,8 +2,19 @@
+ <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+-<title>Weekly Jackpot Predictions &amp; Weekend Fixtures | JackBetPot</title><meta name="description" content="Explore seven days of football fixtures in Nairobi time. Filter weekend matches, compare recent form and check saved 1X2 picks and final scores."><link rel="canonical" href="https://jackbetpot.com/weekly-jackpot-predictions/">
+-<meta property="og:url" content="https://jackbetpot.com/weekly-jackpot-predictions/"><meta property="og:title" content="Weekly Jackpot Predictions &amp; Weekend Fixtures | JackBetPot"><meta property="og:description" content="Explore seven days of football fixtures in Nairobi time. Filter weekend matches, compare recent form and check saved 1X2 picks and final scores."><meta property="og:image" content="https://jackbetpot.com/images/brand.webp"><meta property="og:type" content="website">
++<title>Weekly Jackpot Predictions &amp; Weekend Fixtures | JackBetPot</title><meta name="description" content="Find a team in this week’s fixtures, compare Lagos and Nairobi kick-offs, save a calendar event and review weekend form picks."><link rel="canonical" href="https://jackbetpot.com/weekly-jackpot-predictions/">
++<meta property="og:url" content="https://jackbetpot.com/weekly-jackpot-predictions/"><meta property="og:title" content="Weekly Jackpot Predictions &amp; Weekend Fixtures | JackBetPot"><meta property="og:description" content="Find a team in this week’s fixtures, compare Lagos and Nairobi kick-offs, save a calendar event and review weekend form picks."><meta property="og:image" content="https://jackbetpot.com/images/brand.webp"><meta property="og:type" content="website">
+ <link rel="icon" href="/images/icon.png"><link rel="stylesheet" href="/css/styles.css"><link rel="stylesheet" href="/css/jbp8.css"><link rel="stylesheet" href="/css/layout84.css"><link rel="stylesheet" href="/football/today92.css">
+-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jackbetpot.com/"}, {"@type": "ListItem", "position": 2, "name": "Predictions", "item": "https://jackbetpot.com/predictions"}, {"@type": "ListItem", "position": 3, "name": "Weekly", "item": "https://jackbetpot.com/weekly-jackpot-predictions/"}]}</script><script defer src="/js/layout84.js"></script><script defer src="/football/weekly93.js"></script><link rel="stylesheet" href="/football/weekly93.css"></head>
++<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://jackbetpot.com/"}, {"@type": "ListItem", "position": 2, "name": "Predictions", "item": "https://jackbetpot.com/predictions"}, {"@type": "ListItem", "position": 3, "name": "Weekly", "item": "https://jackbetpot.com/weekly-jackpot-predictions/"}]}</script><script defer src="/js/layout84.js"></script><script defer src="/football/weekly93.js"></script><link rel="stylesheet" href="/football/weekly93.css"><link rel="stylesheet" href="/football/tools96.css"><script defer src="/football/tools96.js"></script></head>
+ <body class="j8"><div id="jb84-top"></div><div class="jb84-head" role="banner"><div class="jb84-row"><a href="/" aria-label="JackBetPot home"><img width="154" height="56" src="/images/brand.webp" alt="JackBetPot"></a><button type="button" aria-expanded="false" aria-controls="jb84-menu"><span aria-hidden="true"></span>Menu</button><nav id="jb84-menu" aria-label="Main navigation"><a href="/">Home</a><a href="/sportsbooks">Sportsbooks</a><a href="/casinos">Casinos</a><a href="/predictions" aria-current="location">Predictions</a><a href="/football/">Football</a><a href="/betting-school">Betting School</a><a href="/faq">FAQ</a></nav></div><nav class="jb-shortcuts" aria-label="Quick navigation"><div><a id="jb-return" href="/predictions">Back</a><a href="/">Home</a><a href="/predictions" aria-current="location">Predictions</a><a href="/football/">Football</a><a href="/betting-school">School</a></div></nav></div><main><header class="cover home-cover"><div class="wrap"><div class="tag">Football &nbsp; / &nbsp; 7 days</div><img src="/images/crest.webp" alt=""><h1>Weekly jackpot predictions</h1><p>Choose a day to compare team form, weekend fixtures and saved picks in Nairobi time.</p></div></header>
+ <div class="wrap narrow">
++<section class="lab96" id="plan96">
++<h2>Find a match this week</h2>
++<p>Day tabs use Nairobi time. A 00:30 Saturday kick-off in Nairobi falls on Friday at 22:30 in Lagos. Check the date beside each match.</p>
++<div hidden id="search96">
++<label>Team or league<input type="search" id="team96" placeholder="Search the full week" autocomplete="off"></label>
++<label>Matches · Nairobi time<select id="pick96"></select></label>
++<button type="button" id="jump96">Show match</button>
++<p>Calendar files save one kick-off in your calendar’s time zone. They won’t update if a game moves. Check the schedule again before kick-off.</p>
++</div>
++<a href="/jackpot-predictions-today/">See how today’s form changed</a>
++</section>
+ <!-- weekly:start -->
