@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:39:16Z",
+ "updated": "2027-01-02T06:17:33Z",
  "matches": [
   {
    "id": 560702,
@@ -853,8 +853,11 @@
     "Leeds United FC",
     "Everton FC"
    ],
-   "status": "TIMED",
-   "score": null,
+   "status": "FINISHED",
+   "score": [
+    3,
+    1
+   ],
    "crests": [
     "https://crests.football-data.org/341.png",
     "https://crests.football-data.org/62.png"
@@ -1895,7 +1898,15 @@
      "btts": 2
     }
    ],
-   "h2h": []
+   "h2h": [],
+   "tip": {
+    "at": "2027-01-02T06:17:33Z",
+    "points": [
+     10,
+     3
+    ],
+    "pick": "1"
+   }
   },
   {
    "id": 559586,
@@ -1967,7 +1978,15 @@
      "btts": 0
     }
    ],
-   "h2h": []
+   "h2h": [],
+   "tip": {
+    "at": "2027-01-02T06:17:33Z",
+    "points": [
+     10,
+     4
+    ],
+    "pick": "1"
+   }
   },
   {
    "id": 559591,
@@ -2561,10 +2580,10 @@
    ],
    "stats": [
     {
-     "form": "DLLLD",
-     "points": 2,
-     "gf": 4,
-     "ga": 8,
+     "form": "LLLDL",
+     "points": 1,
+     "gf": 3,
+     "ga": 9,
      "n": 5,
      "over": 3,
      "btts": 3
@@ -3017,9 +3036,9 @@
    ],
    "stats": [
     {
-     "form": "WDWLW",
+     "form": "DWLWW",
      "points": 10,
-     "gf": 10,
+     "gf": 11,
      "ga": 3,
      "n": 5,
      "over": 3,
@@ -3243,6 +3262,53 @@
   }
  ],
  "history": [
+  {
+   "id": 560724,
+   "league": "Premier League",
+   "start": "2027-01-01T20:00:00Z",
+   "teams": [
+    "Leeds United FC",
+    "Everton FC"
+   ],
+   "status": "FINISHED",
+   "score": [
+    3,
+    1
+   ],
+   "crests": [
+    "https://crests.football-data.org/341.png",
+    "https://crests.football-data.org/62.png"
+   ],
+   "stats": [
+    {
+     "form": "WDWLW",
+     "points": 10,
+     "gf": 10,
+     "ga": 3,
+     "n": 5,
+     "over": 3,
+     "btts": 1
+    },
+    {
+     "form": "DLLLD",
+     "points": 2,
+     "gf": 4,
+     "ga": 8,
+     "n": 5,
+     "over": 3,
+     "btts": 3
+    }
+   ],
+   "h2h": [],
+   "tip": {
+    "at": "2026-12-31T17:13:22Z",
+    "points": [
+     10,
+     2
+    ],
+    "pick": "1"
+   }
+  },
   {
    "id": 560714,
    "league": "Premier League",
